@@ -1,0 +1,1501 @@
+order_id,order_date,customer_name,category,product,quantity,unit_price,region,payment_method,month,day_of_week,revenue,is_refund
+100294,2026-04-16,Aditya Reddy,Home & Kitchen,Table Lamp,1,877.23,North,Credit Card,2026-04,Thursday,877.23,False
+100553,2025-10-28,Isha Reddy,Clothing,Cotton T-Shirt,2,781.54,East,UPI,2025-10,Tuesday,1563.08,False
+101289,2025-11-04,Kavya Reddy,Beauty,Lipstick Set,2,576.48,East,Cash on Delivery,2025-11,Tuesday,1152.96,False
+100043,2025-11-02,Aditya Iyer,Beauty,Shampoo,2,575.24,North,Cash on Delivery,2025-11,Sunday,1150.48,False
+100568,2026-03-23,Divya Nair,Home & Kitchen,Table Lamp,4,890.42,South,Net Banking,2026-03,Monday,3561.68,False
+101225,2025-11-26,Karan Verma,Sports,Cricket Bat,4,3413.33,South,Credit Card,2025-11,Wednesday,13653.32,False
+101021,2025-09-21,Divya Sharma,Beauty,Sunscreen SPF50,1,517.21,South,UPI,2025-09,Sunday,517.21,False
+100734,2026-07-24,Meera Joshi,Electronics,Wireless Earbuds,1,3147.64,North,UPI,2026-07,Friday,3147.64,False
+101406,2025-10-07,Pooja Nair,Electronics,Phone Charger,4,859.6,West,Cash on Delivery,2025-10,Tuesday,3438.4,False
+100860,2026-05-17,Pooja Gupta,Electronics,USB-C Cable,1,455.58,East,Credit Card,2026-05,Sunday,455.58,False
+100571,2025-09-12,Vikram Iyer,Clothing,Running Shoes,1,1594.44,West,Cash on Delivery,2025-09,Friday,1594.44,False
+100383,2026-04-04,Kavya Joshi,Electronics,Phone Charger,2,619.65,South,Net Banking,2026-04,Saturday,1239.3,False
+100712,2026-03-31,Rohan Reddy,Beauty,Sunscreen SPF50,1,500.32,North,Net Banking,2026-03,Tuesday,500.32,False
+100071,2026-07-11,Rahul Kumar,Beauty,Hair Dryer,4,1312.09,North,Cash on Delivery,2026-07,Saturday,5248.36,False
+100350,2026-05-15,Rohan Reddy,Sports,Yoga Mat,2,1123.1,South,Net Banking,2026-05,Friday,2246.2,False
+100409,2025-11-26,Isha Rao,Clothing,Running Shoes,4,2471.92,West,Credit Card,2025-11,Wednesday,9887.68,False
+101128,2026-05-01,Arjun Mehta,Electronics,Laptop Stand,1,930.47,East,Credit Card,2026-05,Friday,930.47,False
+101082,2025-09-17,Rohan Nair,Clothing,Denim Jeans,1,1288.58,North,Debit Card,2025-09,Wednesday,1288.58,False
+100878,2026-01-23,Pooja Kumar,Sports,Water Bottle,1,334.9,West,Credit Card,2026-01,Friday,334.9,False
+100467,2025-12-10,Arjun Singh,Beauty,Sunscreen SPF50,4,493.39,East,Debit Card,2025-12,Wednesday,1973.56,False
+100880,2025-10-17,Kavya Sharma,Sports,Dumbbell Set,2,1795.12,South,Debit Card,2025-10,Friday,3590.24,False
+100888,2026-04-11,Rohan Sharma,Home & Kitchen,Table Lamp,1,933.58,North,Cash on Delivery,2026-04,Saturday,933.58,False
+100606,2026-07-04,Priya Reddy,Clothing,Denim Jeans,4,2017.68,West,Cash on Delivery,2026-07,Saturday,8070.72,False
+100789,2026-03-30,Arjun Joshi,Home & Kitchen,Storage Boxes,1,690.13,East,Net Banking,2026-03,Monday,690.13,False
+100758,2025-11-23,Vikram Singh,Home & Kitchen,Coffee Maker,2,2447.1,North,Credit Card,2025-11,Sunday,4894.2,False
+101196,2025-11-16,Priya Sharma,Sports,Water Bottle,1,375.07,East,Net Banking,2025-11,Sunday,375.07,False
+101085,2026-01-08,Priya Mehta,Electronics,Laptop Stand,2,1540.38,North,UPI,2026-01,Thursday,3080.76,False
+101020,2025-10-12,Sanjay Joshi,Electronics,Bluetooth Speaker,3,1727.52,Unknown,Debit Card,2025-10,Sunday,5182.5599999999995,False
+100977,2025-09-14,Pooja Mehta,Beauty,Lipstick Set,1,1013.85,West,Debit Card,2025-09,Sunday,1013.85,False
+100474,2026-06-26,Isha Nair,Home & Kitchen,Bed Sheets,4,817.33,South,Cash on Delivery,2026-06,Friday,3269.32,False
+101407,2026-03-09,Aarav Mehta,Clothing,Hoodie,2,1166.19,East,Net Banking,2026-03,Monday,2332.38,False
+100140,2026-07-27,Arjun Nair,Sports,Water Bottle,2,366.34,North,Net Banking,2026-07,Monday,732.68,False
+101105,2026-02-19,Priya Iyer,Home & Kitchen,Coffee Maker,2,2799.2,North,Debit Card,2026-02,Thursday,5598.4,False
+100179,2025-11-04,Sneha Kumar,Clothing,Running Shoes,3,3088.75,South,Cash on Delivery,2025-11,Tuesday,9266.25,False
+100354,2025-10-11,Divya Reddy,Clothing,Hoodie,2,1657.39,South,Debit Card,2025-10,Saturday,3314.78,False
+100751,2025-12-19,Kavya Reddy,Sports,Football,2,760.1,North,Debit Card,2025-12,Friday,1520.2,False
+100951,2026-07-07,Pooja Singh,Sports,Water Bottle,2,291.1,West,UPI,2026-07,Tuesday,582.2,False
+100556,2026-03-27,Isha Rao,Home & Kitchen,Bed Sheets,1,1415.72,East,UPI,2026-03,Friday,1415.72,False
+100740,2026-05-16,Priya Nair,Clothing,Denim Jeans,3,1656.5,West,Credit Card,2026-05,Saturday,4969.5,False
+100656,2026-05-10,Vikram Gupta,Clothing,Cotton T-Shirt,1,429.79,West,UPI,2026-05,Sunday,429.79,False
+100454,2025-12-21,Aditya Patel,Clothing,Cotton T-Shirt,1,581.85,South,Cash on Delivery,2025-12,Sunday,581.85,False
+100856,2025-09-26,Karan Gupta,Sports,Football,1,875.02,East,Cash on Delivery,2025-09,Friday,875.02,False
+100835,2025-09-26,Sanjay Nair,Clothing,Winter Jacket,1,3383.54,South,Cash on Delivery,2025-09,Friday,3383.54,False
+100837,2025-08-21,Sanjay Rao,Electronics,USB-C Cable,2,376.48,North,Debit Card,2025-08,Thursday,752.96,False
+100037,2026-03-21,Sneha Sharma,Electronics,Wireless Earbuds,1,2678.32,East,Cash on Delivery,2026-03,Saturday,2678.32,False
+101200,2026-03-04,Aditya Reddy,Beauty,Hair Dryer,4,1917.01,East,Credit Card,2026-03,Wednesday,7668.04,False
+100060,2026-05-06,Sanjay Kumar,Sports,Football,2,1498.9,West,Debit Card,2026-05,Wednesday,2997.8,False
+100797,2026-05-28,Arjun Rao,Clothing,Running Shoes,3,2435.51,East,Net Banking,2026-05,Thursday,7306.530000000001,False
+100095,2025-11-10,Isha Gupta,Home & Kitchen,Non-stick Pan,2,829.69,South,Debit Card,2025-11,Monday,1659.38,False
+100956,2025-08-31,Rahul Verma,Home & Kitchen,Non-stick Pan,4,949.48,South,Debit Card,2025-08,Sunday,3797.92,False
+100263,2025-10-08,Ananya Rao,Home & Kitchen,Non-stick Pan,1,1257.15,West,Net Banking,2025-10,Wednesday,1257.15,False
+101386,2026-06-24,Sneha Patel,Sports,Yoga Mat,1,402.66,North,Cash on Delivery,2026-06,Wednesday,402.66,False
+100146,2026-07-27,Rohan Patel,Beauty,Hair Dryer,1,1872.47,North,Cash on Delivery,2026-07,Monday,1872.47,False
+101441,2025-12-01,Aarav Patel,Home & Kitchen,Coffee Maker,1,3931.95,East,UPI,2025-12,Monday,3931.95,False
+101461,2025-10-19,Divya Sharma,Beauty,Face Moisturizer,2,653.82,North,Cash on Delivery,2025-10,Sunday,1307.64,False
+100407,2025-12-27,Rohan Iyer,Home & Kitchen,Bed Sheets,2,1586.39,East,Credit Card,2025-12,Saturday,3172.78,False
+100432,2026-07-31,Isha Rao,Home & Kitchen,Bed Sheets,1,1700.67,South,Net Banking,2026-07,Friday,1700.67,False
+101224,2026-01-29,Aditya Mehta,Clothing,Running Shoes,1,1924.3,South,Credit Card,2026-01,Thursday,1924.3,False
+100325,2025-10-14,Pooja Iyer,Clothing,Cotton T-Shirt,1,646.79,West,Credit Card,2025-10,Tuesday,646.79,False
+100414,2025-12-15,Pooja Verma,Electronics,USB-C Cable,2,460.42,South,UPI,2025-12,Monday,920.84,False
+101445,2026-05-10,Rohan Reddy,Clothing,Hoodie,-1,1995.32,North,Net Banking,2026-05,Sunday,-1995.32,True
+100116,2026-02-26,Aditya Verma,Beauty,Hair Dryer,1,981.68,West,Net Banking,2026-02,Thursday,981.68,False
+100111,2026-03-13,Sneha Sharma,Electronics,Wireless Earbuds,2,2743.72,Unknown,Net Banking,2026-03,Friday,5487.44,False
+100101,2025-08-15,Meera Nair,Beauty,Lipstick Set,2,1144.38,West,Credit Card,2025-08,Friday,2288.76,False
+100972,2026-07-16,Rahul Rao,Electronics,Phone Charger,1,762.27,South,Credit Card,2026-07,Thursday,762.27,False
+100363,2026-03-17,Priya Singh,Clothing,Denim Jeans,1,2042.58,East,Debit Card,2026-03,Tuesday,2042.58,False
+100200,2026-04-15,Karan Gupta,Beauty,Shampoo,2,360.9,North,Net Banking,2026-04,Wednesday,721.8,False
+101233,2025-11-07,Aarav Kumar,Sports,Cricket Bat,2,2261.01,West,Cash on Delivery,2025-11,Friday,4522.02,False
+100885,2026-03-21,Sanjay Gupta,Sports,Yoga Mat,2,1017.33,North,Net Banking,2026-03,Saturday,2034.66,False
+101134,2025-10-29,Aditya Joshi,Home & Kitchen,Storage Boxes,1,893.32,South,Credit Card,2025-10,Wednesday,893.32,False
+100488,2026-07-13,Sneha Singh,Sports,Dumbbell Set,1,2167.09,North,UPI,2026-07,Monday,2167.09,False
+100141,2026-04-19,Sanjay Patel,Sports,Dumbbell Set,1,2145.4,South,Net Banking,2026-04,Sunday,2145.4,False
+101250,2026-01-07,Pooja Gupta,Electronics,Laptop Stand,-3,1312.38,North,Net Banking,2026-01,Wednesday,-3937.1400000000003,True
+100879,2026-01-05,Ananya Patel,Electronics,USB-C Cable,1,194.18,East,UPI,2026-01,Monday,194.18,False
+101205,2025-12-21,Karan Verma,Electronics,Phone Charger,2,492.73,North,UPI,2025-12,Sunday,985.46,False
+100172,2025-10-17,Aditya Iyer,Home & Kitchen,Coffee Maker,1,3117.5,West,Credit Card,2025-10,Friday,3117.5,False
+101028,2026-03-11,Rahul Joshi,Home & Kitchen,Storage Boxes,3,393.36,South,UPI,2026-03,Wednesday,1180.08,False
+100871,2026-02-08,Aarav Rao,Clothing,Hoodie,1,1866.99,South,Debit Card,2026-02,Sunday,1866.99,False
+100643,2025-10-08,Meera Iyer,Clothing,Winter Jacket,3,2348.55,North,Net Banking,2025-10,Wednesday,7045.650000000001,False
+100127,2026-05-26,Aarav Iyer,Sports,Cricket Bat,1,2830.1,East,Credit Card,2026-05,Tuesday,2830.1,False
+100565,2026-04-02,Aditya Reddy,Sports,Yoga Mat,4,537.46,North,UPI,2026-04,Thursday,2149.84,False
+100906,2025-09-01,Sanjay Patel,Clothing,Hoodie,3,1984.2,East,Credit Card,2025-09,Monday,5952.6,False
+101067,2025-11-23,Rohan Joshi,Home & Kitchen,Coffee Maker,1,2565.38,West,Debit Card,2025-11,Sunday,2565.38,False
+100899,2025-09-19,Vikram Iyer,Clothing,Hoodie,1,1494.41,South,Net Banking,2025-09,Friday,1494.41,False
+100504,2025-10-22,Divya Mehta,Beauty,Shampoo,3,641.59,East,Cash on Delivery,2025-10,Wednesday,1924.77,False
+100935,2026-04-09,Meera Rao,Beauty,Sunscreen SPF50,-4,564.6,South,Cash on Delivery,2026-04,Thursday,-2258.4,True
+100063,2026-04-07,Karan Mehta,Home & Kitchen,Bed Sheets,2,1510.24,West,Debit Card,2026-04,Tuesday,3020.48,False
+101483,2025-09-09,Karan Iyer,Electronics,Laptop Stand,2,1200.23,East,UPI,2025-09,Tuesday,2400.46,False
+101459,2025-10-02,Divya Sharma,Beauty,Face Moisturizer,3,486.57,South,Cash on Delivery,2025-10,Thursday,1459.71,False
+100058,2026-03-01,Vikram Rao,Clothing,Cotton T-Shirt,1,630.72,East,Net Banking,2026-03,Sunday,630.72,False
+100210,2025-10-12,Divya Verma,Home & Kitchen,Non-stick Pan,2,542.7,West,Cash on Delivery,2025-10,Sunday,1085.4,False
+101095,2026-02-27,Aarav Mehta,Sports,Dumbbell Set,4,1587.67,North,Cash on Delivery,2026-02,Friday,6350.68,False
+100452,2026-03-08,Sanjay Nair,Beauty,Lipstick Set,3,765.56,West,Debit Card,2026-03,Sunday,2296.68,False
+100412,2026-01-19,Vikram Iyer,Home & Kitchen,Table Lamp,3,659.39,South,Credit Card,2026-01,Monday,1978.17,False
+101113,2025-09-25,Isha Joshi,Sports,Yoga Mat,4,635.53,South,UPI,2025-09,Thursday,2542.12,False
+100374,2026-01-02,Kavya Iyer,Home & Kitchen,Non-stick Pan,1,771.5,West,Debit Card,2026-01,Friday,771.5,False
+101215,2025-12-20,Divya Iyer,Beauty,Sunscreen SPF50,4,702.48,East,Credit Card,2025-12,Saturday,2809.92,False
+100677,2025-08-02,Pooja Iyer,Home & Kitchen,Non-stick Pan,2,650.51,North,Cash on Delivery,2025-08,Saturday,1301.02,False
+100117,2025-08-29,Sneha Reddy,Electronics,Laptop Stand,2,1159.0,West,Net Banking,2025-08,Friday,2318.0,False
+101287,2025-09-21,Karan Mehta,Home & Kitchen,Coffee Maker,3,3464.58,East,Debit Card,2025-09,Sunday,10393.74,False
+100704,2025-08-31,Arjun Verma,Electronics,Phone Charger,4,635.11,North,Credit Card,2025-08,Sunday,2540.44,False
+100206,2026-02-25,Vikram Patel,Electronics,Bluetooth Speaker,4,1158.61,South,Cash on Delivery,2026-02,Wednesday,4634.44,False
+100768,2025-10-26,Vikram Patel,Home & Kitchen,Storage Boxes,1,752.08,Unknown,Net Banking,2025-10,Sunday,752.08,False
+100611,2025-11-21,Sanjay Iyer,Electronics,Laptop Stand,3,1637.87,North,Credit Card,2025-11,Friday,4913.61,False
+100361,2025-12-21,Sneha Rao,Sports,Dumbbell Set,1,1786.13,South,Cash on Delivery,2025-12,Sunday,1786.13,False
+100204,2025-09-13,Divya Verma,Home & Kitchen,Non-stick Pan,1,543.9,East,Cash on Delivery,2025-09,Saturday,543.9,False
+100027,2025-11-14,Arjun Gupta,Beauty,Hair Dryer,1,2177.93,North,Cash on Delivery,2025-11,Friday,2177.93,False
+101149,2026-04-28,Priya Iyer,Clothing,Cotton T-Shirt,4,541.74,South,Cash on Delivery,2026-04,Tuesday,2166.96,False
+100009,2025-08-10,Sneha Kumar,Home & Kitchen,Storage Boxes,1,665.38,North,Net Banking,2025-08,Sunday,665.38,False
+101402,2026-02-06,Sneha Patel,Home & Kitchen,Storage Boxes,4,306.81,West,Cash on Delivery,2026-02,Friday,1227.24,False
+101086,2025-09-09,Pooja Gupta,Home & Kitchen,Bed Sheets,2,907.06,West,Net Banking,2025-09,Tuesday,1814.12,False
+101320,2026-05-31,Divya Rao,Sports,Cricket Bat,1,2109.98,West,Debit Card,2026-05,Sunday,2109.98,False
+100816,2026-02-20,Pooja Sharma,Beauty,Shampoo,2,342.48,East,Cash on Delivery,2026-02,Friday,684.96,False
+101315,2026-03-09,Vikram Gupta,Sports,Cricket Bat,3,1421.02,North,UPI,2026-03,Monday,4263.0599999999995,False
+100876,2025-11-02,Priya Verma,Clothing,Hoodie,3,1364.22,Unknown,Credit Card,2025-11,Sunday,4092.66,False
+101267,2026-06-21,Sneha Iyer,Electronics,Wireless Earbuds,2,2103.05,East,Credit Card,2026-06,Sunday,4206.1,False
+100702,2025-10-10,Karan Verma,Electronics,Wireless Earbuds,1,1310.41,West,Debit Card,2025-10,Friday,1310.41,False
+100518,2026-06-22,Aditya Joshi,Beauty,Shampoo,1,423.08,West,Debit Card,2026-06,Monday,423.08,False
+101469,2025-11-17,Priya Mehta,Electronics,Laptop Stand,1,1713.29,East,UPI,2025-11,Monday,1713.29,False
+100348,2026-07-06,Vikram Verma,Sports,Water Bottle,2,419.52,North,Cash on Delivery,2026-07,Monday,839.04,False
+100813,2025-09-19,Pooja Mehta,Beauty,Hair Dryer,3,1761.5,West,Cash on Delivery,2025-09,Friday,5284.5,False
+101202,2026-04-30,Vikram Sharma,Sports,Dumbbell Set,2,2651.04,South,Debit Card,2026-04,Thursday,5302.08,False
+101270,2026-03-16,Aarav Reddy,Sports,Football,2,1413.52,North,Credit Card,2026-03,Monday,2827.04,False
+100666,2026-06-16,Karan Rao,Clothing,Denim Jeans,2,2192.1,South,Debit Card,2026-06,Tuesday,4384.2,False
+100619,2025-11-01,Rohan Iyer,Sports,Yoga Mat,2,947.18,East,Debit Card,2025-11,Saturday,1894.36,False
+100313,2025-10-07,Isha Gupta,Clothing,Winter Jacket,1,3601.95,North,Cash on Delivery,2025-10,Tuesday,3601.95,False
+100167,2026-03-23,Kavya Verma,Beauty,Lipstick Set,1,787.39,West,Net Banking,2026-03,Monday,787.39,False
+100358,2026-05-20,Aditya Verma,Clothing,Running Shoes,1,2512.17,East,Cash on Delivery,2026-05,Wednesday,2512.17,False
+100868,2026-03-11,Ananya Iyer,Electronics,Laptop Stand,2,1564.09,East,Debit Card,2026-03,Wednesday,3128.18,False
+100017,2025-12-28,Sneha Sharma,Electronics,Wireless Earbuds,2,2543.61,North,UPI,2025-12,Sunday,5087.22,False
+101013,2025-11-05,Sneha Patel,Electronics,Laptop Stand,4,1037.49,North,Debit Card,2025-11,Wednesday,4149.96,False
+101171,2025-11-15,Vikram Patel,Electronics,Bluetooth Speaker,3,1655.86,South,UPI,2025-11,Saturday,4967.58,False
+100905,2026-03-09,Sneha Patel,Beauty,Sunscreen SPF50,1,663.39,East,Debit Card,2026-03,Monday,663.39,False
+100754,2025-10-22,Sneha Reddy,Home & Kitchen,Bed Sheets,2,1037.4,North,UPI,2025-10,Wednesday,2074.8,False
+100118,2026-06-17,Rohan Gupta,Clothing,Hoodie,2,1942.23,South,Net Banking,2026-06,Wednesday,3884.46,False
+100975,2026-04-08,Priya Joshi,Home & Kitchen,Coffee Maker,2,2087.05,West,Net Banking,2026-04,Wednesday,4174.1,False
+101437,2025-08-02,Rohan Patel,Electronics,USB-C Cable,2,151.69,Unknown,Credit Card,2025-08,Saturday,303.38,False
+101072,2026-04-10,Karan Iyer,Beauty,Sunscreen SPF50,1,631.08,West,UPI,2026-04,Friday,631.08,False
+100415,2025-11-07,Isha Iyer,Clothing,Running Shoes,1,3030.12,West,Credit Card,2025-11,Friday,3030.12,False
+100262,2025-10-01,Divya Patel,Clothing,Running Shoes,3,1851.12,East,Net Banking,2025-10,Wednesday,5553.36,False
+100510,2026-02-26,Divya Nair,Beauty,Lipstick Set,1,903.55,South,Cash on Delivery,2026-02,Thursday,903.55,False
+101210,2025-08-23,Pooja Iyer,Sports,Dumbbell Set,3,2444.76,South,Cash on Delivery,2025-08,Saturday,7334.280000000001,False
+101464,2025-12-20,Ananya Joshi,Beauty,Face Moisturizer,1,867.3,West,UPI,2025-12,Saturday,867.3,False
+101054,2025-08-17,Pooja Rao,Sports,Football,1,1061.41,East,Credit Card,2025-08,Sunday,1061.41,False
+100742,2025-08-27,Arjun Kumar,Clothing,Cotton T-Shirt,1,865.62,West,Credit Card,2025-08,Wednesday,865.62,False
+100447,2026-04-20,Priya Nair,Electronics,Wireless Earbuds,2,1243.25,North,Credit Card,2026-04,Monday,2486.5,False
+100872,2026-06-03,Vikram Singh,Home & Kitchen,Non-stick Pan,1,1388.82,North,Net Banking,2026-06,Wednesday,1388.82,False
+100023,2026-01-29,Priya Iyer,Home & Kitchen,Bed Sheets,4,1868.68,South,UPI,2026-01,Thursday,7474.72,False
+100241,2025-11-22,Rahul Verma,Sports,Dumbbell Set,2,1587.57,South,Debit Card,2025-11,Saturday,3175.14,False
+100489,2026-07-04,Vikram Sharma,Electronics,Laptop Stand,1,1048.27,North,Cash on Delivery,2026-07,Saturday,1048.27,False
+101166,2025-10-26,Karan Reddy,Sports,Cricket Bat,1,2853.16,South,UPI,2025-10,Sunday,2853.16,False
+100506,2026-04-07,Ananya Joshi,Clothing,Winter Jacket,1,2095.91,South,Credit Card,2026-04,Tuesday,2095.91,False
+100252,2025-11-21,Pooja Reddy,Electronics,Wireless Earbuds,1,2744.76,North,Net Banking,2025-11,Friday,2744.76,False
+101323,2026-02-28,Meera Patel,Home & Kitchen,Storage Boxes,1,579.57,South,Net Banking,2026-02,Saturday,579.57,False
+100186,2026-05-01,Rohan Verma,Beauty,Sunscreen SPF50,1,497.28,West,Debit Card,2026-05,Friday,497.28,False
+101274,2026-03-11,Pooja Verma,Clothing,Cotton T-Shirt,2,576.29,North,Debit Card,2026-03,Wednesday,1152.58,False
+101081,2026-05-25,Ananya Kumar,Clothing,Cotton T-Shirt,3,514.87,West,Cash on Delivery,2026-05,Monday,1544.6100000000001,False
+101118,2025-10-01,Vikram Nair,Clothing,Cotton T-Shirt,4,680.9,East,Net Banking,2025-10,Wednesday,2723.6,False
+100396,2026-01-23,Kavya Rao,Clothing,Running Shoes,1,2424.42,South,Net Banking,2026-01,Friday,2424.42,False
+101208,2026-06-12,Aditya Mehta,Electronics,Bluetooth Speaker,2,2495.5,West,Debit Card,2026-06,Friday,4991.0,False
+101416,2026-01-31,Pooja Nair,Clothing,Winter Jacket,2,3511.63,West,Cash on Delivery,2026-01,Saturday,7023.26,False
+101478,2025-10-15,Karan Gupta,Beauty,Shampoo,1,391.66,West,Net Banking,2025-10,Wednesday,391.66,False
+101127,2025-12-11,Isha Gupta,Electronics,Bluetooth Speaker,1,1314.68,Unknown,Net Banking,2025-12,Thursday,1314.68,False
+100013,2025-09-19,Pooja Nair,Beauty,Shampoo,3,469.62,West,Cash on Delivery,2025-09,Friday,1408.8600000000001,False
+100108,2026-02-21,Karan Gupta,Home & Kitchen,Bed Sheets,1,1820.78,North,Debit Card,2026-02,Saturday,1820.78,False
+101268,2026-06-18,Ananya Rao,Beauty,Lipstick Set,2,604.08,East,UPI,2026-06,Thursday,1208.16,False
+100392,2025-09-15,Rahul Rao,Electronics,Bluetooth Speaker,2,2287.35,North,Net Banking,2025-09,Monday,4574.7,False
+100918,2025-09-29,Sanjay Reddy,Sports,Yoga Mat,2,901.23,South,Credit Card,2025-09,Monday,1802.46,False
+100981,2026-02-24,Pooja Reddy,Clothing,Cotton T-Shirt,2,846.59,North,Debit Card,2026-02,Tuesday,1693.18,False
+100034,2026-03-27,Arjun Patel,Electronics,Bluetooth Speaker,2,1186.58,West,Cash on Delivery,2026-03,Friday,2373.16,False
+100369,2025-08-01,Pooja Reddy,Sports,Football,3,996.4,South,Debit Card,2025-08,Friday,2989.2,False
+100098,2025-12-01,Kavya Rao,Sports,Dumbbell Set,1,2442.37,East,Cash on Delivery,2025-12,Monday,2442.37,False
+101467,2026-03-22,Priya Singh,Beauty,Shampoo,4,281.13,West,Net Banking,2026-03,Sunday,1124.52,False
+101037,2025-09-30,Vikram Sharma,Home & Kitchen,Bed Sheets,2,973.71,North,Credit Card,2025-09,Tuesday,1947.42,False
+100287,2026-05-17,Sneha Kumar,Beauty,Lipstick Set,3,801.73,South,Cash on Delivery,2026-05,Sunday,2405.19,False
+100525,2026-04-09,Sanjay Patel,Clothing,Denim Jeans,4,1995.63,East,Cash on Delivery,2026-04,Thursday,7982.52,False
+101089,2025-12-02,Priya Mehta,Clothing,Winter Jacket,1,3125.98,West,Credit Card,2025-12,Tuesday,3125.98,False
+100445,2025-10-16,Ananya Singh,Clothing,Denim Jeans,4,1604.06,West,Credit Card,2025-10,Thursday,6416.24,False
+100507,2025-09-26,Ananya Verma,Sports,Water Bottle,4,558.53,North,Cash on Delivery,2025-09,Friday,2234.12,False
+100285,2026-06-20,Rohan Verma,Home & Kitchen,Coffee Maker,1,3728.24,Unknown,Credit Card,2026-06,Saturday,3728.24,False
+100324,2025-12-23,Priya Kumar,Home & Kitchen,Storage Boxes,-1,595.2,North,UPI,2025-12,Tuesday,-595.2,True
+101374,2026-01-02,Rohan Kumar,Home & Kitchen,Storage Boxes,1,810.36,South,Net Banking,2026-01,Friday,810.36,False
+100691,2025-08-16,Sneha Kumar,Home & Kitchen,Table Lamp,2,1195.93,East,Credit Card,2025-08,Saturday,2391.86,False
+100024,2026-02-27,Divya Sharma,Clothing,Denim Jeans,4,2037.53,South,Debit Card,2026-02,Friday,8150.12,False
+100110,2026-01-28,Sanjay Iyer,Home & Kitchen,Table Lamp,2,882.1,West,Credit Card,2026-01,Wednesday,1764.2,False
+100015,2026-04-04,Aarav Patel,Beauty,Hair Dryer,3,937.07,South,UPI,2026-04,Saturday,2811.21,False
+100102,2025-09-10,Vikram Verma,Clothing,Denim Jeans,4,1045.96,Unknown,Cash on Delivery,2025-09,Wednesday,4183.84,False
+100913,2026-01-05,Priya Kumar,Beauty,Lipstick Set,4,798.09,North,UPI,2026-01,Monday,3192.36,False
+100715,2026-07-23,Meera Rao,Clothing,Running Shoes,3,3640.66,North,UPI,2026-07,Thursday,10921.98,False
+100757,2026-01-08,Vikram Joshi,Home & Kitchen,Storage Boxes,1,318.69,North,Credit Card,2026-01,Thursday,318.69,False
+100147,2026-07-11,Isha Nair,Sports,Dumbbell Set,4,2508.77,East,Net Banking,2026-07,Saturday,10035.08,False
+101039,2025-11-06,Arjun Iyer,Clothing,Running Shoes,1,3140.45,North,Credit Card,2025-11,Thursday,3140.45,False
+100430,2026-06-27,Vikram Rao,Clothing,Winter Jacket,1,4856.31,Unknown,Cash on Delivery,2026-06,Saturday,4856.31,False
+100228,2025-12-14,Sneha Nair,Sports,Football,4,647.45,South,UPI,2025-12,Sunday,2589.8,False
+101355,2026-05-01,Kavya Mehta,Sports,Water Bottle,1,238.84,North,Credit Card,2026-05,Friday,238.84,False
+101421,2026-02-08,Aditya Gupta,Electronics,USB-C Cable,2,405.57,West,UPI,2026-02,Sunday,811.14,False
+101313,2025-08-09,Rohan Joshi,Electronics,Phone Charger,3,351.89,East,Debit Card,2025-08,Saturday,1055.67,False
+100185,2025-09-17,Divya Singh,Clothing,Running Shoes,2,2723.65,West,Credit Card,2025-09,Wednesday,5447.3,False
+101400,2025-10-21,Ananya Gupta,Home & Kitchen,Storage Boxes,1,617.47,South,Cash on Delivery,2025-10,Tuesday,617.47,False
+100705,2025-09-24,Karan Gupta,Beauty,Face Moisturizer,4,504.27,West,UPI,2025-09,Wednesday,2017.08,False
+101165,2025-09-05,Sanjay Sharma,Electronics,Bluetooth Speaker,2,2597.22,South,Net Banking,2025-09,Friday,5194.44,False
+100921,2025-08-23,Priya Mehta,Home & Kitchen,Table Lamp,2,990.68,South,UPI,2025-08,Saturday,1981.36,False
+100099,2026-06-06,Aditya Kumar,Home & Kitchen,Storage Boxes,2,890.66,West,UPI,2026-06,Saturday,1781.32,False
+100004,2026-06-24,Sneha Rao,Electronics,USB-C Cable,2,372.24,West,Debit Card,2026-06,Wednesday,744.48,False
+101307,2026-06-19,Sneha Verma,Sports,Dumbbell Set,2,2785.9,North,Cash on Delivery,2026-06,Friday,5571.8,False
+100046,2026-05-29,Sneha Nair,Electronics,Bluetooth Speaker,3,1499.54,South,Cash on Delivery,2026-05,Friday,4498.62,False
+101330,2026-03-25,Meera Patel,Clothing,Winter Jacket,1,2163.82,South,Credit Card,2026-03,Wednesday,2163.82,False
+100669,2025-12-25,Vikram Patel,Beauty,Lipstick Set,2,1010.52,West,Credit Card,2025-12,Thursday,2021.04,False
+100193,2025-09-27,Aditya Gupta,Electronics,Phone Charger,2,423.27,North,UPI,2025-09,Saturday,846.54,False
+100747,2025-10-12,Kavya Gupta,Beauty,Lipstick Set,1,462.76,Unknown,Credit Card,2025-10,Sunday,462.76,False
+101236,2026-07-09,Rohan Iyer,Home & Kitchen,Bed Sheets,2,1938.25,North,Credit Card,2026-07,Thursday,3876.5,False
+100189,2025-12-22,Aarav Nair,Home & Kitchen,Coffee Maker,1,2573.08,West,Credit Card,2025-12,Monday,2573.08,False
+100026,2025-12-14,Karan Sharma,Electronics,Phone Charger,2,510.69,Unknown,Debit Card,2025-12,Sunday,1021.38,False
+101395,2026-01-22,Rahul Singh,Electronics,Phone Charger,4,434.69,West,Unknown,2026-01,Thursday,1738.76,False
+101049,2026-01-20,Rohan Gupta,Clothing,Cotton T-Shirt,1,826.52,South,Credit Card,2026-01,Tuesday,826.52,False
+101394,2026-03-15,Rahul Singh,Electronics,Phone Charger,2,554.91,West,Credit Card,2026-03,Sunday,1109.82,False
+101180,2026-06-24,Meera Singh,Home & Kitchen,Non-stick Pan,-1,749.7,West,Net Banking,2026-06,Wednesday,-749.7,True
+100833,2026-03-30,Karan Joshi,Electronics,USB-C Cable,2,349.7,South,UPI,2026-03,Monday,699.4,False
+100922,2025-12-07,Aditya Reddy,Clothing,Hoodie,3,1408.24,East,Net Banking,2025-12,Sunday,4224.72,False
+100810,2026-01-01,Aditya Joshi,Sports,Yoga Mat,4,736.79,North,UPI,2026-01,Thursday,2947.16,False
+100829,2026-05-03,Aarav Gupta,Sports,Water Bottle,2,425.96,West,UPI,2026-05,Sunday,851.92,False
+100471,2026-05-29,Sneha Nair,Beauty,Shampoo,1,667.75,East,Cash on Delivery,2026-05,Friday,667.75,False
+101104,2025-12-19,Arjun Joshi,Beauty,Shampoo,3,285.3,South,Credit Card,2025-12,Friday,855.9000000000001,False
+100716,2026-01-26,Sanjay Kumar,Beauty,Face Moisturizer,3,879.27,South,Debit Card,2026-01,Monday,2637.81,False
+100328,2025-08-05,Sneha Gupta,Clothing,Cotton T-Shirt,2,517.98,North,Cash on Delivery,2025-08,Tuesday,1035.96,False
+100113,2026-07-27,Aditya Kumar,Clothing,Cotton T-Shirt,1,412.96,North,Debit Card,2026-07,Monday,412.96,False
+101167,2026-05-19,Pooja Joshi,Clothing,Denim Jeans,1,1045.19,West,Net Banking,2026-05,Tuesday,1045.19,False
+100051,2025-12-14,Isha Verma,Sports,Cricket Bat,1,1869.9,West,Credit Card,2025-12,Sunday,1869.9,False
+101084,2025-12-26,Aarav Sharma,Clothing,Hoodie,1,1992.03,North,Credit Card,2025-12,Friday,1992.03,False
+100249,2026-03-02,Ananya Mehta,Home & Kitchen,Storage Boxes,2,673.88,North,Credit Card,2026-03,Monday,1347.76,False
+100848,2026-04-10,Sanjay Sharma,Beauty,Shampoo,3,494.47,East,Cash on Delivery,2026-04,Friday,1483.41,False
+100500,2026-05-27,Sanjay Rao,Electronics,Wireless Earbuds,1,1582.04,West,Credit Card,2026-05,Wednesday,1582.04,False
+101023,2026-06-10,Meera Sharma,Sports,Water Bottle,2,223.95,West,Cash on Delivery,2026-06,Wednesday,447.9,False
+101384,2026-02-16,Sanjay Sharma,Clothing,Denim Jeans,3,2118.24,East,Cash on Delivery,2026-02,Monday,6354.719999999999,False
+100286,2026-05-29,Vikram Iyer,Electronics,USB-C Cable,2,241.22,West,UPI,2026-05,Friday,482.44,False
+101010,2025-11-15,Rohan Joshi,Beauty,Sunscreen SPF50,1,622.95,West,UPI,2025-11,Saturday,622.95,False
+100259,2026-04-12,Sanjay Patel,Beauty,Sunscreen SPF50,1,717.7,West,Cash on Delivery,2026-04,Sunday,717.7,False
+100945,2026-02-28,Kavya Reddy,Electronics,Bluetooth Speaker,1,1255.39,West,Net Banking,2026-02,Saturday,1255.39,False
+101058,2025-08-21,Isha Kumar,Sports,Yoga Mat,2,1049.26,East,Credit Card,2025-08,Thursday,2098.52,False
+100736,2026-06-25,Meera Singh,Electronics,Bluetooth Speaker,1,963.15,North,Debit Card,2026-06,Thursday,963.15,False
+100650,2025-09-26,Isha Nair,Clothing,Cotton T-Shirt,2,513.34,West,Credit Card,2025-09,Friday,1026.68,False
+101485,2026-04-09,Meera Mehta,Electronics,Wireless Earbuds,4,2951.63,West,Cash on Delivery,2026-04,Thursday,11806.52,False
+101145,2026-02-14,Aarav Mehta,Sports,Yoga Mat,2,847.95,West,Net Banking,2026-02,Saturday,1695.9,False
+100164,2025-09-24,Aditya Verma,Home & Kitchen,Coffee Maker,1,3282.77,South,Cash on Delivery,2025-09,Wednesday,3282.77,False
+100278,2026-04-15,Rohan Verma,Beauty,Face Moisturizer,3,620.9,North,Credit Card,2026-04,Wednesday,1862.6999999999998,False
+101492,2026-03-20,Divya Sharma,Beauty,Shampoo,1,374.03,South,Cash on Delivery,2026-03,Friday,374.03,False
+100207,2026-01-15,Isha Verma,Beauty,Lipstick Set,1,1081.99,North,UPI,2026-01,Thursday,1081.99,False
+100275,2025-09-19,Isha Mehta,Home & Kitchen,Storage Boxes,2,781.69,South,Unknown,2025-09,Friday,1563.38,False
+100840,2025-10-21,Meera Joshi,Clothing,Denim Jeans,1,1626.14,East,Debit Card,2025-10,Tuesday,1626.14,False
+100681,2026-06-16,Aarav Joshi,Electronics,Wireless Earbuds,1,3053.66,West,Credit Card,2026-06,Tuesday,3053.66,False
+100284,2026-01-04,Karan Rao,Beauty,Lipstick Set,1,1072.09,West,Cash on Delivery,2026-01,Sunday,1072.09,False
+101321,2025-11-11,Priya Gupta,Clothing,Running Shoes,2,3726.32,East,Credit Card,2025-11,Tuesday,7452.64,False
+100999,2025-12-17,Karan Kumar,Sports,Dumbbell Set,1,1938.66,North,Debit Card,2025-12,Wednesday,1938.66,False
+100020,2025-10-08,Aarav Mehta,Sports,Water Bottle,4,444.67,East,Credit Card,2025-10,Wednesday,1778.68,False
+100798,2025-08-30,Pooja Singh,Electronics,USB-C Cable,3,245.56,North,Debit Card,2025-08,Saturday,736.6800000000001,False
+100464,2026-06-30,Pooja Singh,Electronics,USB-C Cable,1,183.16,South,Debit Card,2026-06,Tuesday,183.16,False
+101097,2025-12-28,Karan Sharma,Beauty,Hair Dryer,1,1964.45,East,Credit Card,2025-12,Sunday,1964.45,False
+100397,2025-09-29,Sneha Nair,Beauty,Sunscreen SPF50,1,696.67,East,Credit Card,2025-09,Monday,696.67,False
+100416,2025-12-28,Arjun Gupta,Sports,Football,4,719.28,North,UPI,2025-12,Sunday,2877.12,False
+101262,2026-07-13,Rohan Sharma,Sports,Water Bottle,1,457.57,North,Unknown,2026-07,Monday,457.57,False
+100728,2025-12-27,Sneha Kumar,Electronics,Bluetooth Speaker,3,1169.2,South,Cash on Delivery,2025-12,Saturday,3507.6000000000004,False
+101253,2025-12-02,Isha Nair,Sports,Cricket Bat,1,1710.09,East,Cash on Delivery,2025-12,Tuesday,1710.09,False
+101491,2026-04-10,Kavya Reddy,Home & Kitchen,Non-stick Pan,1,1198.88,West,UPI,2026-04,Friday,1198.88,False
+101408,2025-09-29,Pooja Joshi,Electronics,Phone Charger,4,816.46,South,Debit Card,2025-09,Monday,3265.84,False
+101061,2026-06-10,Arjun Rao,Clothing,Running Shoes,2,1513.22,South,Credit Card,2026-06,Wednesday,3026.44,False
+101203,2025-09-15,Rohan Singh,Home & Kitchen,Table Lamp,4,783.62,North,Net Banking,2025-09,Monday,3134.48,False
+101046,2025-11-18,Isha Joshi,Beauty,Face Moisturizer,3,601.05,North,Cash on Delivery,2025-11,Tuesday,1803.1499999999999,False
+100378,2025-10-12,Ananya Nair,Home & Kitchen,Non-stick Pan,2,515.26,East,Net Banking,2025-10,Sunday,1030.52,False
+100128,2026-04-26,Kavya Verma,Sports,Cricket Bat,3,1810.72,North,Net Banking,2026-04,Sunday,5432.16,False
+100902,2026-07-23,Vikram Singh,Electronics,USB-C Cable,3,321.78,South,Cash on Delivery,2026-07,Thursday,965.3399999999999,False
+101194,2025-08-12,Sanjay Reddy,Sports,Yoga Mat,3,588.17,North,Credit Card,2025-08,Tuesday,1764.5099999999998,False
+100330,2026-04-06,Meera Verma,Home & Kitchen,Table Lamp,1,986.55,South,Debit Card,2026-04,Monday,986.55,False
+100788,2025-11-10,Pooja Reddy,Electronics,Wireless Earbuds,2,3236.66,West,Cash on Delivery,2025-11,Monday,6473.32,False
+101495,2026-01-26,Priya Joshi,Home & Kitchen,Coffee Maker,1,3049.24,South,UPI,2026-01,Monday,3049.24,False
+100151,2025-08-08,Arjun Rao,Sports,Football,1,539.55,South,Debit Card,2025-08,Friday,539.55,False
+101455,2026-07-04,Meera Gupta,Beauty,Lipstick Set,4,883.68,South,Credit Card,2026-07,Saturday,3534.72,False
+100326,2025-08-18,Kavya Singh,Clothing,Hoodie,-4,1798.98,West,UPI,2025-08,Monday,-7195.92,True
+100707,2026-05-09,Pooja Mehta,Clothing,Cotton T-Shirt,1,847.05,West,Debit Card,2026-05,Saturday,847.05,False
+101343,2025-09-02,Sanjay Reddy,Home & Kitchen,Non-stick Pan,3,886.32,West,UPI,2025-09,Tuesday,2658.96,False
+100948,2026-03-25,Sneha Sharma,Beauty,Lipstick Set,3,836.73,East,Cash on Delivery,2026-03,Wednesday,2510.19,False
+100947,2026-01-11,Meera Verma,Beauty,Face Moisturizer,3,886.3,North,Net Banking,2026-01,Sunday,2658.8999999999996,False
+101424,2025-08-31,Karan Rao,Clothing,Running Shoes,2,3896.09,West,Net Banking,2025-08,Sunday,7792.18,False
+101288,2026-01-07,Ananya Verma,Sports,Cricket Bat,2,3383.03,West,UPI,2026-01,Wednesday,6766.06,False
+100426,2026-06-13,Meera Sharma,Electronics,USB-C Cable,3,458.3,Unknown,Cash on Delivery,2026-06,Saturday,1374.9,False
+101298,2025-10-23,Pooja Sharma,Sports,Cricket Bat,4,1797.45,North,Cash on Delivery,2025-10,Thursday,7189.8,False
+100729,2026-05-16,Divya Reddy,Beauty,Sunscreen SPF50,1,663.94,North,Debit Card,2026-05,Saturday,663.94,False
+100674,2025-11-13,Divya Gupta,Beauty,Sunscreen SPF50,1,446.04,East,UPI,2025-11,Thursday,446.04,False
+101197,2025-10-24,Rohan Reddy,Sports,Yoga Mat,2,639.64,West,Net Banking,2025-10,Friday,1279.28,False
+100851,2026-02-19,Arjun Joshi,Home & Kitchen,Storage Boxes,3,583.13,South,Debit Card,2026-02,Thursday,1749.3899999999999,False
+101237,2025-09-21,Kavya Gupta,Beauty,Lipstick Set,1,639.27,North,Cash on Delivery,2025-09,Sunday,639.27,False
+100635,2025-12-05,Rahul Iyer,Electronics,USB-C Cable,1,299.48,East,Debit Card,2025-12,Friday,299.48,False
+100541,2026-01-22,Karan Gupta,Beauty,Sunscreen SPF50,2,713.63,South,Credit Card,2026-01,Thursday,1427.26,False
+100055,2025-12-26,Ananya Reddy,Beauty,Face Moisturizer,2,582.01,East,Cash on Delivery,2025-12,Friday,1164.02,False
+101360,2026-05-18,Arjun Patel,Electronics,Wireless Earbuds,2,1853.94,East,Cash on Delivery,2026-05,Monday,3707.88,False
+100912,2025-09-12,Isha Mehta,Clothing,Hoodie,2,1252.35,West,Cash on Delivery,2025-09,Friday,2504.7,False
+100351,2025-11-29,Aarav Iyer,Sports,Water Bottle,2,333.43,East,Debit Card,2025-11,Saturday,666.86,False
+100346,2025-10-07,Sneha Iyer,Home & Kitchen,Bed Sheets,1,1472.04,West,Net Banking,2025-10,Tuesday,1472.04,False
+100903,2025-09-06,Aarav Joshi,Beauty,Shampoo,3,583.15,North,Debit Card,2025-09,Saturday,1749.4499999999998,False
+100170,2025-12-02,Divya Mehta,Clothing,Running Shoes,4,3494.21,West,UPI,2025-12,Tuesday,13976.84,False
+100595,2026-01-20,Rahul Rao,Electronics,Wireless Earbuds,-4,1685.46,West,Debit Card,2026-01,Tuesday,-6741.84,True
+101188,2026-04-06,Aarav Patel,Beauty,Sunscreen SPF50,1,395.08,North,Unknown,2026-04,Monday,395.08,False
+101367,2025-09-02,Kavya Iyer,Clothing,Cotton T-Shirt,4,736.51,South,Cash on Delivery,2025-09,Tuesday,2946.04,False
+100308,2026-04-04,Pooja Joshi,Clothing,Cotton T-Shirt,1,459.94,North,Net Banking,2026-04,Saturday,459.94,False
+100264,2025-12-13,Sneha Verma,Sports,Cricket Bat,2,3129.28,South,UPI,2025-12,Saturday,6258.56,False
+100738,2025-11-03,Isha Gupta,Clothing,Cotton T-Shirt,1,700.74,West,Debit Card,2025-11,Monday,700.74,False
+101220,2026-05-29,Pooja Iyer,Clothing,Cotton T-Shirt,1,501.95,South,Cash on Delivery,2026-05,Friday,501.95,False
+100513,2026-06-29,Arjun Kumar,Sports,Football,3,1420.45,West,Debit Card,2026-06,Monday,4261.35,False
+100501,2026-04-06,Divya Rao,Home & Kitchen,Non-stick Pan,4,602.66,East,Credit Card,2026-04,Monday,2410.64,False
+101098,2025-09-16,Ananya Singh,Home & Kitchen,Coffee Maker,1,3571.31,South,UPI,2025-09,Tuesday,3571.31,False
+100546,2026-02-05,Vikram Rao,Home & Kitchen,Bed Sheets,2,1458.77,East,Net Banking,2026-02,Thursday,2917.54,False
+100498,2025-09-14,Pooja Gupta,Beauty,Sunscreen SPF50,3,740.95,East,Cash on Delivery,2025-09,Sunday,2222.8500000000004,False
+101247,2025-10-09,Sneha Reddy,Home & Kitchen,Non-stick Pan,2,558.41,East,Cash on Delivery,2025-10,Thursday,1116.82,False
+100907,2026-05-18,Karan Singh,Clothing,Cotton T-Shirt,-2,881.8,East,Credit Card,2026-05,Monday,-1763.6,True
+100410,2025-11-21,Vikram Verma,Sports,Cricket Bat,4,3362.21,Unknown,Credit Card,2025-11,Friday,13448.84,False
+100761,2025-09-30,Vikram Joshi,Clothing,Winter Jacket,2,2734.83,East,Debit Card,2025-09,Tuesday,5469.66,False
+101281,2026-01-30,Priya Iyer,Home & Kitchen,Non-stick Pan,2,907.16,South,Cash on Delivery,2026-01,Friday,1814.32,False
+100213,2025-12-15,Kavya Reddy,Electronics,Phone Charger,2,335.15,North,UPI,2025-12,Monday,670.3,False
+100838,2026-01-21,Ananya Verma,Beauty,Face Moisturizer,4,362.17,South,Debit Card,2026-01,Wednesday,1448.68,False
+101169,2026-06-26,Arjun Verma,Electronics,Laptop Stand,4,679.69,North,Credit Card,2026-06,Friday,2718.76,False
+101494,2025-10-27,Sneha Sharma,Beauty,Lipstick Set,4,1002.83,North,Credit Card,2025-10,Monday,4011.32,False
+100340,2025-10-05,Rahul Kumar,Clothing,Hoodie,4,923.87,South,Credit Card,2025-10,Sunday,3695.48,False
+100779,2025-10-22,Sneha Kumar,Electronics,Wireless Earbuds,1,2392.89,West,UPI,2025-10,Wednesday,2392.89,False
+100701,2026-05-03,Sneha Patel,Electronics,Phone Charger,3,816.83,South,Debit Card,2026-05,Sunday,2450.4900000000002,False
+100199,2025-11-05,Aarav Sharma,Electronics,USB-C Cable,1,385.94,North,UPI,2025-11,Wednesday,385.94,False
+100771,2026-05-13,Priya Singh,Sports,Yoga Mat,1,965.45,North,Net Banking,2026-05,Wednesday,965.45,False
+100367,2025-12-19,Isha Rao,Beauty,Face Moisturizer,4,755.07,South,Credit Card,2025-12,Friday,3020.28,False
+101279,2025-08-07,Arjun Verma,Electronics,Wireless Earbuds,1,2169.36,North,UPI,2025-08,Thursday,2169.36,False
+101324,2026-02-28,Karan Joshi,Home & Kitchen,Storage Boxes,2,473.99,West,Debit Card,2026-02,Saturday,947.98,False
+100463,2025-12-14,Arjun Rao,Home & Kitchen,Coffee Maker,1,3037.07,Unknown,Net Banking,2025-12,Sunday,3037.07,False
+100216,2025-10-28,Sneha Iyer,Home & Kitchen,Storage Boxes,1,420.88,North,Credit Card,2025-10,Tuesday,420.88,False
+100660,2025-12-18,Isha Verma,Beauty,Sunscreen SPF50,4,599.37,South,Cash on Delivery,2025-12,Thursday,2397.48,False
+100253,2025-08-24,Karan Singh,Electronics,Bluetooth Speaker,4,2560.87,Unknown,Credit Card,2025-08,Sunday,10243.48,False
+100152,2026-05-01,Kavya Kumar,Beauty,Shampoo,3,547.81,East,Debit Card,2026-05,Friday,1643.4299999999998,False
+100194,2025-09-07,Divya Iyer,Electronics,Phone Charger,1,860.35,Unknown,Cash on Delivery,2025-09,Sunday,860.35,False
+101443,2025-12-26,Vikram Mehta,Clothing,Winter Jacket,3,4730.75,South,Net Banking,2025-12,Friday,14192.25,False
+101292,2026-06-01,Pooja Gupta,Home & Kitchen,Coffee Maker,1,2401.23,West,Cash on Delivery,2026-06,Monday,2401.23,False
+100898,2026-02-03,Aditya Mehta,Sports,Dumbbell Set,4,1824.65,West,Debit Card,2026-02,Tuesday,7298.6,False
+100068,2025-11-26,Priya Joshi,Home & Kitchen,Non-stick Pan,3,1065.93,West,Debit Card,2025-11,Wednesday,3197.79,False
+100130,2026-03-24,Pooja Kumar,Electronics,Bluetooth Speaker,2,1885.5,West,Debit Card,2026-03,Tuesday,3771.0,False
+100344,2025-12-05,Priya Kumar,Beauty,Shampoo,1,266.09,West,Debit Card,2025-12,Friday,266.09,False
+101227,2025-11-16,Rahul Gupta,Clothing,Hoodie,3,1179.51,West,Credit Card,2025-11,Sunday,3538.5299999999997,False
+100300,2025-10-14,Priya Reddy,Electronics,Bluetooth Speaker,4,1865.85,West,Credit Card,2025-10,Tuesday,7463.4,False
+101206,2025-09-02,Isha Gupta,Beauty,Lipstick Set,4,920.23,North,Net Banking,2025-09,Tuesday,3680.92,False
+101272,2025-09-09,Vikram Rao,Clothing,Running Shoes,1,3177.59,East,Debit Card,2025-09,Tuesday,3177.59,False
+100744,2025-11-02,Kavya Sharma,Sports,Football,-4,545.78,North,Credit Card,2025-11,Sunday,-2183.12,True
+100370,2026-07-20,Meera Kumar,Clothing,Winter Jacket,2,4996.96,South,Credit Card,2026-07,Monday,9993.92,False
+100503,2026-05-28,Pooja Iyer,Beauty,Sunscreen SPF50,1,359.36,West,UPI,2026-05,Thursday,359.36,False
+100240,2026-04-01,Karan Verma,Beauty,Face Moisturizer,2,649.81,South,Net Banking,2026-04,Wednesday,1299.62,False
+100587,2026-05-17,Rohan Singh,Home & Kitchen,Table Lamp,3,791.64,North,Credit Card,2026-05,Sunday,2374.92,False
+101465,2025-09-24,Kavya Sharma,Beauty,Face Moisturizer,2,621.28,West,Cash on Delivery,2025-09,Wednesday,1242.56,False
+100187,2025-10-04,Pooja Iyer,Home & Kitchen,Bed Sheets,2,1139.08,North,Credit Card,2025-10,Saturday,2278.16,False
+100735,2025-11-07,Arjun Verma,Clothing,Hoodie,3,1440.21,South,Cash on Delivery,2025-11,Friday,4320.63,False
+101125,2026-03-26,Aditya Patel,Clothing,Hoodie,1,1293.67,Unknown,Net Banking,2026-03,Thursday,1293.67,False
+101062,2026-06-06,Kavya Joshi,Beauty,Hair Dryer,2,1376.16,North,Cash on Delivery,2026-06,Saturday,2752.32,False
+100617,2025-12-09,Aditya Mehta,Clothing,Winter Jacket,2,3266.05,South,Cash on Delivery,2025-12,Tuesday,6532.1,False
+101005,2025-11-20,Divya Nair,Sports,Water Bottle,1,250.97,North,Net Banking,2025-11,Thursday,250.97,False
+100302,2026-07-02,Kavya Joshi,Home & Kitchen,Coffee Maker,2,1584.02,Unknown,Credit Card,2026-07,Thursday,3168.04,False
+100283,2025-10-26,Vikram Joshi,Home & Kitchen,Table Lamp,2,760.52,Unknown,Debit Card,2025-10,Sunday,1521.04,False
+101150,2026-04-21,Aarav Gupta,Electronics,USB-C Cable,1,406.38,East,UPI,2026-04,Tuesday,406.38,False
+100630,2025-12-15,Sneha Mehta,Clothing,Running Shoes,1,2552.64,South,Cash on Delivery,2025-12,Monday,2552.64,False
+101123,2026-04-09,Vikram Iyer,Clothing,Running Shoes,2,3407.42,North,Net Banking,2026-04,Thursday,6814.84,False
+100531,2025-12-23,Meera Mehta,Home & Kitchen,Storage Boxes,3,450.53,Unknown,Net Banking,2025-12,Tuesday,1351.59,False
+101365,2025-09-12,Arjun Nair,Clothing,Winter Jacket,2,3828.24,West,Cash on Delivery,2025-09,Friday,7656.48,False
+100109,2025-11-01,Rohan Verma,Beauty,Sunscreen SPF50,4,515.31,West,Credit Card,2025-11,Saturday,2061.24,False
+101327,2026-04-30,Pooja Verma,Sports,Water Bottle,1,400.2,South,Net Banking,2026-04,Thursday,400.2,False
+100122,2025-11-06,Kavya Reddy,Electronics,Phone Charger,4,867.23,East,Net Banking,2025-11,Thursday,3468.92,False
+100450,2025-09-24,Pooja Iyer,Sports,Yoga Mat,1,1178.86,South,Cash on Delivery,2025-09,Wednesday,1178.86,False
+100280,2025-09-13,Priya Sharma,Home & Kitchen,Non-stick Pan,2,1053.52,West,Net Banking,2025-09,Saturday,2107.04,False
+100672,2026-01-10,Aditya Singh,Beauty,Face Moisturizer,3,351.49,South,Cash on Delivery,2026-01,Saturday,1054.47,False
+100684,2025-12-02,Karan Iyer,Electronics,Wireless Earbuds,4,1260.37,South,Net Banking,2025-12,Tuesday,5041.48,False
+100928,2026-07-04,Arjun Verma,Home & Kitchen,Table Lamp,2,506.49,South,Net Banking,2026-07,Saturday,1012.98,False
+100756,2025-12-26,Divya Patel,Electronics,Bluetooth Speaker,2,1287.68,West,Debit Card,2025-12,Friday,2575.36,False
+100511,2025-10-24,Rohan Patel,Electronics,Laptop Stand,1,774.7,East,Debit Card,2025-10,Friday,774.7,False
+100547,2025-11-12,Divya Iyer,Clothing,Winter Jacket,2,4457.55,South,UPI,2025-11,Wednesday,8915.1,False
+101301,2026-06-06,Karan Rao,Beauty,Shampoo,1,564.74,South,Credit Card,2026-06,Saturday,564.74,False
+100610,2026-04-08,Aditya Nair,Sports,Water Bottle,1,437.36,North,Credit Card,2026-04,Wednesday,437.36,False
+100335,2025-08-30,Priya Iyer,Clothing,Running Shoes,4,3821.01,West,Debit Card,2025-08,Saturday,15284.04,False
+100699,2026-03-01,Priya Iyer,Beauty,Lipstick Set,2,504.85,North,Credit Card,2026-03,Sunday,1009.7,False
+100652,2025-10-16,Meera Gupta,Home & Kitchen,Bed Sheets,1,1838.02,North,Credit Card,2025-10,Thursday,1838.02,False
+101458,2025-12-21,Sneha Iyer,Home & Kitchen,Non-stick Pan,1,1316.56,East,Unknown,2025-12,Sunday,1316.56,False
+100067,2025-12-30,Ananya Nair,Beauty,Lipstick Set,2,559.37,West,Net Banking,2025-12,Tuesday,1118.74,False
+100651,2025-11-01,Vikram Reddy,Home & Kitchen,Non-stick Pan,1,860.49,West,Net Banking,2025-11,Saturday,860.49,False
+100572,2025-10-26,Sneha Gupta,Home & Kitchen,Coffee Maker,1,1926.47,North,Net Banking,2025-10,Sunday,1926.47,False
+100562,2025-10-11,Karan Joshi,Beauty,Sunscreen SPF50,3,693.28,North,Net Banking,2025-10,Saturday,2079.84,False
+100694,2025-11-11,Rahul Iyer,Beauty,Sunscreen SPF50,2,747.29,North,Net Banking,2025-11,Tuesday,1494.58,False
+100832,2026-06-22,Aditya Joshi,Home & Kitchen,Table Lamp,3,924.95,Unknown,Cash on Delivery,2026-06,Monday,2774.8500000000004,False
+101252,2025-09-06,Isha Kumar,Sports,Football,2,1425.7,Unknown,UPI,2025-09,Saturday,2851.4,False
+100389,2025-10-24,Vikram Gupta,Clothing,Winter Jacket,1,3153.79,South,UPI,2025-10,Friday,3153.79,False
+101079,2026-05-18,Karan Rao,Home & Kitchen,Storage Boxes,3,728.23,South,Net Banking,2026-05,Monday,2184.69,False
+100920,2025-11-06,Priya Rao,Electronics,USB-C Cable,1,446.26,West,Credit Card,2025-11,Thursday,446.26,False
+100372,2026-07-14,Sanjay Singh,Clothing,Running Shoes,2,3730.15,North,Net Banking,2026-07,Tuesday,7460.3,False
+100957,2025-11-11,Karan Rao,Sports,Cricket Bat,4,2492.32,East,Net Banking,2025-11,Tuesday,9969.28,False
+100791,2025-11-07,Rohan Iyer,Home & Kitchen,Non-stick Pan,2,561.11,South,Debit Card,2025-11,Friday,1122.22,False
+100318,2026-07-02,Rohan Patel,Beauty,Hair Dryer,4,875.36,East,Net Banking,2026-07,Thursday,3501.44,False
+100964,2025-10-18,Pooja Sharma,Sports,Yoga Mat,4,441.99,North,UPI,2025-10,Saturday,1767.96,False
+101216,2026-04-02,Isha Reddy,Beauty,Shampoo,1,627.79,West,Cash on Delivery,2026-04,Thursday,627.79,False
+100683,2026-03-01,Isha Gupta,Beauty,Face Moisturizer,4,863.77,East,Debit Card,2026-03,Sunday,3455.08,False
+100558,2026-07-16,Arjun Iyer,Home & Kitchen,Coffee Maker,1,1746.02,South,Debit Card,2026-07,Thursday,1746.02,False
+100132,2025-11-15,Aditya Iyer,Home & Kitchen,Bed Sheets,3,858.44,South,Debit Card,2025-11,Saturday,2575.32,False
+101131,2026-07-26,Karan Nair,Clothing,Winter Jacket,1,4044.6,West,Credit Card,2026-07,Sunday,4044.6,False
+100664,2025-09-19,Aditya Verma,Home & Kitchen,Bed Sheets,2,1946.36,East,UPI,2025-09,Friday,3892.72,False
+100809,2026-04-05,Pooja Nair,Beauty,Hair Dryer,2,1606.35,East,Debit Card,2026-04,Sunday,3212.7,False
+100492,2026-04-08,Vikram Iyer,Beauty,Sunscreen SPF50,1,681.15,North,Debit Card,2026-04,Wednesday,681.15,False
+101306,2025-10-05,Sneha Nair,Beauty,Hair Dryer,1,1496.97,West,Credit Card,2025-10,Sunday,1496.97,False
+100717,2026-01-25,Ananya Singh,Home & Kitchen,Coffee Maker,2,1602.75,West,Net Banking,2026-01,Sunday,3205.5,False
+100465,2026-04-22,Sanjay Mehta,Home & Kitchen,Coffee Maker,1,2535.79,South,Credit Card,2026-04,Wednesday,2535.79,False
+101038,2026-07-09,Pooja Singh,Home & Kitchen,Bed Sheets,2,1594.04,West,Credit Card,2026-07,Thursday,3188.08,False
+100125,2026-04-18,Karan Kumar,Sports,Football,1,618.81,East,UPI,2026-04,Saturday,618.81,False
+101368,2026-02-06,Ananya Mehta,Electronics,Laptop Stand,2,1743.2,North,Cash on Delivery,2026-02,Friday,3486.4,False
+101499,2026-04-12,Vikram Sharma,Sports,Cricket Bat,4,1920.03,North,UPI,2026-04,Sunday,7680.12,False
+100748,2026-06-09,Aditya Gupta,Electronics,Wireless Earbuds,1,2347.49,North,Credit Card,2026-06,Tuesday,2347.49,False
+100808,2026-05-07,Ananya Reddy,Home & Kitchen,Non-stick Pan,2,658.75,East,Debit Card,2026-05,Thursday,1317.5,False
+101051,2026-02-16,Arjun Rao,Electronics,Wireless Earbuds,1,1573.27,East,Credit Card,2026-02,Monday,1573.27,False
+100386,2026-07-14,Sanjay Nair,Clothing,Running Shoes,2,2828.14,South,Debit Card,2026-07,Tuesday,5656.28,False
+100289,2025-10-29,Rahul Verma,Home & Kitchen,Non-stick Pan,2,1203.74,East,Net Banking,2025-10,Wednesday,2407.48,False
+101351,2025-11-03,Arjun Reddy,Beauty,Lipstick Set,1,899.13,East,Cash on Delivery,2025-11,Monday,899.13,False
+100887,2025-12-22,Divya Singh,Home & Kitchen,Coffee Maker,3,3673.4,North,Credit Card,2025-12,Monday,11020.2,False
+100870,2025-10-29,Isha Iyer,Electronics,USB-C Cable,4,430.83,West,UPI,2025-10,Wednesday,1723.32,False
+100053,2025-12-11,Pooja Rao,Beauty,Lipstick Set,1,959.79,North,Net Banking,2025-12,Thursday,959.79,False
+100597,2025-11-05,Meera Rao,Sports,Water Bottle,4,580.42,Unknown,Net Banking,2025-11,Wednesday,2321.68,False
+100620,2026-05-10,Pooja Patel,Electronics,Bluetooth Speaker,1,1900.3,East,Net Banking,2026-05,Sunday,1900.3,False
+100830,2025-11-20,Sneha Verma,Clothing,Denim Jeans,2,2190.56,West,Net Banking,2025-11,Thursday,4381.12,False
+100755,2026-06-04,Aarav Mehta,Clothing,Cotton T-Shirt,1,875.85,East,Net Banking,2026-06,Thursday,875.85,False
+100040,2026-06-18,Aditya Singh,Clothing,Hoodie,1,1018.91,South,Credit Card,2026-06,Thursday,1018.91,False
+100339,2026-04-23,Aarav Verma,Home & Kitchen,Bed Sheets,2,1950.15,North,Debit Card,2026-04,Thursday,3900.3,False
+100731,2026-07-04,Karan Rao,Beauty,Hair Dryer,3,887.87,South,Debit Card,2026-07,Saturday,2663.61,False
+101346,2026-01-28,Isha Verma,Electronics,Laptop Stand,4,1626.07,North,UPI,2026-01,Wednesday,6504.28,False
+101141,2025-10-25,Sanjay Joshi,Home & Kitchen,Table Lamp,2,704.75,North,Credit Card,2025-10,Saturday,1409.5,False
+100993,2025-09-20,Arjun Nair,Clothing,Hoodie,4,1912.8,West,Cash on Delivery,2025-09,Saturday,7651.2,False
+100083,2026-07-26,Aarav Joshi,Home & Kitchen,Storage Boxes,2,435.7,East,Credit Card,2026-07,Sunday,871.4,False
+100115,2025-10-11,Meera Kumar,Home & Kitchen,Coffee Maker,3,3279.52,South,Credit Card,2025-10,Saturday,9838.56,False
+101178,2026-03-15,Rahul Sharma,Home & Kitchen,Storage Boxes,1,397.17,South,Net Banking,2026-03,Sunday,397.17,False
+100353,2025-11-14,Isha Joshi,Clothing,Running Shoes,1,2100.9,East,Cash on Delivery,2025-11,Friday,2100.9,False
+100451,2026-07-27,Ananya Kumar,Clothing,Running Shoes,1,1782.11,South,Cash on Delivery,2026-07,Monday,1782.11,False
+100799,2025-10-18,Ananya Sharma,Sports,Cricket Bat,2,2327.69,East,Credit Card,2025-10,Saturday,4655.38,False
+100693,2025-09-22,Rahul Reddy,Beauty,Sunscreen SPF50,2,580.7,South,Debit Card,2025-09,Monday,1161.4,False
+100270,2025-09-08,Arjun Gupta,Home & Kitchen,Storage Boxes,2,627.97,West,UPI,2025-09,Monday,1255.94,False
+100961,2026-05-19,Priya Mehta,Beauty,Lipstick Set,1,716.43,Unknown,Debit Card,2026-05,Tuesday,716.43,False
+101275,2026-07-20,Karan Joshi,Home & Kitchen,Storage Boxes,3,630.36,West,Cash on Delivery,2026-07,Monday,1891.08,False
+101291,2026-07-31,Rahul Rao,Home & Kitchen,Bed Sheets,4,1822.64,East,Cash on Delivery,2026-07,Friday,7290.56,False
+101139,2026-06-16,Sanjay Rao,Electronics,USB-C Cable,3,172.22,West,Cash on Delivery,2026-06,Tuesday,516.66,False
+100377,2026-04-30,Arjun Iyer,Home & Kitchen,Non-stick Pan,1,1077.56,South,UPI,2026-04,Thursday,1077.56,False
+100925,2026-01-24,Aditya Rao,Electronics,Laptop Stand,3,1724.65,South,Cash on Delivery,2026-01,Saturday,5173.950000000001,False
+100096,2025-08-10,Vikram Mehta,Electronics,Phone Charger,3,635.35,North,Cash on Delivery,2025-08,Sunday,1906.0500000000002,False
+101245,2026-07-30,Vikram Reddy,Electronics,Phone Charger,2,561.07,East,Cash on Delivery,2026-07,Thursday,1122.14,False
+100484,2025-10-05,Divya Reddy,Home & Kitchen,Table Lamp,1,505.54,East,Credit Card,2025-10,Sunday,505.54,False
+101392,2025-11-09,Rohan Iyer,Electronics,USB-C Cable,2,316.05,Unknown,Cash on Delivery,2025-11,Sunday,632.1,False
+100581,2026-07-07,Karan Iyer,Beauty,Lipstick Set,1,1000.44,South,UPI,2026-07,Tuesday,1000.44,False
+100048,2025-11-16,Sneha Sharma,Electronics,USB-C Cable,2,249.52,East,Cash on Delivery,2025-11,Sunday,499.04,False
+100804,2026-05-17,Priya Singh,Home & Kitchen,Coffee Maker,3,3368.52,East,UPI,2026-05,Sunday,10105.56,False
+101137,2026-04-17,Rohan Gupta,Home & Kitchen,Storage Boxes,3,607.32,East,Cash on Delivery,2026-04,Friday,1821.96,False
+101074,2025-12-04,Rahul Mehta,Electronics,Wireless Earbuds,2,1789.85,West,UPI,2025-12,Thursday,3579.7,False
+100153,2026-05-16,Karan Nair,Beauty,Face Moisturizer,3,781.69,East,Debit Card,2026-05,Saturday,2345.07,False
+100237,2026-01-26,Isha Verma,Clothing,Denim Jeans,1,1721.37,East,Cash on Delivery,2026-01,Monday,1721.37,False
+100054,2026-06-30,Rahul Joshi,Sports,Football,4,1450.79,North,UPI,2026-06,Tuesday,5803.16,False
+100394,2025-08-27,Rahul Sharma,Home & Kitchen,Coffee Maker,2,1588.32,West,Unknown,2025-08,Wednesday,3176.64,False
+100123,2025-12-27,Kavya Nair,Home & Kitchen,Table Lamp,2,418.54,East,Credit Card,2025-12,Saturday,837.08,False
+100355,2025-12-20,Rahul Reddy,Beauty,Sunscreen SPF50,3,486.51,South,Credit Card,2025-12,Saturday,1459.53,False
+100431,2025-10-07,Karan Rao,Sports,Water Bottle,1,364.68,West,Cash on Delivery,2025-10,Tuesday,364.68,False
+100134,2026-06-27,Pooja Rao,Clothing,Cotton T-Shirt,1,882.26,South,Debit Card,2026-06,Saturday,882.26,False
+100268,2026-04-19,Sanjay Patel,Electronics,Phone Charger,2,422.4,South,Net Banking,2026-04,Sunday,844.8,False
+100385,2025-12-25,Aditya Iyer,Clothing,Hoodie,1,1951.47,West,Credit Card,2025-12,Thursday,1951.47,False
+100097,2026-06-13,Isha Patel,Beauty,Shampoo,1,313.27,North,Debit Card,2026-06,Saturday,313.27,False
+100220,2025-08-25,Rohan Iyer,Home & Kitchen,Table Lamp,1,409.12,East,Credit Card,2025-08,Monday,409.12,False
+100041,2026-04-08,Meera Patel,Electronics,USB-C Cable,1,423.92,East,Credit Card,2026-04,Wednesday,423.92,False
+100219,2025-10-12,Kavya Mehta,Sports,Yoga Mat,1,545.67,North,Cash on Delivery,2025-10,Sunday,545.67,False
+100540,2025-11-09,Kavya Verma,Beauty,Shampoo,2,367.35,West,Credit Card,2025-11,Sunday,734.7,False
+101002,2026-03-24,Kavya Singh,Home & Kitchen,Coffee Maker,4,3718.18,West,Debit Card,2026-03,Tuesday,14872.72,False
+100765,2025-12-22,Karan Rao,Sports,Football,3,869.87,South,Net Banking,2025-12,Monday,2609.61,False
+100861,2025-10-17,Arjun Patel,Sports,Yoga Mat,2,859.14,West,Debit Card,2025-10,Friday,1718.28,False
+100687,2025-11-22,Sanjay Mehta,Electronics,USB-C Cable,3,283.84,East,UPI,2025-11,Saturday,851.52,False
+100915,2026-06-24,Karan Patel,Clothing,Cotton T-Shirt,1,628.62,South,Cash on Delivery,2026-06,Wednesday,628.62,False
+100012,2025-08-17,Kavya Sharma,Electronics,Phone Charger,2,312.62,North,Credit Card,2025-08,Sunday,625.24,False
+100593,2026-02-26,Priya Verma,Electronics,Laptop Stand,1,1280.51,South,UPI,2026-02,Thursday,1280.51,False
+101078,2025-10-03,Priya Kumar,Electronics,Bluetooth Speaker,1,1800.09,South,Cash on Delivery,2025-10,Friday,1800.09,False
+101463,2026-03-30,Sneha Kumar,Sports,Dumbbell Set,1,2412.34,West,Net Banking,2026-03,Monday,2412.34,False
+100609,2025-09-19,Vikram Singh,Electronics,Phone Charger,2,735.57,West,UPI,2025-09,Friday,1471.14,False
+101278,2026-07-02,Rohan Gupta,Clothing,Denim Jeans,1,1794.98,East,Cash on Delivery,2026-07,Thursday,1794.98,False
+100665,2025-09-10,Priya Gupta,Clothing,Cotton T-Shirt,2,693.59,South,UPI,2025-09,Wednesday,1387.18,False
+100954,2026-06-20,Karan Verma,Home & Kitchen,Table Lamp,2,1029.44,South,UPI,2026-06,Saturday,2058.88,False
+100680,2026-07-04,Sneha Kumar,Electronics,Bluetooth Speaker,1,1771.76,West,Cash on Delivery,2026-07,Saturday,1771.76,False
+100983,2026-04-13,Pooja Mehta,Home & Kitchen,Bed Sheets,1,1204.07,North,Cash on Delivery,2026-04,Monday,1204.07,False
+100637,2025-09-14,Meera Nair,Clothing,Hoodie,4,1296.63,East,UPI,2025-09,Sunday,5186.52,False
+101353,2026-01-09,Divya Nair,Sports,Water Bottle,1,246.81,North,UPI,2026-01,Friday,246.81,False
+100869,2025-08-05,Karan Sharma,Beauty,Sunscreen SPF50,1,357.13,South,UPI,2025-08,Tuesday,357.13,False
+101382,2026-02-22,Rahul Mehta,Home & Kitchen,Coffee Maker,1,3003.63,East,Cash on Delivery,2026-02,Sunday,3003.63,False
+100603,2025-11-14,Aditya Joshi,Clothing,Cotton T-Shirt,1,686.42,North,Debit Card,2025-11,Friday,686.42,False
+100517,2026-02-27,Meera Rao,Sports,Dumbbell Set,2,1210.45,North,UPI,2026-02,Friday,2420.9,False
+100224,2026-06-23,Pooja Nair,Electronics,Laptop Stand,4,705.15,North,Credit Card,2026-06,Tuesday,2820.6,False
+100336,2026-07-03,Kavya Kumar,Home & Kitchen,Non-stick Pan,2,1444.6,West,UPI,2026-07,Friday,2889.2,False
+100232,2026-03-15,Ananya Nair,Home & Kitchen,Bed Sheets,2,1064.45,South,Debit Card,2026-03,Sunday,2128.9,False
+100586,2026-02-08,Vikram Nair,Beauty,Face Moisturizer,3,499.94,North,Credit Card,2026-02,Sunday,1499.82,False
+100648,2026-01-21,Aarav Sharma,Electronics,Bluetooth Speaker,1,1371.85,North,Net Banking,2026-01,Wednesday,1371.85,False
+100820,2026-03-02,Aarav Kumar,Home & Kitchen,Bed Sheets,3,1253.41,Unknown,UPI,2026-03,Monday,3760.2300000000005,False
+100468,2025-10-09,Divya Singh,Electronics,Bluetooth Speaker,1,2414.39,Unknown,UPI,2025-10,Thursday,2414.39,False
+101090,2025-08-25,Sneha Reddy,Electronics,USB-C Cable,4,422.51,North,Credit Card,2025-08,Monday,1690.04,False
+100769,2026-03-21,Arjun Gupta,Clothing,Cotton T-Shirt,4,644.18,West,Cash on Delivery,2026-03,Saturday,2576.72,False
+100658,2026-03-29,Rohan Sharma,Clothing,Cotton T-Shirt,1,473.44,West,UPI,2026-03,Sunday,473.44,False
+100297,2026-04-24,Arjun Sharma,Electronics,Phone Charger,2,658.98,Unknown,Net Banking,2026-04,Friday,1317.96,False
+100895,2026-07-06,Rohan Nair,Sports,Water Bottle,2,502.71,North,Credit Card,2026-07,Monday,1005.42,False
+101088,2026-01-12,Divya Reddy,Sports,Dumbbell Set,2,1810.37,East,Net Banking,2026-01,Monday,3620.74,False
+100473,2026-03-15,Meera Mehta,Electronics,Bluetooth Speaker,2,1380.67,North,Net Banking,2026-03,Sunday,2761.34,False
+100713,2026-01-19,Sneha Reddy,Electronics,USB-C Cable,1,388.02,North,Credit Card,2026-01,Monday,388.02,False
+100205,2026-02-18,Kavya Gupta,Sports,Football,3,562.28,East,Debit Card,2026-02,Wednesday,1686.84,False
+100003,2026-02-03,Ananya Singh,Electronics,Bluetooth Speaker,1,2368.83,East,Cash on Delivery,2026-02,Tuesday,2368.83,False
+101015,2025-12-25,Ananya Gupta,Electronics,Bluetooth Speaker,1,2045.01,South,Net Banking,2025-12,Thursday,2045.01,False
+100530,2025-12-10,Divya Kumar,Home & Kitchen,Storage Boxes,4,891.19,West,Credit Card,2025-12,Wednesday,3564.76,False
+100732,2026-01-26,Rahul Reddy,Beauty,Sunscreen SPF50,1,622.63,East,Unknown,2026-01,Monday,622.63,False
+101401,2026-06-09,Divya Kumar,Clothing,Cotton T-Shirt,2,504.96,North,Credit Card,2026-06,Tuesday,1009.92,False
+101364,2026-03-12,Aditya Kumar,Clothing,Winter Jacket,1,4301.92,West,UPI,2026-03,Thursday,4301.92,False
+100777,2025-11-21,Aditya Gupta,Home & Kitchen,Bed Sheets,4,1234.6,North,Debit Card,2025-11,Friday,4938.4,False
+101259,2026-07-08,Rohan Mehta,Home & Kitchen,Coffee Maker,1,2287.82,South,Credit Card,2026-07,Wednesday,2287.82,False
+100739,2025-08-17,Ananya Joshi,Home & Kitchen,Table Lamp,2,894.92,West,Debit Card,2025-08,Sunday,1789.84,False
+100673,2026-06-04,Pooja Reddy,Electronics,Phone Charger,2,572.75,South,Debit Card,2026-06,Thursday,1145.5,False
+100640,2026-04-20,Arjun Verma,Home & Kitchen,Non-stick Pan,1,1455.8,West,Cash on Delivery,2026-04,Monday,1455.8,False
+100708,2025-11-05,Priya Mehta,Sports,Water Bottle,1,221.26,West,Cash on Delivery,2025-11,Wednesday,221.26,False
+100825,2025-10-26,Sneha Mehta,Home & Kitchen,Storage Boxes,2,702.86,East,Debit Card,2025-10,Sunday,1405.72,False
+100157,2025-08-09,Aarav Sharma,Beauty,Sunscreen SPF50,2,357.08,East,Net Banking,2025-08,Saturday,714.16,False
+101476,2025-12-13,Priya Kumar,Home & Kitchen,Non-stick Pan,1,941.54,West,Credit Card,2025-12,Saturday,941.54,False
+100462,2026-04-08,Karan Singh,Beauty,Lipstick Set,2,416.32,West,Debit Card,2026-04,Wednesday,832.64,False
+100160,2026-07-21,Ananya Kumar,Beauty,Sunscreen SPF50,1,640.21,North,UPI,2026-07,Tuesday,640.21,False
+100305,2025-08-15,Kavya Iyer,Sports,Water Bottle,2,477.68,West,Cash on Delivery,2025-08,Friday,955.36,False
+100395,2025-12-10,Rahul Gupta,Beauty,Face Moisturizer,1,376.09,Unknown,Net Banking,2025-12,Wednesday,376.09,False
+100399,2025-12-09,Rahul Iyer,Electronics,USB-C Cable,4,373.1,East,Debit Card,2025-12,Tuesday,1492.4,False
+101170,2026-03-29,Arjun Sharma,Home & Kitchen,Non-stick Pan,1,592.48,South,Credit Card,2026-03,Sunday,592.48,False
+100621,2025-12-05,Aditya Rao,Beauty,Shampoo,3,372.59,South,Debit Card,2025-12,Friday,1117.77,False
+101047,2025-12-04,Arjun Sharma,Beauty,Hair Dryer,1,1816.01,West,Credit Card,2025-12,Thursday,1816.01,False
+101276,2026-04-18,Arjun Patel,Home & Kitchen,Coffee Maker,4,2696.88,West,Net Banking,2026-04,Saturday,10787.52,False
+101370,2025-08-09,Isha Iyer,Sports,Cricket Bat,2,2532.98,West,UPI,2025-08,Saturday,5065.96,False
+100782,2025-08-12,Arjun Joshi,Sports,Dumbbell Set,2,1191.11,East,Debit Card,2025-08,Tuesday,2382.22,False
+101016,2025-11-05,Aarav Kumar,Electronics,Phone Charger,4,813.24,North,Cash on Delivery,2025-11,Wednesday,3252.96,False
+100564,2025-11-07,Pooja Sharma,Electronics,Bluetooth Speaker,2,1098.2,South,UPI,2025-11,Friday,2196.4,False
+100457,2026-05-04,Pooja Rao,Sports,Cricket Bat,1,3023.28,East,Net Banking,2026-05,Monday,3023.28,False
+100995,2026-02-08,Karan Singh,Home & Kitchen,Table Lamp,2,447.74,North,UPI,2026-02,Sunday,895.48,False
+100478,2026-06-17,Kavya Sharma,Clothing,Running Shoes,4,3690.98,North,Net Banking,2026-06,Wednesday,14763.92,False
+101179,2025-10-21,Ananya Iyer,Electronics,Laptop Stand,1,873.84,East,Debit Card,2025-10,Tuesday,873.84,False
+101130,2025-11-27,Pooja Verma,Beauty,Shampoo,1,486.26,West,UPI,2025-11,Thursday,486.26,False
+101410,2025-12-23,Rahul Gupta,Clothing,Hoodie,1,1094.8,North,Cash on Delivery,2025-12,Tuesday,1094.8,False
+101454,2026-02-10,Arjun Gupta,Clothing,Denim Jeans,4,1282.35,North,Debit Card,2026-02,Tuesday,5129.4,False
+101083,2025-10-14,Kavya Verma,Beauty,Sunscreen SPF50,1,732.61,North,Net Banking,2025-10,Tuesday,732.61,False
+101238,2026-05-11,Arjun Singh,Sports,Cricket Bat,-2,1296.5,West,Net Banking,2026-05,Monday,-2593.0,True
+100347,2026-03-30,Isha Sharma,Electronics,Bluetooth Speaker,1,2702.99,Unknown,Credit Card,2026-03,Monday,2702.99,False
+100446,2025-12-08,Isha Sharma,Sports,Football,1,1263.59,North,UPI,2025-12,Monday,1263.59,False
+101363,2026-01-29,Rahul Nair,Electronics,Phone Charger,1,679.08,South,Net Banking,2026-01,Thursday,679.08,False
+100379,2025-10-14,Vikram Sharma,Home & Kitchen,Storage Boxes,2,835.35,West,Credit Card,2025-10,Tuesday,1670.7,False
+101319,2025-12-24,Aditya Gupta,Electronics,Phone Charger,4,805.3,East,Net Banking,2025-12,Wednesday,3221.2,False
+100638,2025-11-12,Rohan Kumar,Sports,Dumbbell Set,2,1385.86,East,Debit Card,2025-11,Wednesday,2771.72,False
+100806,2026-04-15,Divya Iyer,Sports,Cricket Bat,2,1558.12,East,UPI,2026-04,Wednesday,3116.24,False
+100231,2025-12-16,Aditya Iyer,Clothing,Winter Jacket,3,3825.97,South,Credit Card,2025-12,Tuesday,11477.91,False
+100382,2026-04-18,Sneha Gupta,Electronics,Laptop Stand,2,735.46,East,Net Banking,2026-04,Saturday,1470.92,False
+100698,2025-12-24,Karan Joshi,Electronics,Phone Charger,1,552.74,Unknown,Unknown,2025-12,Wednesday,552.74,False
+100072,2026-01-02,Kavya Mehta,Clothing,Running Shoes,2,1562.56,North,Cash on Delivery,2026-01,Friday,3125.12,False
+100070,2026-03-28,Rahul Rao,Home & Kitchen,Storage Boxes,1,601.08,East,Debit Card,2026-03,Saturday,601.08,False
+100700,2025-09-22,Sanjay Rao,Sports,Water Bottle,1,397.53,Unknown,Unknown,2025-09,Monday,397.53,False
+100602,2025-09-29,Aditya Mehta,Home & Kitchen,Table Lamp,3,1128.13,West,UPI,2025-09,Monday,3384.3900000000003,False
+100171,2026-05-02,Divya Kumar,Beauty,Hair Dryer,2,1470.93,North,Debit Card,2026-05,Saturday,2941.86,False
+100168,2026-07-22,Divya Mehta,Sports,Cricket Bat,1,3049.38,South,Debit Card,2026-07,Wednesday,3049.38,False
+100493,2026-03-26,Divya Patel,Electronics,Laptop Stand,2,1573.19,North,Net Banking,2026-03,Thursday,3146.38,False
+101480,2026-06-07,Arjun Kumar,Beauty,Sunscreen SPF50,1,661.23,West,Net Banking,2026-06,Sunday,661.23,False
+100585,2025-12-10,Isha Joshi,Beauty,Sunscreen SPF50,4,734.32,South,Net Banking,2025-12,Wednesday,2937.28,False
+100272,2025-11-03,Rohan Verma,Sports,Water Bottle,2,396.22,East,Net Banking,2025-11,Monday,792.44,False
+100960,2026-02-05,Aarav Patel,Sports,Cricket Bat,2,1854.95,North,Unknown,2026-02,Thursday,3709.9,False
+100420,2026-03-23,Priya Gupta,Home & Kitchen,Coffee Maker,1,2339.73,South,Credit Card,2026-03,Monday,2339.73,False
+100094,2025-12-23,Sanjay Rao,Electronics,USB-C Cable,1,376.14,South,Debit Card,2025-12,Tuesday,376.14,False
+101042,2026-04-16,Arjun Nair,Electronics,Wireless Earbuds,4,2310.44,South,Debit Card,2026-04,Thursday,9241.76,False
+101497,2025-12-04,Isha Verma,Electronics,Bluetooth Speaker,2,2525.1,South,Net Banking,2025-12,Thursday,5050.2,False
+100042,2026-05-31,Rahul Joshi,Clothing,Running Shoes,2,1940.34,West,Cash on Delivery,2026-05,Sunday,3880.68,False
+100056,2025-08-28,Aditya Kumar,Electronics,Phone Charger,1,451.44,North,Net Banking,2025-08,Thursday,451.44,False
+101217,2026-04-15,Rahul Verma,Sports,Yoga Mat,1,712.11,North,Credit Card,2026-04,Wednesday,712.11,False
+100930,2026-07-15,Arjun Singh,Beauty,Hair Dryer,2,1404.5,South,Debit Card,2026-07,Wednesday,2809.0,False
+100653,2025-11-02,Rahul Reddy,Beauty,Face Moisturizer,2,367.9,North,Debit Card,2025-11,Sunday,735.8,False
+100038,2026-06-30,Priya Iyer,Beauty,Lipstick Set,-2,1067.93,Unknown,Credit Card,2026-06,Tuesday,-2135.86,True
+100306,2026-02-21,Aarav Verma,Clothing,Denim Jeans,2,1960.19,East,UPI,2026-02,Saturday,3920.38,False
+101076,2025-10-06,Sneha Sharma,Beauty,Lipstick Set,4,1147.72,North,Net Banking,2025-10,Monday,4590.88,False
+100642,2025-11-05,Kavya Sharma,Clothing,Hoodie,2,1679.08,South,Debit Card,2025-11,Wednesday,3358.16,False
+100408,2025-10-11,Meera Rao,Clothing,Hoodie,1,1665.47,Unknown,Cash on Delivery,2025-10,Saturday,1665.47,False
+100166,2025-12-16,Kavya Joshi,Beauty,Sunscreen SPF50,3,700.63,South,Cash on Delivery,2025-12,Tuesday,2101.89,False
+100534,2026-07-10,Aditya Kumar,Electronics,Bluetooth Speaker,3,1685.01,North,Credit Card,2026-07,Friday,5055.03,False
+100901,2025-09-03,Meera Rao,Clothing,Cotton T-Shirt,2,679.98,South,Credit Card,2025-09,Wednesday,1359.96,False
+101448,2026-01-14,Meera Sharma,Electronics,Bluetooth Speaker,1,955.79,West,Cash on Delivery,2026-01,Wednesday,955.79,False
+101087,2025-10-13,Sanjay Sharma,Electronics,Phone Charger,1,527.67,North,Net Banking,2025-10,Monday,527.67,False
+101438,2025-12-26,Sanjay Verma,Clothing,Denim Jeans,2,1166.64,West,Net Banking,2025-12,Friday,2333.28,False
+100720,2026-01-29,Rohan Gupta,Home & Kitchen,Coffee Maker,1,3989.79,South,Credit Card,2026-01,Thursday,3989.79,False
+100649,2025-10-18,Priya Kumar,Beauty,Shampoo,2,353.69,East,Net Banking,2025-10,Saturday,707.38,False
+100316,2026-07-30,Karan Nair,Sports,Football,1,904.77,East,Debit Card,2026-07,Thursday,904.77,False
+101432,2025-08-05,Vikram Nair,Beauty,Hair Dryer,2,1399.14,West,Unknown,2025-08,Tuesday,2798.28,False
+101457,2026-05-02,Rohan Kumar,Home & Kitchen,Storage Boxes,2,824.66,Unknown,Net Banking,2026-05,Saturday,1649.32,False
+100516,2026-07-08,Karan Nair,Electronics,Laptop Stand,-3,957.55,South,Debit Card,2026-07,Wednesday,-2872.6499999999996,True
+100760,2025-11-21,Kavya Rao,Home & Kitchen,Coffee Maker,3,2639.55,West,Debit Card,2025-11,Friday,7918.650000000001,False
+100533,2025-10-08,Sanjay Joshi,Beauty,Lipstick Set,1,596.74,East,Credit Card,2025-10,Wednesday,596.74,False
+100866,2026-04-17,Aditya Joshi,Electronics,Laptop Stand,1,1126.26,North,Credit Card,2026-04,Friday,1126.26,False
+101153,2025-10-02,Rohan Verma,Clothing,Winter Jacket,2,2386.69,West,Debit Card,2025-10,Thursday,4773.38,False
+101474,2025-10-19,Pooja Kumar,Home & Kitchen,Non-stick Pan,2,633.99,North,Debit Card,2025-10,Sunday,1267.98,False
+100548,2025-09-23,Karan Joshi,Beauty,Hair Dryer,4,1769.38,East,Cash on Delivery,2025-09,Tuesday,7077.52,False
+100453,2025-09-13,Ananya Singh,Beauty,Lipstick Set,3,543.44,West,Net Banking,2025-09,Saturday,1630.3200000000002,False
+101244,2025-09-23,Rahul Verma,Beauty,Lipstick Set,1,809.78,East,Debit Card,2025-09,Tuesday,809.78,False
+100598,2025-09-11,Sanjay Nair,Home & Kitchen,Non-stick Pan,3,1469.6,West,Cash on Delivery,2025-09,Thursday,4408.799999999999,False
+101093,2026-04-28,Divya Verma,Home & Kitchen,Table Lamp,1,638.07,South,Debit Card,2026-04,Tuesday,638.07,False
+100570,2025-10-21,Sneha Gupta,Electronics,USB-C Cable,1,418.29,South,Net Banking,2025-10,Tuesday,418.29,False
+100668,2026-01-28,Isha Reddy,Electronics,Laptop Stand,1,712.94,North,Debit Card,2026-01,Wednesday,712.94,False
+100061,2026-07-06,Priya Iyer,Clothing,Winter Jacket,4,3148.91,West,Cash on Delivery,2026-07,Monday,12595.64,False
+101053,2025-08-04,Meera Mehta,Beauty,Shampoo,-1,201.86,East,Cash on Delivery,2025-08,Monday,-201.86,True
+100536,2025-12-23,Kavya Nair,Home & Kitchen,Coffee Maker,2,1724.92,West,Debit Card,2025-12,Tuesday,3449.84,False
+100181,2026-05-21,Sanjay Joshi,Home & Kitchen,Non-stick Pan,2,774.85,West,Net Banking,2026-05,Thursday,1549.7,False
+101041,2025-08-05,Pooja Gupta,Beauty,Lipstick Set,1,518.53,South,UPI,2025-08,Tuesday,518.53,False
+100244,2025-11-16,Karan Mehta,Clothing,Cotton T-Shirt,3,643.79,North,Credit Card,2025-11,Sunday,1931.37,False
+100025,2025-11-25,Arjun Rao,Electronics,Laptop Stand,4,1646.6,East,Debit Card,2025-11,Tuesday,6586.4,False
+100222,2026-07-01,Rohan Iyer,Clothing,Running Shoes,1,1902.26,West,Credit Card,2026-07,Wednesday,1902.26,False
+100955,2026-04-28,Ananya Singh,Clothing,Running Shoes,1,2908.25,South,Net Banking,2026-04,Tuesday,2908.25,False
+100105,2025-12-08,Aditya Rao,Sports,Football,2,1007.33,North,Cash on Delivery,2025-12,Monday,2014.66,False
+100971,2025-11-06,Sneha Patel,Electronics,Phone Charger,3,567.04,North,Debit Card,2025-11,Thursday,1701.12,False
+100509,2026-03-31,Sanjay Singh,Home & Kitchen,Bed Sheets,1,1764.91,North,UPI,2026-03,Tuesday,1764.91,False
+100131,2026-07-20,Isha Nair,Home & Kitchen,Storage Boxes,1,590.51,East,Debit Card,2026-07,Monday,590.51,False
+101033,2025-10-08,Vikram Sharma,Beauty,Sunscreen SPF50,4,753.46,North,Cash on Delivery,2025-10,Wednesday,3013.84,False
+100444,2026-02-07,Meera Reddy,Home & Kitchen,Bed Sheets,3,1591.08,North,UPI,2026-02,Saturday,4773.24,False
+100671,2026-03-25,Sneha Joshi,Sports,Yoga Mat,1,523.65,West,Credit Card,2026-03,Wednesday,523.65,False
+100508,2026-07-29,Ananya Nair,Electronics,USB-C Cable,1,164.69,East,UPI,2026-07,Wednesday,164.69,False
+101399,2026-06-24,Rohan Reddy,Clothing,Denim Jeans,3,1085.75,East,Net Banking,2026-06,Wednesday,3257.25,False
+100075,2026-05-17,Aarav Sharma,Beauty,Face Moisturizer,3,697.66,East,UPI,2026-05,Sunday,2092.98,False
+100036,2025-10-05,Karan Mehta,Beauty,Shampoo,2,336.47,West,UPI,2025-10,Sunday,672.94,False
+101345,2026-07-19,Sanjay Kumar,Electronics,Bluetooth Speaker,1,1060.62,North,UPI,2026-07,Sunday,1060.62,False
+100057,2025-12-06,Sanjay Verma,Electronics,Bluetooth Speaker,1,1407.41,West,Credit Card,2025-12,Saturday,1407.41,False
+100196,2025-11-04,Rohan Gupta,Clothing,Denim Jeans,2,1643.67,West,UPI,2025-11,Tuesday,3287.34,False
+101263,2026-07-24,Priya Nair,Sports,Yoga Mat,1,402.4,West,Credit Card,2026-07,Friday,402.4,False
+100737,2026-05-19,Rohan Rao,Sports,Water Bottle,2,342.59,West,Cash on Delivery,2026-05,Tuesday,685.18,False
+101152,2026-02-03,Rahul Kumar,Home & Kitchen,Storage Boxes,3,502.37,East,Net Banking,2026-02,Tuesday,1507.1100000000001,False
+101305,2025-09-16,Rohan Kumar,Clothing,Hoodie,1,1148.05,East,Credit Card,2025-09,Tuesday,1148.05,False
+100477,2026-05-31,Sanjay Rao,Clothing,Winter Jacket,4,4057.26,South,Debit Card,2026-05,Sunday,16229.04,False
+100086,2026-06-03,Pooja Kumar,Electronics,Phone Charger,1,557.95,East,Credit Card,2026-06,Wednesday,557.95,False
+100561,2025-08-05,Vikram Joshi,Clothing,Running Shoes,2,2624.93,South,Debit Card,2025-08,Tuesday,5249.86,False
+100334,2026-05-30,Aditya Mehta,Beauty,Shampoo,2,249.38,West,Net Banking,2026-05,Saturday,498.76,False
+101475,2026-02-06,Vikram Gupta,Sports,Cricket Bat,3,1569.79,East,Cash on Delivery,2026-02,Friday,4709.37,False
+101050,2025-11-05,Meera Patel,Electronics,Laptop Stand,1,1401.6,East,UPI,2025-11,Wednesday,1401.6,False
+101008,2025-09-21,Divya Joshi,Clothing,Hoodie,1,1018.13,West,Cash on Delivery,2025-09,Sunday,1018.13,False
+101182,2026-02-28,Ananya Kumar,Beauty,Face Moisturizer,2,366.34,North,Credit Card,2026-02,Saturday,732.68,False
+101187,2026-04-01,Rohan Kumar,Beauty,Sunscreen SPF50,1,546.56,Unknown,UPI,2026-04,Wednesday,546.56,False
+100538,2026-07-15,Rahul Nair,Electronics,Bluetooth Speaker,2,1393.29,North,Net Banking,2026-07,Wednesday,2786.58,False
+101481,2025-12-11,Sneha Sharma,Sports,Football,2,1493.65,Unknown,Debit Card,2025-12,Thursday,2987.3,False
+101326,2026-07-13,Rahul Singh,Home & Kitchen,Bed Sheets,1,1451.82,East,Credit Card,2026-07,Monday,1451.82,False
+100418,2026-01-14,Divya Nair,Electronics,Bluetooth Speaker,2,2270.67,East,UPI,2026-01,Wednesday,4541.34,False
+101393,2026-04-05,Divya Iyer,Electronics,Phone Charger,2,408.92,South,Debit Card,2026-04,Sunday,817.84,False
+101426,2025-12-08,Vikram Reddy,Sports,Cricket Bat,3,3234.58,North,Credit Card,2025-12,Monday,9703.74,False
+101403,2025-08-07,Karan Verma,Clothing,Denim Jeans,1,1987.74,North,Cash on Delivery,2025-08,Thursday,1987.74,False
+100573,2026-07-04,Arjun Rao,Home & Kitchen,Coffee Maker,1,2041.68,North,Net Banking,2026-07,Saturday,2041.68,False
+101376,2025-10-13,Ananya Sharma,Sports,Cricket Bat,1,3214.43,South,Unknown,2025-10,Monday,3214.43,False
+101293,2026-06-13,Aarav Kumar,Home & Kitchen,Coffee Maker,1,1697.7,North,Net Banking,2026-06,Saturday,1697.7,False
+100332,2026-07-04,Meera Joshi,Sports,Cricket Bat,1,2887.41,South,Debit Card,2026-07,Saturday,2887.41,False
+100858,2026-03-28,Karan Iyer,Electronics,Bluetooth Speaker,1,2366.99,West,UPI,2026-03,Saturday,2366.99,False
+100574,2025-10-01,Kavya Iyer,Electronics,Wireless Earbuds,4,2976.54,South,UPI,2025-10,Wednesday,11906.16,False
+101308,2025-10-18,Vikram Reddy,Beauty,Sunscreen SPF50,2,440.14,South,Unknown,2025-10,Saturday,880.28,False
+101117,2026-02-12,Vikram Singh,Clothing,Running Shoes,1,2976.28,East,Credit Card,2026-02,Thursday,2976.28,False
+101260,2026-01-20,Divya Verma,Sports,Water Bottle,-1,548.77,North,Credit Card,2026-01,Tuesday,-548.77,True
+101390,2025-12-12,Meera Joshi,Home & Kitchen,Non-stick Pan,4,1333.27,East,Net Banking,2025-12,Friday,5333.08,False
+101232,2025-08-08,Sneha Reddy,Sports,Yoga Mat,2,969.35,North,Credit Card,2025-08,Friday,1938.7,False
+100974,2025-12-22,Sneha Sharma,Electronics,Wireless Earbuds,4,2344.07,North,Credit Card,2025-12,Monday,9376.28,False
+101195,2025-11-12,Aditya Gupta,Sports,Yoga Mat,4,1052.26,East,Net Banking,2025-11,Wednesday,4209.04,False
+100008,2025-12-13,Ananya Gupta,Electronics,USB-C Cable,4,412.81,West,UPI,2025-12,Saturday,1651.24,False
+100963,2025-09-29,Vikram Kumar,Sports,Yoga Mat,3,819.74,North,UPI,2025-09,Monday,2459.2200000000003,False
+101347,2026-02-15,Ananya Reddy,Clothing,Winter Jacket,4,2955.02,South,UPI,2026-02,Sunday,11820.08,False
+101124,2025-12-13,Rahul Sharma,Clothing,Winter Jacket,2,4097.84,West,Net Banking,2025-12,Saturday,8195.68,False
+100304,2025-09-29,Ananya Kumar,Beauty,Sunscreen SPF50,1,608.71,North,Net Banking,2025-09,Monday,608.71,False
+101151,2026-03-19,Divya Sharma,Clothing,Hoodie,4,1513.15,East,Net Banking,2026-03,Thursday,6052.6,False
+100828,2026-01-09,Rohan Nair,Sports,Yoga Mat,2,905.11,East,Debit Card,2026-01,Friday,1810.22,False
+100074,2026-06-27,Kavya Iyer,Home & Kitchen,Non-stick Pan,1,1190.28,North,Debit Card,2026-06,Saturday,1190.28,False
+101018,2026-02-24,Sanjay Mehta,Beauty,Hair Dryer,2,1558.06,East,Net Banking,2026-02,Tuesday,3116.12,False
+100522,2025-10-16,Vikram Reddy,Home & Kitchen,Table Lamp,3,780.18,West,Cash on Delivery,2025-10,Thursday,2340.54,False
+100569,2026-02-27,Isha Mehta,Electronics,Bluetooth Speaker,1,2582.53,North,UPI,2026-02,Friday,2582.53,False
+100590,2026-01-02,Arjun Singh,Beauty,Sunscreen SPF50,1,667.73,South,Cash on Delivery,2026-01,Friday,667.73,False
+100088,2026-02-24,Divya Joshi,Electronics,Laptop Stand,1,622.49,Unknown,Cash on Delivery,2026-02,Tuesday,622.49,False
+101470,2025-09-24,Rohan Nair,Sports,Dumbbell Set,4,1577.12,North,Credit Card,2025-09,Wednesday,6308.48,False
+100217,2025-10-29,Sneha Verma,Beauty,Hair Dryer,1,941.45,West,Cash on Delivery,2025-10,Wednesday,941.45,False
+101102,2026-06-14,Isha Joshi,Beauty,Lipstick Set,3,777.82,North,Cash on Delivery,2026-06,Sunday,2333.46,False
+100173,2025-10-04,Vikram Iyer,Home & Kitchen,Table Lamp,3,770.45,North,Cash on Delivery,2025-10,Saturday,2311.3500000000004,False
+101404,2025-11-05,Rohan Sharma,Electronics,Wireless Earbuds,1,1480.28,South,Net Banking,2025-11,Wednesday,1480.28,False
+100221,2025-08-18,Pooja Joshi,Beauty,Sunscreen SPF50,2,508.05,South,UPI,2025-08,Monday,1016.1,False
+100319,2026-03-28,Priya Mehta,Beauty,Shampoo,4,265.64,East,Debit Card,2026-03,Saturday,1062.56,False
+101329,2025-12-14,Vikram Sharma,Beauty,Lipstick Set,4,669.34,South,Credit Card,2025-12,Sunday,2677.36,False
+101366,2026-07-06,Isha Patel,Beauty,Shampoo,1,398.82,North,Credit Card,2026-07,Monday,398.82,False
+101436,2025-10-26,Arjun Nair,Clothing,Cotton T-Shirt,-1,579.64,North,Credit Card,2025-10,Sunday,-579.64,True
+100266,2026-05-15,Sneha Kumar,Home & Kitchen,Bed Sheets,1,1897.55,East,Credit Card,2026-05,Friday,1897.55,False
+100006,2025-11-21,Rahul Verma,Clothing,Hoodie,3,1053.59,West,Net Banking,2025-11,Friday,3160.7699999999995,False
+101027,2025-12-11,Karan Joshi,Clothing,Running Shoes,3,1785.59,East,Cash on Delivery,2025-12,Thursday,5356.7699999999995,False
+100138,2025-08-06,Rahul Iyer,Clothing,Cotton T-Shirt,1,530.39,East,Net Banking,2025-08,Wednesday,530.39,False
+100163,2026-03-10,Pooja Nair,Home & Kitchen,Non-stick Pan,4,1134.12,East,Net Banking,2026-03,Tuesday,4536.48,False
+101257,2025-10-15,Aarav Mehta,Electronics,Wireless Earbuds,3,2334.78,North,UPI,2025-10,Wednesday,7004.34,False
+100594,2025-09-21,Karan Sharma,Electronics,Phone Charger,1,351.42,Unknown,Cash on Delivery,2025-09,Sunday,351.42,False
+101440,2026-02-06,Rohan Iyer,Electronics,Bluetooth Speaker,1,2710.88,North,Net Banking,2026-02,Friday,2710.88,False
+101348,2025-12-12,Aditya Reddy,Electronics,Phone Charger,1,814.29,West,Debit Card,2025-12,Friday,814.29,False
+101198,2025-10-23,Pooja Mehta,Beauty,Hair Dryer,3,2120.58,North,Debit Card,2025-10,Thursday,6361.74,False
+101450,2025-10-16,Meera Rao,Electronics,Wireless Earbuds,1,2630.69,South,Debit Card,2025-10,Thursday,2630.69,False
+100523,2025-10-24,Priya Mehta,Beauty,Sunscreen SPF50,2,454.77,West,Debit Card,2025-10,Friday,909.54,False
+100883,2025-12-03,Vikram Reddy,Sports,Football,1,1459.28,West,UPI,2025-12,Wednesday,1459.28,False
+100986,2026-05-17,Sanjay Patel,Clothing,Winter Jacket,4,4588.15,South,Cash on Delivery,2026-05,Sunday,18352.6,False
+100578,2026-06-08,Karan Mehta,Clothing,Hoodie,4,1092.86,West,Credit Card,2026-06,Monday,4371.44,False
+100927,2026-03-24,Meera Nair,Sports,Dumbbell Set,1,2974.98,West,Cash on Delivery,2026-03,Tuesday,2974.98,False
+100019,2026-01-26,Rohan Kumar,Electronics,Wireless Earbuds,2,2254.06,South,Net Banking,2026-01,Monday,4508.12,False
+100718,2025-10-15,Sneha Gupta,Beauty,Shampoo,1,461.59,Unknown,Debit Card,2025-10,Wednesday,461.59,False
+100633,2026-05-30,Ananya Verma,Home & Kitchen,Coffee Maker,2,3165.83,South,UPI,2026-05,Saturday,6331.66,False
+101460,2025-10-10,Priya Patel,Electronics,USB-C Cable,4,306.35,North,Debit Card,2025-10,Friday,1225.4,False
+100618,2026-03-11,Sneha Singh,Home & Kitchen,Coffee Maker,2,3286.11,South,Debit Card,2026-03,Wednesday,6572.22,False
+100882,2026-01-01,Pooja Rao,Electronics,Laptop Stand,2,955.8,Unknown,UPI,2026-01,Thursday,1911.6,False
+100655,2025-11-13,Kavya Verma,Beauty,Hair Dryer,3,1609.03,North,UPI,2025-11,Thursday,4827.09,False
+100982,2025-09-30,Sneha Mehta,Clothing,Cotton T-Shirt,1,408.11,North,Credit Card,2025-09,Tuesday,408.11,False
+100857,2026-05-21,Arjun Kumar,Beauty,Shampoo,2,636.98,North,Cash on Delivery,2026-05,Thursday,1273.96,False
+100137,2025-09-14,Arjun Reddy,Electronics,Phone Charger,2,774.46,West,Cash on Delivery,2025-09,Sunday,1548.92,False
+100557,2025-09-12,Sanjay Nair,Home & Kitchen,Table Lamp,2,653.62,East,Credit Card,2025-09,Friday,1307.24,False
+100697,2026-01-11,Rohan Joshi,Sports,Dumbbell Set,1,1205.84,West,Cash on Delivery,2026-01,Sunday,1205.84,False
+101251,2025-12-21,Arjun Singh,Clothing,Winter Jacket,2,3565.71,East,UPI,2025-12,Sunday,7131.42,False
+100746,2026-04-15,Kavya Kumar,Home & Kitchen,Bed Sheets,1,1714.27,East,Debit Card,2026-04,Wednesday,1714.27,False
+100893,2025-09-16,Kavya Iyer,Clothing,Running Shoes,1,3641.62,East,Credit Card,2025-09,Tuesday,3641.62,False
+101354,2025-09-08,Isha Mehta,Beauty,Shampoo,1,522.88,South,Credit Card,2025-09,Monday,522.88,False
+100368,2026-01-10,Rohan Rao,Electronics,Wireless Earbuds,3,2514.14,East,Cash on Delivery,2026-01,Saturday,7542.42,False
+101435,2025-08-05,Rahul Singh,Electronics,Bluetooth Speaker,2,1990.76,South,UPI,2025-08,Tuesday,3981.52,False
+100800,2025-08-09,Ananya Kumar,Electronics,Wireless Earbuds,3,2219.77,East,UPI,2025-08,Saturday,6659.3099999999995,False
+100327,2025-12-08,Sneha Mehta,Clothing,Running Shoes,1,2472.81,North,Net Banking,2025-12,Monday,2472.81,False
+100317,2026-07-25,Sneha Sharma,Home & Kitchen,Storage Boxes,2,612.56,South,UPI,2026-07,Saturday,1225.12,False
+101489,2025-09-27,Rahul Gupta,Clothing,Denim Jeans,4,1221.7,West,Net Banking,2025-09,Saturday,4886.8,False
+101126,2026-01-10,Kavya Singh,Electronics,Wireless Earbuds,1,2586.73,South,Net Banking,2026-01,Saturday,2586.73,False
+100528,2026-01-10,Pooja Kumar,Electronics,Bluetooth Speaker,2,1355.28,West,Credit Card,2026-01,Saturday,2710.56,False
+100526,2025-10-13,Rohan Patel,Beauty,Face Moisturizer,1,815.79,North,Net Banking,2025-10,Monday,815.79,False
+100087,2025-11-26,Divya Reddy,Home & Kitchen,Bed Sheets,1,1126.56,South,Cash on Delivery,2025-11,Wednesday,1126.56,False
+100479,2025-09-30,Vikram Patel,Clothing,Cotton T-Shirt,2,600.52,Unknown,UPI,2025-09,Tuesday,1201.04,False
+100338,2026-01-13,Karan Iyer,Sports,Cricket Bat,1,3347.1,West,Cash on Delivery,2026-01,Tuesday,3347.1,False
+100781,2026-07-27,Rahul Patel,Electronics,Laptop Stand,1,1386.33,North,Credit Card,2026-07,Monday,1386.33,False
+100657,2026-07-26,Aditya Verma,Electronics,Bluetooth Speaker,3,1122.75,North,Cash on Delivery,2026-07,Sunday,3368.25,False
+100148,2026-01-24,Sneha Mehta,Sports,Dumbbell Set,1,1827.12,West,Net Banking,2026-01,Saturday,1827.12,False
+101300,2025-11-21,Meera Reddy,Home & Kitchen,Non-stick Pan,1,1145.71,West,Net Banking,2025-11,Friday,1145.71,False
+101409,2026-03-04,Sneha Rao,Electronics,Bluetooth Speaker,1,2492.81,North,UPI,2026-03,Wednesday,2492.81,False
+100028,2025-12-13,Aditya Verma,Electronics,Phone Charger,3,604.27,East,Net Banking,2025-12,Saturday,1812.81,False
+100246,2026-05-29,Meera Gupta,Electronics,Wireless Earbuds,1,2641.38,South,Credit Card,2026-05,Friday,2641.38,False
+100365,2025-10-05,Arjun Sharma,Sports,Football,2,506.57,South,UPI,2025-10,Sunday,1013.14,False
+100783,2026-07-26,Divya Kumar,Sports,Cricket Bat,2,2066.14,East,Cash on Delivery,2026-07,Sunday,4132.28,False
+100845,2026-03-22,Sneha Verma,Electronics,Laptop Stand,1,1280.04,South,UPI,2026-03,Sunday,1280.04,False
+101212,2025-12-07,Isha Reddy,Sports,Yoga Mat,1,703.19,East,Net Banking,2025-12,Sunday,703.19,False
+100198,2026-02-01,Rohan Gupta,Electronics,Wireless Earbuds,2,1970.53,North,Cash on Delivery,2026-02,Sunday,3941.06,False
+101378,2025-11-30,Pooja Gupta,Home & Kitchen,Storage Boxes,2,630.64,Unknown,Net Banking,2025-11,Sunday,1261.28,False
+101302,2025-12-12,Pooja Reddy,Clothing,Running Shoes,3,2822.72,North,UPI,2025-12,Friday,8468.16,False
+100404,2025-09-24,Vikram Kumar,Clothing,Winter Jacket,3,3177.9,West,UPI,2025-09,Wednesday,9533.7,False
+101265,2026-05-08,Aarav Mehta,Beauty,Face Moisturizer,2,319.95,North,Cash on Delivery,2026-05,Friday,639.9,False
+100483,2026-05-14,Isha Singh,Sports,Yoga Mat,2,404.29,Unknown,UPI,2026-05,Thursday,808.58,False
+100158,2026-02-20,Arjun Joshi,Clothing,Cotton T-Shirt,2,859.02,East,Debit Card,2026-02,Friday,1718.04,False
+100315,2025-10-14,Rohan Singh,Home & Kitchen,Storage Boxes,3,592.5,East,Cash on Delivery,2025-10,Tuesday,1777.5,False
+100256,2026-01-08,Divya Rao,Electronics,Bluetooth Speaker,2,1817.85,Unknown,Credit Card,2026-01,Thursday,3635.7,False
+100007,2026-04-28,Rohan Singh,Electronics,Bluetooth Speaker,4,2092.15,West,Net Banking,2026-04,Tuesday,8368.6,False
+101211,2026-07-30,Aditya Nair,Electronics,Bluetooth Speaker,2,2481.8,West,Debit Card,2026-07,Thursday,4963.6,False
+100384,2025-09-28,Sneha Mehta,Beauty,Hair Dryer,2,1902.26,North,Net Banking,2025-09,Sunday,3804.52,False
+101371,2025-11-13,Meera Joshi,Home & Kitchen,Table Lamp,4,827.09,North,UPI,2025-11,Thursday,3308.36,False
+100177,2026-03-23,Aditya Joshi,Beauty,Hair Dryer,1,2152.28,North,Debit Card,2026-03,Monday,2152.28,False
+100984,2026-04-07,Meera Mehta,Beauty,Hair Dryer,2,1877.7,West,Credit Card,2026-04,Tuesday,3755.4,False
+100314,2025-12-19,Rahul Iyer,Home & Kitchen,Bed Sheets,2,1169.25,North,Cash on Delivery,2025-12,Friday,2338.5,False
+100357,2026-03-13,Arjun Nair,Electronics,Phone Charger,1,870.12,North,UPI,2026-03,Friday,870.12,False
+100298,2025-12-20,Rahul Kumar,Home & Kitchen,Non-stick Pan,3,654.78,West,Net Banking,2025-12,Saturday,1964.34,False
+100455,2025-09-25,Pooja Kumar,Beauty,Lipstick Set,2,780.66,East,UPI,2025-09,Thursday,1561.32,False
+100543,2025-11-04,Rohan Patel,Electronics,Laptop Stand,2,665.75,North,Net Banking,2025-11,Tuesday,1331.5,False
+100662,2025-09-24,Karan Sharma,Beauty,Shampoo,1,334.96,South,Debit Card,2025-09,Wednesday,334.96,False
+100596,2026-02-22,Karan Patel,Home & Kitchen,Table Lamp,1,702.75,North,Cash on Delivery,2026-02,Sunday,702.75,False
+100875,2026-03-25,Kavya Gupta,Electronics,Laptop Stand,2,938.76,South,Debit Card,2026-03,Wednesday,1877.52,False
+101357,2026-05-12,Ananya Joshi,Sports,Cricket Bat,1,3480.3,North,Net Banking,2026-05,Tuesday,3480.3,False
+100936,2026-01-12,Aditya Reddy,Home & Kitchen,Non-stick Pan,2,677.24,North,UPI,2026-01,Monday,1354.48,False
+100527,2026-02-28,Priya Gupta,Clothing,Cotton T-Shirt,1,707.24,West,Credit Card,2026-02,Saturday,707.24,False
+101277,2025-12-07,Vikram Reddy,Home & Kitchen,Bed Sheets,3,1826.1,West,UPI,2025-12,Sunday,5478.299999999999,False
+100159,2026-04-01,Priya Patel,Clothing,Hoodie,4,1652.45,West,Cash on Delivery,2026-04,Wednesday,6609.8,False
+100967,2026-06-30,Isha Rao,Home & Kitchen,Bed Sheets,1,954.5,North,Cash on Delivery,2026-06,Tuesday,954.5,False
+100360,2026-03-20,Priya Verma,Home & Kitchen,Bed Sheets,2,1299.75,South,Cash on Delivery,2026-03,Friday,2599.5,False
+101344,2026-06-18,Rahul Kumar,Home & Kitchen,Table Lamp,2,715.36,South,UPI,2026-06,Thursday,1430.72,False
+100202,2025-10-08,Arjun Verma,Clothing,Running Shoes,2,2420.68,South,Unknown,2025-10,Wednesday,4841.36,False
+100946,2025-08-31,Sneha Patel,Clothing,Winter Jacket,3,2020.95,North,Credit Card,2025-08,Sunday,6062.85,False
+100802,2026-01-22,Aarav Gupta,Sports,Dumbbell Set,2,2377.43,East,Net Banking,2026-01,Thursday,4754.86,False
+100112,2025-09-09,Vikram Mehta,Home & Kitchen,Bed Sheets,2,1197.71,West,Debit Card,2025-09,Tuesday,2395.42,False
+101132,2025-10-15,Pooja Nair,Electronics,Laptop Stand,1,1173.99,West,Net Banking,2025-10,Wednesday,1173.99,False
+100307,2025-12-14,Arjun Rao,Beauty,Lipstick Set,2,682.83,South,UPI,2025-12,Sunday,1365.66,False
+100874,2025-11-21,Ananya Rao,Home & Kitchen,Coffee Maker,2,2307.19,West,Net Banking,2025-11,Friday,4614.38,False
+100422,2025-08-21,Vikram Joshi,Clothing,Denim Jeans,2,1392.76,North,Cash on Delivery,2025-08,Thursday,2785.52,False
+100817,2025-11-25,Vikram Joshi,Electronics,Laptop Stand,1,1564.26,West,Cash on Delivery,2025-11,Tuesday,1564.26,False
+101299,2026-02-21,Sanjay Rao,Beauty,Lipstick Set,4,1100.25,West,Unknown,2026-02,Saturday,4401.0,False
+100980,2025-09-24,Aditya Nair,Home & Kitchen,Storage Boxes,2,862.16,East,Cash on Delivery,2025-09,Wednesday,1724.32,False
+100459,2025-11-19,Pooja Rao,Beauty,Sunscreen SPF50,2,693.81,South,Net Banking,2025-11,Wednesday,1387.62,False
+101017,2025-10-09,Kavya Reddy,Home & Kitchen,Table Lamp,1,596.63,Unknown,Credit Card,2025-10,Thursday,596.63,False
+101318,2025-10-08,Aditya Iyer,Home & Kitchen,Coffee Maker,1,1788.22,East,UPI,2025-10,Wednesday,1788.22,False
+100762,2025-11-01,Divya Gupta,Clothing,Denim Jeans,1,2051.69,West,Credit Card,2025-11,Saturday,2051.69,False
+101397,2025-12-31,Isha Singh,Beauty,Hair Dryer,1,1206.71,East,Net Banking,2025-12,Wednesday,1206.71,False
+100953,2025-11-08,Vikram Iyer,Sports,Dumbbell Set,1,2059.27,West,Credit Card,2025-11,Saturday,2059.27,False
+100449,2025-08-08,Kavya Kumar,Home & Kitchen,Bed Sheets,2,908.72,North,Credit Card,2025-08,Friday,1817.44,False
+101193,2025-12-22,Sneha Patel,Clothing,Cotton T-Shirt,1,507.17,North,Cash on Delivery,2025-12,Monday,507.17,False
+100679,2026-01-28,Ananya Verma,Home & Kitchen,Bed Sheets,1,721.05,West,Cash on Delivery,2026-01,Wednesday,721.05,False
+100692,2025-11-11,Kavya Patel,Home & Kitchen,Non-stick Pan,1,1398.57,South,Debit Card,2025-11,Tuesday,1398.57,False
+101146,2025-09-08,Isha Mehta,Beauty,Lipstick Set,-1,1059.89,North,Net Banking,2025-09,Monday,-1059.89,True
+100080,2026-01-08,Sanjay Singh,Sports,Dumbbell Set,1,1860.14,West,Credit Card,2026-01,Thursday,1860.14,False
+101333,2025-12-28,Vikram Sharma,Clothing,Denim Jeans,1,1994.58,South,Unknown,2025-12,Sunday,1994.58,False
+101025,2026-02-18,Vikram Nair,Home & Kitchen,Table Lamp,3,985.16,North,Unknown,2026-02,Wednesday,2955.48,False
+100933,2025-10-21,Sneha Gupta,Home & Kitchen,Storage Boxes,2,842.71,East,Credit Card,2025-10,Tuesday,1685.42,False
+100215,2025-09-16,Pooja Kumar,Sports,Football,1,642.1,East,UPI,2025-09,Tuesday,642.1,False
+100992,2025-08-07,Aditya Sharma,Electronics,Bluetooth Speaker,1,1284.65,East,Unknown,2025-08,Thursday,1284.65,False
+100030,2025-10-15,Rohan Nair,Electronics,Phone Charger,3,609.27,Unknown,UPI,2025-10,Wednesday,1827.81,False
+100242,2026-06-14,Ananya Rao,Home & Kitchen,Bed Sheets,1,1038.73,North,Net Banking,2026-06,Sunday,1038.73,False
+101022,2025-11-08,Pooja Sharma,Beauty,Sunscreen SPF50,1,385.16,West,Credit Card,2025-11,Saturday,385.16,False
+100641,2026-04-20,Sneha Joshi,Beauty,Sunscreen SPF50,1,623.25,South,Net Banking,2026-04,Monday,623.25,False
+100696,2026-01-12,Aarav Verma,Home & Kitchen,Coffee Maker,-1,3448.79,East,UPI,2026-01,Monday,-3448.79,True
+100209,2025-10-21,Rohan Joshi,Clothing,Denim Jeans,2,1237.76,East,Credit Card,2025-10,Tuesday,2475.52,False
+100862,2026-06-16,Divya Sharma,Home & Kitchen,Table Lamp,3,822.17,West,Net Banking,2026-06,Tuesday,2466.5099999999998,False
+100770,2025-11-22,Rahul Verma,Beauty,Sunscreen SPF50,1,571.96,North,Debit Card,2025-11,Saturday,571.96,False
+100752,2026-07-05,Rahul Mehta,Beauty,Face Moisturizer,1,669.33,North,Credit Card,2026-07,Sunday,669.33,False
+101328,2025-10-16,Sanjay Reddy,Electronics,Bluetooth Speaker,1,1199.62,North,UPI,2025-10,Thursday,1199.62,False
+100435,2026-04-03,Vikram Joshi,Home & Kitchen,Table Lamp,4,1116.78,West,Debit Card,2026-04,Friday,4467.12,False
+101336,2026-06-09,Meera Sharma,Home & Kitchen,Non-stick Pan,2,655.17,South,UPI,2026-06,Tuesday,1310.34,False
+101428,2025-10-19,Vikram Patel,Home & Kitchen,Bed Sheets,1,1813.88,West,Credit Card,2025-10,Sunday,1813.88,False
+101114,2026-02-20,Priya Singh,Clothing,Running Shoes,2,2510.53,North,Net Banking,2026-02,Friday,5021.06,False
+101391,2025-12-01,Arjun Singh,Beauty,Hair Dryer,1,1548.04,North,Credit Card,2025-12,Monday,1548.04,False
+100688,2025-09-26,Vikram Mehta,Beauty,Lipstick Set,1,927.41,North,Net Banking,2025-09,Friday,927.41,False
+100551,2025-09-26,Rahul Patel,Home & Kitchen,Storage Boxes,1,447.58,North,UPI,2025-09,Friday,447.58,False
+100544,2026-05-28,Ananya Iyer,Sports,Yoga Mat,2,762.73,North,Cash on Delivery,2026-05,Thursday,1525.46,False
+101063,2025-11-27,Ananya Mehta,Home & Kitchen,Coffee Maker,4,2941.54,South,UPI,2025-11,Thursday,11766.16,False
+101070,2026-01-15,Pooja Kumar,Sports,Football,2,1298.99,North,UPI,2026-01,Thursday,2597.98,False
+100714,2026-06-02,Isha Verma,Beauty,Lipstick Set,1,691.43,East,Net Banking,2026-06,Tuesday,691.43,False
+100403,2025-12-14,Aditya Singh,Home & Kitchen,Coffee Maker,1,3451.83,East,Credit Card,2025-12,Sunday,3451.83,False
+101285,2026-03-09,Isha Gupta,Sports,Cricket Bat,1,2032.72,East,Credit Card,2026-03,Monday,2032.72,False
+100362,2025-08-23,Aditya Verma,Electronics,Laptop Stand,1,1360.89,South,Cash on Delivery,2025-08,Saturday,1360.89,False
+100271,2025-10-19,Rahul Sharma,Beauty,Lipstick Set,1,845.28,Unknown,Cash on Delivery,2025-10,Sunday,845.28,False
+100466,2026-03-25,Divya Joshi,Beauty,Lipstick Set,2,1149.73,North,Net Banking,2026-03,Wednesday,2299.46,False
+101361,2025-11-10,Rahul Joshi,Sports,Cricket Bat,4,1552.88,North,UPI,2025-11,Monday,6211.52,False
+101121,2025-10-15,Rahul Patel,Electronics,Wireless Earbuds,2,3374.29,East,Net Banking,2025-10,Wednesday,6748.58,False
+101430,2026-07-21,Aarav Mehta,Beauty,Face Moisturizer,2,690.93,South,Debit Card,2026-07,Tuesday,1381.86,False
+100277,2025-12-11,Rahul Kumar,Beauty,Lipstick Set,1,430.31,North,Net Banking,2025-12,Thursday,430.31,False
+101359,2025-12-14,Vikram Nair,Beauty,Lipstick Set,1,1020.06,East,Unknown,2025-12,Sunday,1020.06,False
+101446,2025-09-01,Aarav Gupta,Electronics,Bluetooth Speaker,1,2393.97,West,Credit Card,2025-09,Monday,2393.97,False
+101138,2026-07-03,Aditya Rao,Beauty,Face Moisturizer,1,514.16,West,Cash on Delivery,2026-07,Friday,514.16,False
+100441,2025-11-03,Pooja Verma,Beauty,Face Moisturizer,1,692.29,South,Credit Card,2025-11,Monday,692.29,False
+100722,2026-01-08,Divya Patel,Beauty,Hair Dryer,4,1056.72,South,Net Banking,2026-01,Thursday,4226.88,False
+100786,2025-11-16,Karan Verma,Beauty,Lipstick Set,4,992.41,West,Credit Card,2025-11,Sunday,3969.64,False
+101172,2026-03-17,Sneha Sharma,Electronics,Wireless Earbuds,2,1459.23,North,Net Banking,2026-03,Tuesday,2918.46,False
+100442,2025-11-23,Aarav Gupta,Home & Kitchen,Table Lamp,4,1179.41,South,Net Banking,2025-11,Sunday,4717.64,False
+100299,2026-07-04,Rahul Gupta,Sports,Cricket Bat,2,1611.06,East,Cash on Delivery,2026-07,Saturday,3222.12,False
+100976,2026-01-12,Sneha Iyer,Electronics,USB-C Cable,4,278.55,East,Net Banking,2026-01,Monday,1114.2,False
+100375,2026-04-26,Vikram Nair,Electronics,Laptop Stand,4,1207.19,East,Cash on Delivery,2026-04,Sunday,4828.76,False
+101462,2026-06-18,Sanjay Kumar,Electronics,USB-C Cable,2,240.43,East,Debit Card,2026-06,Thursday,480.86,False
+101140,2025-12-21,Priya Mehta,Clothing,Hoodie,1,1467.73,East,Net Banking,2025-12,Sunday,1467.73,False
+101414,2026-01-16,Karan Iyer,Home & Kitchen,Storage Boxes,4,605.49,North,UPI,2026-01,Friday,2421.96,False
+101109,2026-05-09,Karan Gupta,Sports,Yoga Mat,2,1035.05,South,Cash on Delivery,2026-05,Saturday,2070.1,False
+101026,2025-10-28,Vikram Singh,Clothing,Denim Jeans,1,1502.05,Unknown,UPI,2025-10,Tuesday,1502.05,False
+100472,2025-08-11,Vikram Iyer,Sports,Cricket Bat,1,2292.16,West,Debit Card,2025-08,Monday,2292.16,False
+101241,2025-12-28,Meera Rao,Electronics,Wireless Earbuds,3,1505.21,Unknown,Cash on Delivery,2025-12,Sunday,4515.63,False
+100563,2026-04-01,Arjun Singh,Sports,Football,2,1073.88,North,Net Banking,2026-04,Wednesday,2147.76,False
+101383,2025-10-31,Divya Rao,Clothing,Denim Jeans,1,1140.19,South,Unknown,2025-10,Friday,1140.19,False
+100750,2026-07-14,Divya Singh,Sports,Dumbbell Set,1,2514.5,North,Credit Card,2026-07,Tuesday,2514.5,False
+100388,2026-02-24,Divya Verma,Home & Kitchen,Non-stick Pan,4,1361.25,West,Debit Card,2026-02,Tuesday,5445.0,False
+100022,2025-12-02,Divya Kumar,Clothing,Hoodie,2,1077.74,North,Credit Card,2025-12,Tuesday,2155.48,False
+101488,2025-08-21,Arjun Patel,Electronics,Wireless Earbuds,-4,2236.33,West,UPI,2025-08,Thursday,-8945.32,True
+101201,2025-10-18,Sanjay Kumar,Clothing,Hoodie,2,1929.11,East,UPI,2025-10,Saturday,3858.22,False
+100124,2025-11-18,Aditya Iyer,Beauty,Shampoo,3,641.23,North,Cash on Delivery,2025-11,Tuesday,1923.69,False
+100423,2025-08-07,Sanjay Rao,Beauty,Sunscreen SPF50,3,714.37,South,Credit Card,2025-08,Thursday,2143.11,False
+100773,2026-07-30,Divya Patel,Electronics,USB-C Cable,3,450.0,West,Net Banking,2026-07,Thursday,1350.0,False
+101369,2026-02-26,Rohan Joshi,Sports,Yoga Mat,4,1085.04,South,Cash on Delivery,2026-02,Thursday,4340.16,False
+100470,2025-11-30,Ananya Kumar,Clothing,Denim Jeans,3,1134.32,East,Cash on Delivery,2025-11,Sunday,3402.96,False
+100721,2025-11-05,Divya Mehta,Electronics,Phone Charger,2,852.12,East,Net Banking,2025-11,Wednesday,1704.24,False
+101048,2025-12-26,Sneha Singh,Home & Kitchen,Coffee Maker,3,3143.64,South,UPI,2025-12,Friday,9430.92,False
+101243,2026-02-23,Vikram Gupta,Clothing,Cotton T-Shirt,3,448.29,North,Net Banking,2026-02,Monday,1344.8700000000001,False
+100142,2025-08-02,Isha Verma,Beauty,Sunscreen SPF50,2,603.76,North,Cash on Delivery,2025-08,Saturday,1207.52,False
+100050,2025-10-20,Arjun Mehta,Electronics,USB-C Cable,1,486.04,South,Debit Card,2025-10,Monday,486.04,False
+100863,2026-05-22,Karan Kumar,Beauty,Shampoo,1,329.43,West,UPI,2026-05,Friday,329.43,False
+101423,2025-10-13,Sneha Sharma,Electronics,Laptop Stand,2,614.4,South,Credit Card,2025-10,Monday,1228.8,False
+101064,2026-01-22,Arjun Verma,Clothing,Denim Jeans,1,1331.86,North,Credit Card,2026-01,Thursday,1331.86,False
+100623,2025-10-06,Divya Iyer,Clothing,Hoodie,1,1599.2,North,Credit Card,2025-10,Monday,1599.2,False
+101452,2026-03-15,Rohan Joshi,Home & Kitchen,Table Lamp,4,1162.16,West,Cash on Delivery,2026-03,Sunday,4648.64,False
+100081,2026-05-15,Meera Reddy,Electronics,Wireless Earbuds,1,3113.08,North,Net Banking,2026-05,Friday,3113.08,False
+100703,2026-01-12,Kavya Joshi,Sports,Cricket Bat,3,2664.88,West,Cash on Delivery,2026-01,Monday,7994.64,False
+100482,2025-10-16,Rahul Patel,Beauty,Shampoo,3,556.67,North,Net Banking,2025-10,Thursday,1670.0099999999998,False
+100321,2026-07-19,Vikram Iyer,Home & Kitchen,Non-stick Pan,4,500.09,East,Unknown,2026-07,Sunday,2000.36,False
+101273,2025-11-23,Meera Reddy,Clothing,Cotton T-Shirt,1,853.67,South,Net Banking,2025-11,Sunday,853.67,False
+100505,2025-08-25,Divya Rao,Clothing,Denim Jeans,2,1239.38,East,UPI,2025-08,Monday,2478.76,False
+101449,2026-03-03,Isha Mehta,Home & Kitchen,Bed Sheets,1,1196.39,South,UPI,2026-03,Tuesday,1196.39,False
+100841,2026-05-26,Rahul Mehta,Clothing,Denim Jeans,1,1175.83,South,Credit Card,2026-05,Tuesday,1175.83,False
+100066,2026-01-24,Sanjay Gupta,Beauty,Lipstick Set,-3,767.66,South,Credit Card,2026-01,Saturday,-2302.98,True
+101304,2025-10-29,Sanjay Nair,Clothing,Denim Jeans,3,1202.77,Unknown,Net Banking,2025-10,Wednesday,3608.31,False
+101177,2025-10-19,Arjun Sharma,Sports,Water Bottle,4,354.95,Unknown,Credit Card,2025-10,Sunday,1419.8,False
+101350,2025-09-06,Aarav Iyer,Home & Kitchen,Non-stick Pan,1,770.96,West,Net Banking,2025-09,Saturday,770.96,False
+100801,2026-04-14,Aditya Singh,Clothing,Winter Jacket,1,4166.41,North,Credit Card,2026-04,Tuesday,4166.41,False
+101221,2026-07-22,Sneha Gupta,Home & Kitchen,Coffee Maker,1,2421.24,South,Credit Card,2026-07,Wednesday,2421.24,False
+100031,2025-10-25,Aditya Rao,Electronics,Laptop Stand,3,1097.33,West,UPI,2025-10,Saturday,3291.99,False
+100795,2025-12-21,Rohan Joshi,Beauty,Sunscreen SPF50,4,509.75,South,UPI,2025-12,Sunday,2039.0,False
+100417,2025-12-06,Rahul Iyer,Electronics,Wireless Earbuds,1,2683.18,West,Credit Card,2025-12,Saturday,2683.18,False
+100881,2025-10-17,Sneha Patel,Sports,Dumbbell Set,2,2387.39,South,Net Banking,2025-10,Friday,4774.78,False
+100632,2025-10-20,Pooja Gupta,Home & Kitchen,Table Lamp,-3,1181.15,East,Cash on Delivery,2025-10,Monday,-3543.4500000000003,True
+101342,2026-02-28,Pooja Mehta,Sports,Cricket Bat,1,2878.19,West,Debit Card,2026-02,Saturday,2878.19,False
+101094,2025-08-22,Aditya Reddy,Beauty,Face Moisturizer,1,793.22,East,Debit Card,2025-08,Friday,793.22,False
+100064,2025-08-24,Ananya Rao,Home & Kitchen,Coffee Maker,2,3366.92,South,Debit Card,2025-08,Sunday,6733.84,False
+100139,2025-11-22,Isha Verma,Beauty,Lipstick Set,3,527.77,North,Debit Card,2025-11,Saturday,1583.31,False
+101228,2025-10-03,Aarav Mehta,Sports,Dumbbell Set,4,1900.67,East,UPI,2025-10,Friday,7602.68,False
+101240,2026-05-19,Divya Reddy,Beauty,Hair Dryer,1,901.71,East,Cash on Delivery,2026-05,Tuesday,901.71,False
+100077,2025-11-15,Vikram Verma,Clothing,Winter Jacket,1,2971.31,West,Net Banking,2025-11,Saturday,2971.31,False
+100491,2026-02-23,Rohan Sharma,Home & Kitchen,Coffee Maker,4,2100.2,South,UPI,2026-02,Monday,8400.8,False
+101075,2025-09-21,Aarav Rao,Clothing,Cotton T-Shirt,1,638.01,South,Cash on Delivery,2025-09,Sunday,638.01,False
+101157,2025-09-02,Sneha Verma,Home & Kitchen,Bed Sheets,1,971.9,North,UPI,2025-09,Tuesday,971.9,False
+100532,2026-01-10,Rahul Singh,Beauty,Face Moisturizer,3,798.3,South,Net Banking,2026-01,Saturday,2394.8999999999996,False
+100065,2026-02-12,Sneha Reddy,Beauty,Shampoo,2,322.1,South,Credit Card,2026-02,Thursday,644.2,False
+100943,2026-04-29,Arjun Sharma,Electronics,Wireless Earbuds,4,1208.83,North,Cash on Delivery,2026-04,Wednesday,4835.32,False
+101280,2025-11-08,Pooja Iyer,Clothing,Denim Jeans,1,2022.85,Unknown,Credit Card,2025-11,Saturday,2022.85,False
+100296,2026-07-23,Divya Nair,Sports,Cricket Bat,1,2051.87,West,Cash on Delivery,2026-07,Thursday,2051.87,False
+100591,2026-02-20,Meera Reddy,Beauty,Face Moisturizer,2,365.56,East,UPI,2026-02,Friday,731.12,False
+100419,2026-02-15,Divya Reddy,Clothing,Cotton T-Shirt,2,635.5,South,Net Banking,2026-02,Sunday,1271.0,False
+100767,2025-12-26,Karan Patel,Clothing,Running Shoes,2,2797.84,East,Debit Card,2025-12,Friday,5595.68,False
+100892,2026-05-08,Rahul Reddy,Clothing,Hoodie,1,1390.61,South,Net Banking,2026-05,Friday,1390.61,False
+100438,2026-03-06,Divya Rao,Sports,Yoga Mat,2,572.56,East,UPI,2026-03,Friday,1145.12,False
+100261,2025-12-26,Sanjay Patel,Sports,Football,3,973.13,North,UPI,2025-12,Friday,2919.39,False
+101011,2025-08-12,Kavya Mehta,Clothing,Running Shoes,2,3001.09,North,Cash on Delivery,2025-08,Tuesday,6002.18,False
+100724,2026-04-23,Aditya Mehta,Sports,Water Bottle,4,221.41,North,Cash on Delivery,2026-04,Thursday,885.64,False
+101412,2026-04-28,Ananya Gupta,Beauty,Sunscreen SPF50,1,443.84,East,Debit Card,2026-04,Tuesday,443.84,False
+100281,2026-05-18,Rahul Nair,Beauty,Hair Dryer,1,999.44,North,UPI,2026-05,Monday,999.44,False
+100626,2025-12-29,Kavya Kumar,Clothing,Hoodie,1,1966.7,North,Debit Card,2025-12,Monday,1966.7,False
+101256,2025-08-05,Aditya Reddy,Beauty,Hair Dryer,1,1269.79,South,Net Banking,2025-08,Tuesday,1269.79,False
+101073,2026-05-08,Sanjay Singh,Sports,Dumbbell Set,4,1462.61,North,Credit Card,2026-05,Friday,5850.44,False
+101477,2025-12-30,Kavya Kumar,Beauty,Face Moisturizer,2,429.91,North,UPI,2025-12,Tuesday,859.82,False
+100188,2025-12-07,Isha Reddy,Beauty,Shampoo,1,697.85,East,Credit Card,2025-12,Sunday,697.85,False
+101226,2026-04-16,Ananya Kumar,Clothing,Hoodie,-1,1832.55,North,Cash on Delivery,2026-04,Thursday,-1832.55,True
+100251,2026-05-08,Arjun Iyer,Beauty,Shampoo,4,504.5,West,Debit Card,2026-05,Friday,2018.0,False
+100583,2026-06-07,Sneha Verma,Clothing,Winter Jacket,3,2234.49,South,UPI,2026-06,Sunday,6703.469999999999,False
+101116,2026-05-17,Meera Singh,Sports,Yoga Mat,1,1068.78,North,UPI,2026-05,Sunday,1068.78,False
+101380,2025-08-27,Arjun Rao,Beauty,Lipstick Set,1,477.67,East,Unknown,2025-08,Wednesday,477.67,False
+101286,2025-11-05,Aditya Reddy,Clothing,Winter Jacket,1,3250.5,West,UPI,2025-11,Wednesday,3250.5,False
+100514,2026-04-24,Isha Nair,Home & Kitchen,Table Lamp,3,980.08,North,Net Banking,2026-04,Friday,2940.2400000000002,False
+100985,2026-07-27,Pooja Sharma,Clothing,Cotton T-Shirt,3,627.34,East,Unknown,2026-07,Monday,1882.02,False
+101442,2025-10-02,Rahul Singh,Sports,Football,1,1097.23,West,Unknown,2025-10,Thursday,1097.23,False
+100706,2026-05-23,Rahul Singh,Sports,Football,2,703.02,South,Debit Card,2026-05,Saturday,1406.04,False
+100487,2025-12-24,Vikram Patel,Sports,Cricket Bat,1,2252.85,East,Credit Card,2025-12,Wednesday,2252.85,False
+100663,2026-04-05,Rohan Joshi,Sports,Dumbbell Set,1,2276.78,Unknown,Unknown,2026-04,Sunday,2276.78,False
+101156,2025-10-06,Isha Mehta,Beauty,Sunscreen SPF50,4,754.49,West,UPI,2025-10,Monday,3017.96,False
+101164,2025-12-12,Aditya Gupta,Beauty,Sunscreen SPF50,2,681.7,South,Credit Card,2025-12,Friday,1363.4,False
+100273,2026-06-13,Karan Iyer,Beauty,Face Moisturizer,1,509.64,East,UPI,2026-06,Saturday,509.64,False
+100685,2025-11-27,Sneha Singh,Electronics,USB-C Cable,3,300.19,East,Net Banking,2025-11,Thursday,900.5699999999999,False
+101143,2025-12-12,Kavya Nair,Sports,Football,4,1346.74,North,Debit Card,2025-12,Friday,5386.96,False
+101269,2025-08-24,Priya Joshi,Clothing,Hoodie,1,1264.13,North,Cash on Delivery,2025-08,Sunday,1264.13,False
+100877,2026-03-21,Meera Nair,Beauty,Lipstick Set,2,409.37,West,Cash on Delivery,2026-03,Saturday,818.74,False
+101069,2025-10-10,Isha Verma,Sports,Water Bottle,1,475.96,West,Credit Card,2025-10,Friday,475.96,False
+101375,2025-12-14,Ananya Singh,Home & Kitchen,Coffee Maker,2,2496.67,East,Net Banking,2025-12,Sunday,4993.34,False
+100448,2025-08-15,Arjun Joshi,Home & Kitchen,Non-stick Pan,4,1254.55,South,UPI,2025-08,Friday,5018.2,False
+100411,2025-10-16,Ananya Rao,Clothing,Cotton T-Shirt,1,486.12,South,Net Banking,2025-10,Thursday,486.12,False
+100458,2026-01-03,Sanjay Sharma,Electronics,Laptop Stand,4,1140.14,North,UPI,2026-01,Saturday,4560.56,False
+100376,2026-06-01,Ananya Sharma,Sports,Dumbbell Set,1,1410.37,East,Credit Card,2026-06,Monday,1410.37,False
+101332,2026-05-05,Aditya Nair,Sports,Water Bottle,3,275.66,North,Credit Card,2026-05,Tuesday,826.98,False
+100667,2025-10-13,Vikram Joshi,Beauty,Shampoo,2,304.41,West,Credit Card,2025-10,Monday,608.82,False
+101264,2025-12-03,Sneha Kumar,Sports,Yoga Mat,3,1164.33,East,Debit Card,2025-12,Wednesday,3492.99,False
+100149,2025-10-13,Pooja Nair,Beauty,Sunscreen SPF50,2,417.15,South,Debit Card,2025-10,Monday,834.3,False
+101271,2026-05-31,Sanjay Iyer,Home & Kitchen,Table Lamp,2,667.27,South,Credit Card,2026-05,Sunday,1334.54,False
+101297,2026-02-02,Sanjay Patel,Home & Kitchen,Coffee Maker,1,1855.22,East,Debit Card,2026-02,Monday,1855.22,False
+100733,2025-12-13,Pooja Iyer,Clothing,Denim Jeans,1,1115.85,South,UPI,2025-12,Saturday,1115.85,False
+100218,2025-08-01,Isha Verma,Home & Kitchen,Coffee Maker,4,3163.83,East,UPI,2025-08,Friday,12655.32,False
+100239,2025-08-14,Priya Joshi,Home & Kitchen,Bed Sheets,2,944.87,West,Debit Card,2025-08,Thursday,1889.74,False
+101377,2026-05-21,Ananya Nair,Sports,Dumbbell Set,4,1541.12,North,Net Banking,2026-05,Thursday,6164.48,False
+100867,2026-04-17,Karan Singh,Electronics,Laptop Stand,1,1488.77,South,UPI,2026-04,Friday,1488.77,False
+100725,2025-12-07,Pooja Verma,Electronics,Phone Charger,4,656.6,East,Credit Card,2025-12,Sunday,2626.4,False
+100192,2026-06-27,Meera Singh,Electronics,Bluetooth Speaker,2,2329.65,East,UPI,2026-06,Saturday,4659.3,False
+100792,2025-12-22,Arjun Patel,Home & Kitchen,Bed Sheets,2,1511.85,South,Credit Card,2025-12,Monday,3023.7,False
+100191,2025-10-17,Sneha Rao,Clothing,Cotton T-Shirt,1,665.25,East,UPI,2025-10,Friday,665.25,False
+100970,2026-06-14,Kavya Patel,Beauty,Sunscreen SPF50,1,602.37,North,Credit Card,2026-06,Sunday,602.37,False
+100997,2025-12-22,Vikram Mehta,Beauty,Face Moisturizer,3,637.01,North,Debit Card,2025-12,Monday,1911.03,False
+101413,2026-07-21,Pooja Singh,Electronics,USB-C Cable,4,294.12,East,Net Banking,2026-07,Tuesday,1176.48,False
+100962,2026-01-30,Sneha Verma,Beauty,Face Moisturizer,1,856.17,South,Credit Card,2026-01,Friday,856.17,False
+100644,2025-12-10,Aarav Kumar,Electronics,Phone Charger,1,431.57,North,Cash on Delivery,2025-12,Wednesday,431.57,False
+100359,2026-04-22,Kavya Kumar,Sports,Yoga Mat,4,761.29,West,Credit Card,2026-04,Wednesday,3045.16,False
+101173,2026-02-11,Arjun Sharma,Beauty,Shampoo,2,298.98,East,Net Banking,2026-02,Wednesday,597.96,False
+101479,2025-12-07,Sanjay Mehta,Electronics,Laptop Stand,1,1099.94,West,UPI,2025-12,Sunday,1099.94,False
+100016,2025-11-20,Divya Verma,Beauty,Lipstick Set,4,1141.21,West,UPI,2025-11,Thursday,4564.84,False
+100333,2025-08-23,Karan Patel,Sports,Dumbbell Set,1,2226.08,North,Net Banking,2025-08,Saturday,2226.08,False
+101229,2026-01-09,Vikram Verma,Sports,Cricket Bat,2,3048.98,North,Debit Card,2026-01,Friday,6097.96,False
+100582,2025-10-05,Rohan Rao,Beauty,Hair Dryer,2,1250.29,North,UPI,2025-10,Sunday,2500.58,False
+101447,2025-10-05,Vikram Rao,Electronics,Wireless Earbuds,2,1396.08,North,Credit Card,2025-10,Sunday,2792.16,False
+101120,2025-09-11,Priya Patel,Beauty,Hair Dryer,2,1346.94,West,Net Banking,2025-09,Thursday,2693.88,False
+100839,2026-01-17,Kavya Gupta,Home & Kitchen,Non-stick Pan,3,958.24,East,Debit Card,2026-01,Saturday,2874.7200000000003,False
+100627,2026-06-12,Priya Rao,Beauty,Shampoo,3,661.53,West,Credit Card,2026-06,Friday,1984.59,False
+101417,2026-01-26,Aarav Joshi,Beauty,Sunscreen SPF50,1,356.27,North,Net Banking,2026-01,Monday,356.27,False
+100323,2025-09-05,Rahul Gupta,Home & Kitchen,Non-stick Pan,1,922.24,East,Cash on Delivery,2025-09,Friday,922.24,False
+100824,2025-11-19,Kavya Verma,Electronics,Bluetooth Speaker,1,1984.7,North,Debit Card,2025-11,Wednesday,1984.7,False
+101249,2026-03-14,Priya Verma,Electronics,Phone Charger,1,411.56,East,UPI,2026-03,Saturday,411.56,False
+100631,2025-10-04,Aditya Reddy,Clothing,Hoodie,4,1726.2,North,Credit Card,2025-10,Saturday,6904.8,False
+101056,2025-09-17,Aarav Sharma,Home & Kitchen,Non-stick Pan,3,998.29,East,Debit Card,2025-09,Wednesday,2994.87,False
+101199,2026-07-20,Kavya Reddy,Electronics,Phone Charger,2,556.29,West,Debit Card,2026-07,Monday,1112.58,False
+100778,2025-09-16,Karan Reddy,Sports,Dumbbell Set,4,2072.03,North,Credit Card,2025-09,Tuesday,8288.12,False
+101296,2025-10-18,Divya Nair,Home & Kitchen,Bed Sheets,4,977.54,West,UPI,2025-10,Saturday,3910.16,False
+100939,2025-12-13,Arjun Rao,Sports,Yoga Mat,1,987.71,West,Cash on Delivery,2025-12,Saturday,987.71,False
+100855,2026-02-16,Pooja Verma,Beauty,Lipstick Set,1,485.47,West,Credit Card,2026-02,Monday,485.47,False
+100437,2025-11-13,Priya Mehta,Electronics,USB-C Cable,2,288.05,East,Cash on Delivery,2025-11,Thursday,576.1,False
+100119,2025-12-07,Karan Joshi,Sports,Dumbbell Set,2,1342.4,North,Credit Card,2025-12,Sunday,2684.8,False
+101077,2025-11-21,Sanjay Nair,Clothing,Denim Jeans,2,1159.15,South,Credit Card,2025-11,Friday,2318.3,False
+101034,2025-12-01,Karan Patel,Home & Kitchen,Storage Boxes,1,352.51,North,Net Banking,2025-12,Monday,352.51,False
+101186,2025-10-20,Aarav Iyer,Beauty,Hair Dryer,1,1155.26,South,UPI,2025-10,Monday,1155.26,False
+100790,2025-08-03,Karan Singh,Clothing,Denim Jeans,4,1629.25,South,UPI,2025-08,Sunday,6517.0,False
+100341,2026-07-20,Rohan Verma,Home & Kitchen,Non-stick Pan,2,1070.49,East,Cash on Delivery,2026-07,Monday,2140.98,False
+100815,2025-08-23,Aditya Patel,Home & Kitchen,Bed Sheets,1,1351.89,South,UPI,2025-08,Saturday,1351.89,False
+100002,2026-06-18,Ananya Singh,Home & Kitchen,Storage Boxes,1,458.71,North,Net Banking,2026-06,Thursday,458.71,False
+100229,2026-06-16,Karan Gupta,Home & Kitchen,Non-stick Pan,2,587.03,West,Credit Card,2026-06,Tuesday,1174.06,False
+101144,2026-06-08,Sneha Singh,Home & Kitchen,Table Lamp,1,542.32,South,UPI,2026-06,Monday,542.32,False
+100774,2026-04-08,Sneha Gupta,Sports,Dumbbell Set,2,2275.43,South,Debit Card,2026-04,Wednesday,4550.86,False
+100076,2025-10-29,Aarav Gupta,Clothing,Hoodie,4,1751.81,South,UPI,2025-10,Wednesday,7007.24,False
+101411,2026-05-07,Meera Patel,Sports,Water Bottle,1,363.84,Unknown,UPI,2026-05,Thursday,363.84,False
+100900,2025-08-28,Meera Verma,Home & Kitchen,Non-stick Pan,2,1307.25,South,Cash on Delivery,2025-08,Thursday,2614.5,False
+101231,2025-10-20,Vikram Patel,Clothing,Winter Jacket,2,2706.4,West,Credit Card,2025-10,Monday,5412.8,False
+100371,2026-07-11,Aarav Reddy,Home & Kitchen,Non-stick Pan,1,613.84,South,Debit Card,2026-07,Saturday,613.84,False
+100180,2026-03-16,Pooja Singh,Electronics,Laptop Stand,4,763.84,West,Cash on Delivery,2026-03,Monday,3055.36,False
+101453,2025-09-25,Arjun Iyer,Beauty,Face Moisturizer,2,697.43,North,Credit Card,2025-09,Thursday,1394.86,False
+100091,2026-03-29,Karan Mehta,Beauty,Sunscreen SPF50,4,689.5,East,UPI,2026-03,Sunday,2758.0,False
+100941,2025-11-30,Sneha Iyer,Electronics,Bluetooth Speaker,1,2431.83,North,Unknown,2025-11,Sunday,2431.83,False
+100577,2026-06-04,Ananya Verma,Clothing,Running Shoes,2,2253.84,South,Debit Card,2026-06,Thursday,4507.68,False
+100978,2026-06-20,Priya Iyer,Beauty,Sunscreen SPF50,4,689.17,South,Net Banking,2026-06,Saturday,2756.68,False
+100819,2025-10-02,Sanjay Singh,Sports,Water Bottle,4,279.05,North,Cash on Delivery,2025-10,Thursday,1116.2,False
+101115,2026-06-05,Kavya Kumar,Beauty,Shampoo,1,574.64,South,Debit Card,2026-06,Friday,574.64,False
+101133,2025-09-14,Sneha Nair,Beauty,Hair Dryer,3,1001.08,East,Unknown,2025-09,Sunday,3003.2400000000002,False
+101312,2026-04-01,Meera Singh,Beauty,Shampoo,3,485.46,Unknown,Debit Card,2026-04,Wednesday,1456.3799999999999,False
+101303,2026-06-12,Pooja Nair,Electronics,USB-C Cable,2,375.71,East,UPI,2026-06,Friday,751.42,False
+100062,2026-02-26,Sanjay Patel,Clothing,Winter Jacket,1,4896.06,West,Credit Card,2026-02,Thursday,4896.06,False
+100589,2026-07-06,Vikram Gupta,Electronics,Bluetooth Speaker,2,1396.53,South,Net Banking,2026-07,Monday,2793.06,False
+100886,2025-11-24,Sanjay Singh,Home & Kitchen,Non-stick Pan,1,881.5,South,Cash on Delivery,2025-11,Monday,881.5,False
+100968,2026-02-01,Isha Verma,Beauty,Face Moisturizer,4,745.69,South,Net Banking,2026-02,Sunday,2982.76,False
+101142,2026-06-10,Aditya Nair,Home & Kitchen,Bed Sheets,2,1026.57,South,Debit Card,2026-06,Wednesday,2053.14,False
+100785,2025-12-24,Pooja Joshi,Electronics,Wireless Earbuds,1,2490.04,South,Credit Card,2025-12,Wednesday,2490.04,False
+101168,2025-10-13,Aditya Sharma,Home & Kitchen,Storage Boxes,1,514.42,North,UPI,2025-10,Monday,514.42,False
+100311,2026-02-07,Pooja Singh,Home & Kitchen,Table Lamp,1,1166.82,South,Cash on Delivery,2026-02,Saturday,1166.82,False
+101223,2026-02-20,Pooja Mehta,Clothing,Denim Jeans,2,2121.59,North,Cash on Delivery,2026-02,Friday,4243.18,False
+100301,2025-12-16,Aditya Joshi,Home & Kitchen,Non-stick Pan,3,1109.03,East,Net Banking,2025-12,Tuesday,3327.09,False
+100689,2026-02-28,Arjun Singh,Clothing,Cotton T-Shirt,4,438.69,North,Cash on Delivery,2026-02,Saturday,1754.76,False
+100812,2026-05-12,Arjun Singh,Clothing,Hoodie,1,1238.28,North,UPI,2026-05,Tuesday,1238.28,False
+100236,2026-04-20,Kavya Mehta,Clothing,Winter Jacket,1,4339.49,Unknown,Unknown,2026-04,Monday,4339.49,False
+101334,2026-06-30,Aditya Kumar,Clothing,Running Shoes,2,3285.51,North,Credit Card,2026-06,Tuesday,6571.02,False
+100499,2026-05-03,Vikram Mehta,Electronics,Bluetooth Speaker,1,2532.12,South,Cash on Delivery,2026-05,Sunday,2532.12,False
+101261,2025-12-07,Sanjay Gupta,Sports,Water Bottle,2,376.06,North,Cash on Delivery,2025-12,Sunday,752.12,False
+100794,2026-01-15,Priya Reddy,Clothing,Running Shoes,1,3686.54,West,Cash on Delivery,2026-01,Thursday,3686.54,False
+101162,2026-03-07,Arjun Verma,Clothing,Denim Jeans,2,1186.23,West,UPI,2026-03,Saturday,2372.46,False
+100990,2026-07-07,Divya Patel,Electronics,Laptop Stand,1,1168.39,North,Credit Card,2026-07,Tuesday,1168.39,False
+101044,2026-06-30,Kavya Iyer,Electronics,Laptop Stand,2,1595.46,South,Cash on Delivery,2026-06,Tuesday,3190.92,False
+100934,2025-10-15,Rahul Verma,Sports,Cricket Bat,2,1564.04,South,Credit Card,2025-10,Wednesday,3128.08,False
+100387,2026-05-09,Aditya Reddy,Home & Kitchen,Non-stick Pan,2,1082.73,East,Credit Card,2026-05,Saturday,2165.46,False
+100390,2026-05-10,Divya Joshi,Clothing,Running Shoes,4,3650.38,South,Cash on Delivery,2026-05,Sunday,14601.52,False
+100743,2025-08-30,Meera Iyer,Sports,Dumbbell Set,1,1231.17,South,Debit Card,2025-08,Saturday,1231.17,False
+100352,2026-07-03,Rahul Nair,Home & Kitchen,Table Lamp,4,1112.32,South,Debit Card,2026-07,Friday,4449.28,False
+100235,2025-12-11,Sneha Rao,Electronics,Wireless Earbuds,2,1756.46,East,Debit Card,2025-12,Thursday,3512.92,False
+101295,2025-12-05,Isha Sharma,Sports,Yoga Mat,2,612.56,East,Net Banking,2025-12,Friday,1225.12,False
+100480,2025-12-07,Rahul Gupta,Beauty,Face Moisturizer,1,434.69,West,Cash on Delivery,2025-12,Sunday,434.69,False
+100567,2025-11-21,Pooja Rao,Beauty,Hair Dryer,2,1930.59,West,Net Banking,2025-11,Friday,3861.18,False
+101473,2025-09-26,Kavya Kumar,Sports,Cricket Bat,1,3167.7,East,Debit Card,2025-09,Friday,3167.7,False
+101189,2025-12-23,Rohan Verma,Home & Kitchen,Storage Boxes,4,441.57,East,Net Banking,2025-12,Tuesday,1766.28,False
+100120,2025-10-20,Aditya Gupta,Sports,Water Bottle,1,456.76,West,Credit Card,2025-10,Monday,456.76,False
+101309,2026-01-29,Vikram Verma,Electronics,USB-C Cable,1,252.21,South,UPI,2026-01,Thursday,252.21,False
+101024,2026-05-17,Divya Kumar,Sports,Football,2,623.3,North,Net Banking,2026-05,Sunday,1246.6,False
+100926,2025-08-11,Sneha Singh,Beauty,Hair Dryer,1,2031.22,East,UPI,2025-08,Monday,2031.22,False
+100515,2025-12-11,Divya Kumar,Sports,Football,4,758.69,North,Credit Card,2025-12,Thursday,3034.76,False
+100223,2025-08-26,Rahul Mehta,Clothing,Denim Jeans,2,1491.14,East,Debit Card,2025-08,Tuesday,2982.28,False
+101122,2025-11-15,Meera Nair,Sports,Cricket Bat,3,2676.77,East,Debit Card,2025-11,Saturday,8030.3099999999995,False
+100613,2025-09-30,Pooja Patel,Sports,Dumbbell Set,-3,1810.66,North,UPI,2025-09,Tuesday,-5431.9800000000005,True
+100843,2025-10-01,Isha Nair,Beauty,Face Moisturizer,1,701.25,South,UPI,2025-10,Wednesday,701.25,False
+100052,2026-01-05,Rahul Reddy,Beauty,Face Moisturizer,3,626.74,North,Credit Card,2026-01,Monday,1880.22,False
+100485,2026-01-09,Rahul Kumar,Beauty,Lipstick Set,1,1122.23,East,Cash on Delivery,2026-01,Friday,1122.23,False
+101451,2025-08-02,Vikram Rao,Beauty,Hair Dryer,1,1036.71,South,Cash on Delivery,2025-08,Saturday,1036.71,False
+100818,2026-02-13,Meera Patel,Beauty,Hair Dryer,2,1321.96,South,Cash on Delivery,2026-02,Friday,2643.92,False
+100155,2026-05-05,Sneha Reddy,Beauty,Sunscreen SPF50,3,557.37,West,UPI,2026-05,Tuesday,1672.1100000000001,False
+100600,2025-08-15,Sneha Mehta,Electronics,Laptop Stand,1,1395.17,North,Credit Card,2025-08,Friday,1395.17,False
+101218,2026-05-14,Pooja Joshi,Electronics,Wireless Earbuds,-2,2949.13,West,Cash on Delivery,2026-05,Thursday,-5898.26,True
+100248,2025-10-03,Arjun Verma,Beauty,Face Moisturizer,3,437.05,North,Net Banking,2025-10,Friday,1311.15,False
+101387,2025-10-27,Meera Kumar,Home & Kitchen,Storage Boxes,3,685.52,East,Debit Card,2025-10,Monday,2056.56,False
+100542,2025-08-18,Sanjay Joshi,Electronics,USB-C Cable,4,366.85,North,Credit Card,2025-08,Monday,1467.4,False
+100793,2025-11-27,Rahul Verma,Beauty,Lipstick Set,4,860.52,West,UPI,2025-11,Thursday,3442.08,False
+101106,2025-11-13,Aarav Sharma,Electronics,Wireless Earbuds,2,2916.59,South,Credit Card,2025-11,Thursday,5833.18,False
+100628,2025-10-05,Arjun Patel,Clothing,Running Shoes,1,2386.33,South,Cash on Delivery,2025-10,Sunday,2386.33,False
+100150,2025-09-17,Karan Mehta,Sports,Football,1,634.09,North,Cash on Delivery,2025-09,Wednesday,634.09,False
+100291,2025-09-28,Ananya Mehta,Home & Kitchen,Coffee Maker,1,1875.6,South,Cash on Delivery,2025-09,Sunday,1875.6,False
+100381,2026-07-07,Rahul Iyer,Beauty,Sunscreen SPF50,1,454.26,West,UPI,2026-07,Tuesday,454.26,False
+100686,2026-06-18,Arjun Patel,Beauty,Lipstick Set,1,1069.87,North,Credit Card,2026-06,Thursday,1069.87,False
+100897,2025-10-01,Kavya Nair,Electronics,Laptop Stand,3,869.36,West,UPI,2025-10,Wednesday,2608.08,False
+100854,2026-01-14,Meera Sharma,Clothing,Denim Jeans,1,1794.47,East,Cash on Delivery,2026-01,Wednesday,1794.47,False
+101071,2026-02-22,Divya Gupta,Beauty,Shampoo,3,293.69,East,Net Banking,2026-02,Sunday,881.0699999999999,False
+101159,2025-12-12,Sneha Reddy,Beauty,Sunscreen SPF50,1,583.41,East,Cash on Delivery,2025-12,Friday,583.41,False
+101389,2025-10-12,Pooja Nair,Sports,Yoga Mat,2,606.66,East,UPI,2025-10,Sunday,1213.32,False
+100891,2026-03-22,Karan Patel,Beauty,Face Moisturizer,1,429.62,East,Cash on Delivery,2026-03,Sunday,429.62,False
+100615,2026-07-22,Isha Mehta,Electronics,Bluetooth Speaker,2,1471.14,West,UPI,2026-07,Wednesday,2942.28,False
+100154,2026-04-13,Karan Nair,Sports,Football,1,1220.01,West,Net Banking,2026-04,Monday,1220.01,False
+100322,2025-12-06,Meera Nair,Beauty,Lipstick Set,-4,877.6,West,Net Banking,2025-12,Saturday,-3510.4,True
+101174,2025-12-17,Sneha Patel,Home & Kitchen,Storage Boxes,4,362.18,North,Debit Card,2025-12,Wednesday,1448.72,False
+100082,2025-11-23,Ananya Joshi,Beauty,Face Moisturizer,2,881.04,South,UPI,2025-11,Sunday,1762.08,False
+100512,2026-01-08,Isha Singh,Clothing,Winter Jacket,3,2173.43,West,Net Banking,2026-01,Thursday,6520.289999999999,False
+101158,2025-10-21,Rohan Kumar,Home & Kitchen,Storage Boxes,2,355.56,South,Cash on Delivery,2025-10,Tuesday,711.12,False
+100929,2026-06-16,Pooja Patel,Beauty,Lipstick Set,1,915.2,West,Debit Card,2026-06,Tuesday,915.2,False
+101242,2026-07-28,Karan Patel,Clothing,Cotton T-Shirt,1,791.98,West,Cash on Delivery,2026-07,Tuesday,791.98,False
+100010,2026-04-30,Rohan Verma,Clothing,Cotton T-Shirt,2,520.44,West,Credit Card,2026-04,Thursday,1040.88,False
+100831,2026-03-19,Aditya Rao,Electronics,Phone Charger,2,601.38,West,Unknown,2026-03,Thursday,1202.76,False
+100032,2026-04-16,Vikram Rao,Electronics,USB-C Cable,4,237.22,East,Cash on Delivery,2026-04,Thursday,948.88,False
+100413,2025-10-20,Priya Reddy,Home & Kitchen,Storage Boxes,1,399.0,Unknown,Net Banking,2025-10,Monday,399.0,False
+100580,2026-06-26,Sanjay Verma,Beauty,Shampoo,1,521.02,East,UPI,2026-06,Friday,521.02,False
+101246,2026-04-15,Arjun Reddy,Clothing,Hoodie,1,1351.01,East,Cash on Delivery,2026-04,Wednesday,1351.01,False
+101444,2026-01-31,Karan Reddy,Sports,Water Bottle,1,400.32,West,UPI,2026-01,Saturday,400.32,False
+100614,2025-12-10,Sneha Patel,Home & Kitchen,Non-stick Pan,2,539.14,East,Credit Card,2025-12,Wednesday,1078.28,False
+101045,2025-09-08,Sanjay Nair,Beauty,Lipstick Set,1,403.43,West,Credit Card,2025-09,Monday,403.43,False
+101014,2025-10-30,Rohan Joshi,Clothing,Running Shoes,2,2279.0,North,Net Banking,2025-10,Thursday,4558.0,False
+100089,2026-01-21,Aditya Kumar,Home & Kitchen,Non-stick Pan,1,936.71,North,Cash on Delivery,2026-01,Wednesday,936.71,False
+101337,2025-11-13,Vikram Joshi,Home & Kitchen,Coffee Maker,1,1997.43,South,Unknown,2025-11,Thursday,1997.43,False
+100601,2026-01-18,Vikram Kumar,Clothing,Hoodie,3,1632.53,West,Credit Card,2026-01,Sunday,4897.59,False
+100133,2025-11-28,Kavya Nair,Home & Kitchen,Storage Boxes,1,717.7,North,Net Banking,2025-11,Friday,717.7,False
+100555,2025-11-29,Priya Nair,Sports,Cricket Bat,4,2667.64,South,UPI,2025-11,Saturday,10670.56,False
+101031,2025-11-16,Pooja Sharma,Electronics,Laptop Stand,2,1087.11,East,Debit Card,2025-11,Sunday,2174.22,False
+101190,2025-11-10,Pooja Singh,Sports,Yoga Mat,1,1046.27,West,UPI,2025-11,Monday,1046.27,False
+100320,2025-11-25,Divya Kumar,Sports,Dumbbell Set,2,2181.66,East,Debit Card,2025-11,Tuesday,4363.32,False
+101340,2025-10-07,Sneha Nair,Clothing,Winter Jacket,1,3668.39,Unknown,UPI,2025-10,Tuesday,3668.39,False
+101317,2026-06-23,Pooja Mehta,Beauty,Face Moisturizer,1,576.23,West,Debit Card,2026-06,Tuesday,576.23,False
+100634,2026-01-04,Arjun Patel,Home & Kitchen,Coffee Maker,-2,3822.75,North,Cash on Delivery,2026-01,Sunday,-7645.5,True
+100552,2025-10-07,Divya Verma,Home & Kitchen,Coffee Maker,4,3852.9,North,Credit Card,2025-10,Tuesday,15411.6,False
+101055,2025-10-18,Isha Mehta,Beauty,Lipstick Set,1,431.15,South,Debit Card,2025-10,Saturday,431.15,False
+101183,2025-10-15,Aarav Kumar,Electronics,Laptop Stand,2,794.25,North,Debit Card,2025-10,Wednesday,1588.5,False
+100796,2026-01-25,Sneha Sharma,Home & Kitchen,Non-stick Pan,2,1057.91,East,Cash on Delivery,2026-01,Sunday,2115.82,False
+101266,2025-12-26,Vikram Verma,Electronics,Bluetooth Speaker,2,2792.62,South,UPI,2025-12,Friday,5585.24,False
+100174,2025-10-28,Sanjay Iyer,Clothing,Winter Jacket,2,3448.78,North,Debit Card,2025-10,Tuesday,6897.56,False
+100766,2025-10-31,Divya Gupta,Sports,Football,2,1397.3,East,Cash on Delivery,2025-10,Friday,2794.6,False
+100245,2025-12-12,Divya Rao,Electronics,Bluetooth Speaker,3,2067.51,West,Credit Card,2025-12,Friday,6202.530000000001,False
+101080,2026-05-02,Aarav Nair,Beauty,Lipstick Set,2,652.58,West,Debit Card,2026-05,Saturday,1305.16,False
+101316,2025-11-27,Rohan Reddy,Beauty,Sunscreen SPF50,2,366.35,West,Cash on Delivery,2025-11,Thursday,732.7,False
+100145,2025-12-20,Aditya Nair,Electronics,Phone Charger,3,577.8,South,Cash on Delivery,2025-12,Saturday,1733.3999999999999,False
+100090,2025-10-28,Vikram Nair,Sports,Football,4,693.9,North,UPI,2025-10,Tuesday,2775.6,False
+100682,2026-03-29,Sanjay Kumar,Electronics,Phone Charger,1,811.02,West,Credit Card,2026-03,Sunday,811.02,False
+100310,2026-01-14,Aarav Sharma,Beauty,Face Moisturizer,2,718.95,South,Cash on Delivery,2026-01,Wednesday,1437.9,False
+100093,2025-09-01,Karan Joshi,Electronics,Laptop Stand,2,1690.86,West,Net Banking,2025-09,Monday,3381.72,False
+101192,2025-08-08,Isha Joshi,Home & Kitchen,Table Lamp,3,546.41,North,Net Banking,2025-08,Friday,1639.23,False
+100924,2025-10-01,Aditya Sharma,Electronics,Bluetooth Speaker,3,2612.89,North,Cash on Delivery,2025-10,Wednesday,7838.67,False
+101283,2026-05-18,Rahul Patel,Electronics,Wireless Earbuds,4,1806.44,West,Cash on Delivery,2026-05,Monday,7225.76,False
+101035,2025-10-21,Rohan Joshi,Beauty,Face Moisturizer,1,460.4,East,UPI,2025-10,Tuesday,460.4,False
+100243,2026-05-19,Vikram Reddy,Beauty,Hair Dryer,1,1217.7,South,Debit Card,2026-05,Tuesday,1217.7,False
+101111,2026-07-28,Sanjay Gupta,Home & Kitchen,Storage Boxes,1,409.07,South,Cash on Delivery,2026-07,Tuesday,409.07,False
+100214,2026-07-24,Sneha Reddy,Clothing,Winter Jacket,4,4539.52,South,Net Banking,2026-07,Friday,18158.08,False
+100998,2026-07-19,Pooja Kumar,Sports,Football,1,827.09,West,Cash on Delivery,2026-07,Sunday,827.09,False
+100853,2026-01-29,Divya Sharma,Home & Kitchen,Table Lamp,2,646.41,West,Credit Card,2026-01,Thursday,1292.82,False
+100425,2025-12-17,Karan Kumar,Beauty,Face Moisturizer,1,816.23,North,Debit Card,2025-12,Wednesday,816.23,False
+101335,2025-09-02,Rohan Mehta,Beauty,Hair Dryer,1,2142.97,West,Cash on Delivery,2025-09,Tuesday,2142.97,False
+100226,2026-05-29,Rohan Mehta,Sports,Yoga Mat,3,520.9,East,Net Banking,2026-05,Friday,1562.6999999999998,False
+101431,2026-07-26,Rohan Reddy,Electronics,Wireless Earbuds,1,2522.44,West,Net Banking,2026-07,Sunday,2522.44,False
+100000,2025-08-16,Ananya Mehta,Electronics,Wireless Earbuds,1,2905.57,North,Net Banking,2025-08,Saturday,2905.57,False
+100401,2026-07-29,Priya Joshi,Home & Kitchen,Bed Sheets,1,951.0,South,Net Banking,2026-07,Wednesday,951.0,False
+101103,2026-04-29,Isha Patel,Electronics,Wireless Earbuds,1,1915.82,East,UPI,2026-04,Wednesday,1915.82,False
+100084,2026-01-22,Aarav Patel,Clothing,Winter Jacket,1,3972.03,South,Cash on Delivery,2026-01,Thursday,3972.03,False
+100162,2025-10-11,Rohan Kumar,Sports,Water Bottle,3,353.54,East,Credit Card,2025-10,Saturday,1060.6200000000001,False
+100114,2026-01-11,Sneha Verma,Beauty,Shampoo,4,261.32,West,Credit Card,2026-01,Sunday,1045.28,False
+100670,2026-07-16,Divya Kumar,Home & Kitchen,Storage Boxes,1,806.9,Unknown,Debit Card,2026-07,Thursday,806.9,False
+101160,2026-05-11,Rohan Kumar,Beauty,Shampoo,1,631.37,West,Cash on Delivery,2026-05,Monday,631.37,False
+100889,2026-06-26,Aditya Sharma,Beauty,Hair Dryer,2,1649.3,North,Net Banking,2026-06,Friday,3298.6,False
+100625,2026-04-21,Kavya Reddy,Sports,Football,2,542.36,North,Debit Card,2026-04,Tuesday,1084.72,False
+101487,2025-12-16,Aarav Patel,Clothing,Denim Jeans,1,1035.51,East,UPI,2025-12,Tuesday,1035.51,False
+100952,2025-12-06,Pooja Nair,Beauty,Hair Dryer,1,1205.05,West,Cash on Delivery,2025-12,Saturday,1205.05,False
+100807,2025-11-19,Ananya Kumar,Clothing,Hoodie,1,1140.08,South,Cash on Delivery,2025-11,Wednesday,1140.08,False
+100258,2026-01-12,Pooja Rao,Sports,Yoga Mat,1,409.32,South,Credit Card,2026-01,Monday,409.32,False
+100624,2025-12-01,Pooja Kumar,Electronics,Laptop Stand,3,1412.44,North,Cash on Delivery,2025-12,Monday,4237.32,False
+100826,2026-05-29,Kavya Patel,Home & Kitchen,Non-stick Pan,1,721.32,East,Net Banking,2026-05,Friday,721.32,False
+100234,2026-02-01,Arjun Sharma,Sports,Football,1,528.95,South,Credit Card,2026-02,Sunday,528.95,False
+100135,2025-12-27,Priya Singh,Electronics,Bluetooth Speaker,4,1693.98,West,UPI,2025-12,Saturday,6775.92,False
+100616,2025-11-19,Kavya Sharma,Sports,Dumbbell Set,3,2375.86,South,UPI,2025-11,Wednesday,7127.58,False
+100836,2026-02-14,Priya Mehta,Clothing,Running Shoes,-1,3305.12,West,Net Banking,2026-02,Saturday,-3305.12,True
+100842,2026-04-06,Vikram Joshi,Sports,Cricket Bat,1,2297.04,East,Net Banking,2026-04,Monday,2297.04,False
+100959,2026-03-16,Vikram Rao,Beauty,Face Moisturizer,4,521.18,West,Net Banking,2026-03,Monday,2084.72,False
+100592,2026-02-08,Divya Mehta,Beauty,Face Moisturizer,4,358.12,East,Cash on Delivery,2026-02,Sunday,1432.48,False
+100343,2025-11-25,Vikram Iyer,Electronics,Laptop Stand,2,664.95,South,UPI,2025-11,Tuesday,1329.9,False
+101325,2026-06-05,Isha Joshi,Home & Kitchen,Coffee Maker,1,2268.48,North,Cash on Delivery,2026-06,Friday,2268.48,False
+100293,2026-05-26,Pooja Reddy,Home & Kitchen,Non-stick Pan,2,716.59,South,Cash on Delivery,2026-05,Tuesday,1433.18,False
+100364,2025-11-30,Pooja Kumar,Electronics,USB-C Cable,1,417.89,North,Net Banking,2025-11,Sunday,417.89,False
+100178,2025-10-12,Kavya Gupta,Sports,Football,1,584.75,North,UPI,2025-10,Sunday,584.75,False
+100659,2025-08-17,Isha Patel,Beauty,Lipstick Set,3,755.18,South,Credit Card,2025-08,Sunday,2265.54,False
+100996,2025-12-26,Divya Mehta,Clothing,Running Shoes,4,3037.24,South,UPI,2025-12,Friday,12148.96,False
+100014,2025-10-11,Ananya Nair,Electronics,Wireless Earbuds,3,1339.41,South,UPI,2025-10,Saturday,4018.2300000000005,False
+101110,2026-04-17,Meera Rao,Home & Kitchen,Storage Boxes,1,734.31,North,Net Banking,2026-04,Friday,734.31,False
+100165,2025-09-17,Divya Patel,Electronics,Bluetooth Speaker,2,1065.86,North,Unknown,2025-09,Wednesday,2131.72,False
+101427,2025-12-04,Rohan Rao,Electronics,Laptop Stand,1,733.15,North,Cash on Delivery,2025-12,Thursday,733.15,False
+100059,2026-04-17,Vikram Patel,Beauty,Shampoo,2,660.93,East,Cash on Delivery,2026-04,Friday,1321.86,False
+100709,2026-05-22,Ananya Nair,Beauty,Face Moisturizer,3,708.7,North,Credit Card,2026-05,Friday,2126.1000000000004,False
+100676,2026-05-24,Aarav Kumar,Beauty,Lipstick Set,2,1130.08,South,Credit Card,2026-05,Sunday,2260.16,False
+100780,2025-11-01,Ananya Kumar,Electronics,Wireless Earbuds,4,3144.61,West,Cash on Delivery,2025-11,Saturday,12578.44,False
+100424,2025-10-10,Sanjay Joshi,Clothing,Cotton T-Shirt,3,407.97,North,Cash on Delivery,2025-10,Friday,1223.91,False
+100292,2025-11-06,Sneha Reddy,Beauty,Face Moisturizer,1,446.2,North,Net Banking,2025-11,Thursday,446.2,False
+101065,2026-01-28,Rahul Rao,Home & Kitchen,Bed Sheets,2,1970.43,South,UPI,2026-01,Wednesday,3940.86,False
+101358,2026-04-24,Pooja Rao,Electronics,Wireless Earbuds,1,3027.61,West,UPI,2026-04,Friday,3027.61,False
+100329,2025-12-18,Rohan Mehta,Clothing,Hoodie,1,1747.88,East,Credit Card,2025-12,Thursday,1747.88,False
+100429,2025-11-03,Rohan Nair,Beauty,Hair Dryer,3,1315.4,West,Credit Card,2025-11,Monday,3946.2000000000003,False
+101012,2025-11-21,Rahul Iyer,Beauty,Sunscreen SPF50,1,390.26,East,Cash on Delivery,2025-11,Friday,390.26,False
+100079,2026-03-09,Karan Singh,Electronics,Phone Charger,1,664.98,East,Cash on Delivery,2026-03,Monday,664.98,False
+101052,2026-03-23,Rohan Verma,Beauty,Shampoo,2,283.76,South,Cash on Delivery,2026-03,Monday,567.52,False
+100937,2026-04-24,Sneha Iyer,Beauty,Face Moisturizer,2,673.12,East,UPI,2026-04,Friday,1346.24,False
+100834,2026-07-31,Sneha Rao,Beauty,Hair Dryer,1,1515.87,East,UPI,2026-07,Friday,1515.87,False
+100749,2025-10-20,Divya Kumar,Beauty,Face Moisturizer,2,434.67,North,Debit Card,2025-10,Monday,869.34,False
+100890,2026-03-14,Aditya Verma,Home & Kitchen,Storage Boxes,2,703.57,North,Debit Card,2026-03,Saturday,1407.14,False
+100254,2026-03-22,Karan Reddy,Beauty,Hair Dryer,3,1175.63,North,Cash on Delivery,2026-03,Sunday,3526.8900000000003,False
+101314,2025-08-10,Sneha Sharma,Clothing,Winter Jacket,2,2963.12,West,Unknown,2025-08,Sunday,5926.24,False
+101493,2025-08-01,Rahul Joshi,Sports,Water Bottle,1,342.36,East,Unknown,2025-08,Friday,342.36,False
+101108,2025-12-27,Vikram Joshi,Sports,Yoga Mat,4,788.31,South,Net Banking,2025-12,Saturday,3153.24,False
+100136,2025-09-27,Pooja Reddy,Electronics,Phone Charger,3,470.74,West,Debit Card,2025-09,Saturday,1412.22,False
+101135,2025-12-26,Rahul Nair,Beauty,Hair Dryer,2,2136.85,West,Net Banking,2025-12,Friday,4273.7,False
+100852,2026-01-03,Rahul Nair,Sports,Cricket Bat,4,2703.03,East,Cash on Delivery,2026-01,Saturday,10812.12,False
+100723,2026-01-02,Aarav Singh,Beauty,Sunscreen SPF50,2,782.65,North,UPI,2026-01,Friday,1565.3,False
+100859,2026-04-28,Divya Singh,Home & Kitchen,Bed Sheets,1,1484.7,West,Cash on Delivery,2026-04,Tuesday,1484.7,False
+100969,2026-02-15,Sneha Iyer,Home & Kitchen,Coffee Maker,-1,2777.75,South,Cash on Delivery,2026-02,Sunday,-2777.75,True
+100496,2026-03-21,Rohan Singh,Beauty,Shampoo,4,593.09,East,Debit Card,2026-03,Saturday,2372.36,False
+100950,2025-11-10,Aarav Singh,Clothing,Denim Jeans,1,1711.52,Unknown,UPI,2025-11,Monday,1711.52,False
+100805,2026-04-25,Pooja Iyer,Clothing,Hoodie,2,1185.29,East,Debit Card,2026-04,Saturday,2370.58,False
+100129,2026-07-20,Aarav Rao,Clothing,Cotton T-Shirt,3,686.29,East,Cash on Delivery,2026-07,Monday,2058.87,False
+100337,2025-11-01,Sanjay Verma,Beauty,Face Moisturizer,2,759.77,West,Credit Card,2025-11,Saturday,1519.54,False
+100169,2025-12-18,Aditya Gupta,Home & Kitchen,Table Lamp,4,1174.21,West,Debit Card,2025-12,Thursday,4696.84,False
+100608,2025-12-28,Sneha Joshi,Sports,Yoga Mat,3,1079.85,South,Cash on Delivery,2025-12,Sunday,3239.5499999999997,False
+101148,2025-11-28,Arjun Singh,Home & Kitchen,Coffee Maker,3,1768.06,West,Net Banking,2025-11,Friday,5304.18,False
+100195,2026-05-03,Divya Singh,Electronics,Wireless Earbuds,2,3381.96,West,Credit Card,2026-05,Sunday,6763.92,False
+100909,2025-11-01,Ananya Gupta,Clothing,Running Shoes,1,1575.85,East,Credit Card,2025-11,Saturday,1575.85,False
+100584,2026-03-10,Sneha Rao,Home & Kitchen,Table Lamp,1,464.01,West,Unknown,2026-03,Tuesday,464.01,False
+100103,2026-06-15,Isha Patel,Sports,Football,4,923.25,North,UPI,2026-06,Monday,3693.0,False
+101405,2025-09-01,Ananya Kumar,Electronics,USB-C Cable,2,170.67,North,Credit Card,2025-09,Monday,341.34,False
+101419,2026-04-11,Rahul Patel,Home & Kitchen,Table Lamp,1,769.46,North,Credit Card,2026-04,Saturday,769.46,False
+100719,2026-04-15,Priya Gupta,Home & Kitchen,Non-stick Pan,3,930.32,South,Debit Card,2026-04,Wednesday,2790.96,False
+100884,2026-07-11,Aditya Patel,Clothing,Hoodie,1,977.58,South,UPI,2026-07,Saturday,977.58,False
+100776,2025-12-07,Pooja Joshi,Beauty,Shampoo,2,586.84,West,UPI,2025-12,Sunday,1173.68,False
+100849,2025-11-02,Isha Mehta,Home & Kitchen,Bed Sheets,1,1827.44,West,Credit Card,2025-11,Sunday,1827.44,False
+100894,2026-01-13,Karan Rao,Beauty,Shampoo,3,332.34,Unknown,UPI,2026-01,Tuesday,997.02,False
+100227,2026-02-19,Pooja Joshi,Sports,Cricket Bat,3,3420.94,South,Cash on Delivery,2026-02,Thursday,10262.82,False
+101429,2025-11-21,Pooja Reddy,Electronics,USB-C Cable,3,245.06,West,Net Banking,2025-11,Friday,735.1800000000001,False
+100126,2026-06-12,Vikram Iyer,Home & Kitchen,Table Lamp,1,815.47,East,UPI,2026-06,Friday,815.47,False
+100405,2025-12-15,Vikram Mehta,Sports,Water Bottle,1,510.89,North,Unknown,2025-12,Monday,510.89,False
+100775,2025-09-29,Divya Rao,Electronics,Bluetooth Speaker,4,1113.5,East,UPI,2025-09,Monday,4454.0,False
+100821,2026-06-21,Rohan Kumar,Home & Kitchen,Non-stick Pan,2,1031.27,North,UPI,2026-06,Sunday,2062.54,False
+100711,2025-09-05,Isha Verma,Electronics,Bluetooth Speaker,3,1856.16,South,UPI,2025-09,Friday,5568.4800000000005,False
+101433,2026-05-18,Ananya Joshi,Clothing,Running Shoes,2,3552.16,North,Cash on Delivery,2026-05,Monday,7104.32,False
+101060,2026-07-29,Ananya Mehta,Electronics,Phone Charger,3,401.03,North,Cash on Delivery,2026-07,Wednesday,1203.09,False
+101163,2026-05-04,Karan Mehta,Clothing,Winter Jacket,1,3651.98,East,UPI,2026-05,Monday,3651.98,False
+100303,2026-01-26,Rohan Patel,Home & Kitchen,Table Lamp,1,724.36,East,Net Banking,2026-01,Monday,724.36,False
+100267,2025-10-09,Ananya Sharma,Sports,Water Bottle,2,550.99,West,UPI,2025-10,Thursday,1101.98,False
+100545,2025-08-23,Divya Rao,Clothing,Winter Jacket,2,2377.94,West,UPI,2025-08,Saturday,4755.88,False
+100212,2026-04-15,Pooja Kumar,Sports,Yoga Mat,4,1191.52,West,Debit Card,2026-04,Wednesday,4766.08,False
+100896,2026-03-15,Isha Joshi,Beauty,Shampoo,1,660.63,North,Debit Card,2026-03,Sunday,660.63,False
+101222,2025-11-09,Meera Gupta,Home & Kitchen,Non-stick Pan,2,531.44,West,Debit Card,2025-11,Sunday,1062.88,False
+100916,2026-02-22,Karan Reddy,Electronics,Phone Charger,1,302.84,Unknown,UPI,2026-02,Sunday,302.84,False
+100675,2026-03-03,Divya Iyer,Clothing,Hoodie,1,1102.49,East,UPI,2026-03,Tuesday,1102.49,False
+100814,2026-05-28,Aditya Kumar,Home & Kitchen,Bed Sheets,3,1765.73,Unknown,Debit Card,2026-05,Thursday,5297.1900000000005,False
+100342,2025-10-01,Karan Iyer,Electronics,USB-C Cable,4,283.54,West,Cash on Delivery,2025-10,Wednesday,1134.16,False
+100549,2025-11-03,Kavya Rao,Electronics,Bluetooth Speaker,2,2217.12,East,Unknown,2025-11,Monday,4434.24,False
+101214,2025-08-15,Karan Nair,Sports,Yoga Mat,4,856.97,South,Net Banking,2025-08,Friday,3427.88,False
+100966,2026-05-12,Arjun Reddy,Sports,Water Bottle,4,403.66,North,Net Banking,2026-05,Tuesday,1614.64,False
+101230,2025-10-07,Rohan Verma,Beauty,Shampoo,1,326.9,West,Debit Card,2025-10,Tuesday,326.9,False
+100295,2026-05-04,Ananya Patel,Sports,Football,4,539.04,West,UPI,2026-05,Monday,2156.16,False
+100695,2025-11-14,Isha Joshi,Clothing,Cotton T-Shirt,1,879.05,East,Cash on Delivery,2025-11,Friday,879.05,False
+100073,2025-10-19,Sanjay Iyer,Beauty,Face Moisturizer,2,358.32,West,Net Banking,2025-10,Sunday,716.64,False
+100605,2026-07-27,Ananya Gupta,Electronics,USB-C Cable,2,262.05,West,UPI,2026-07,Monday,524.1,False
+100104,2025-11-04,Divya Sharma,Electronics,USB-C Cable,3,351.27,East,UPI,2025-11,Tuesday,1053.81,False
+100645,2026-03-11,Aditya Reddy,Clothing,Hoodie,2,1195.67,West,UPI,2026-03,Wednesday,2391.34,False
+101490,2025-10-20,Priya Verma,Beauty,Shampoo,1,657.94,West,Debit Card,2025-10,Monday,657.94,False
+101040,2025-11-03,Divya Mehta,Home & Kitchen,Table Lamp,1,506.32,Unknown,Net Banking,2025-11,Monday,506.32,False
+100439,2025-11-06,Karan Patel,Clothing,Denim Jeans,4,1363.88,West,Credit Card,2025-11,Thursday,5455.52,False
+101019,2026-02-12,Meera Gupta,Beauty,Shampoo,1,602.42,North,Net Banking,2026-02,Thursday,602.42,False
+101112,2026-02-04,Sanjay Patel,Beauty,Lipstick Set,3,1064.23,East,UPI,2026-02,Wednesday,3192.69,False
+101331,2026-06-09,Pooja Sharma,Beauty,Shampoo,1,365.38,West,Credit Card,2026-06,Tuesday,365.38,False
+100908,2025-10-30,Ananya Mehta,Sports,Cricket Bat,1,1618.11,South,Net Banking,2025-10,Thursday,1618.11,False
+100238,2026-04-04,Meera Kumar,Sports,Cricket Bat,1,2544.32,East,Debit Card,2026-04,Saturday,2544.32,False
+101294,2025-12-01,Aditya Singh,Beauty,Hair Dryer,4,999.63,Unknown,Cash on Delivery,2025-12,Monday,3998.52,False
+100942,2025-08-29,Sanjay Mehta,Home & Kitchen,Storage Boxes,2,342.23,East,Credit Card,2025-08,Friday,684.46,False
+100938,2026-07-03,Sanjay Singh,Clothing,Cotton T-Shirt,3,724.7,East,Credit Card,2026-07,Friday,2174.1000000000004,False
+101181,2025-12-07,Meera Gupta,Home & Kitchen,Table Lamp,4,872.1,West,UPI,2025-12,Sunday,3488.4,False
+100005,2026-01-09,Rahul Patel,Electronics,Bluetooth Speaker,4,2461.42,South,Net Banking,2026-01,Friday,9845.68,False
+101379,2026-06-02,Aditya Mehta,Electronics,Wireless Earbuds,1,1201.45,West,Credit Card,2026-06,Tuesday,1201.45,False
+100965,2025-08-19,Divya Kumar,Beauty,Face Moisturizer,1,606.15,North,Credit Card,2025-08,Tuesday,606.15,False
+100018,2026-02-19,Karan Gupta,Sports,Yoga Mat,2,895.51,South,Debit Card,2026-02,Thursday,1791.02,False
+100121,2026-01-11,Aditya Reddy,Home & Kitchen,Bed Sheets,4,1654.46,East,Net Banking,2026-01,Sunday,6617.84,False
+100661,2026-06-25,Rohan Verma,Clothing,Running Shoes,1,3047.61,West,Cash on Delivery,2026-06,Thursday,3047.61,False
+101282,2025-08-21,Rohan Rao,Electronics,Wireless Earbuds,2,2699.05,East,Cash on Delivery,2025-08,Thursday,5398.1,False
+100274,2025-09-28,Kavya Sharma,Electronics,Wireless Earbuds,2,2738.56,East,Cash on Delivery,2025-09,Sunday,5477.12,False
+100433,2026-05-15,Vikram Rao,Clothing,Denim Jeans,1,1285.49,East,Debit Card,2026-05,Friday,1285.49,False
+100811,2026-03-23,Priya Patel,Sports,Dumbbell Set,1,1259.78,East,UPI,2026-03,Monday,1259.78,False
+101420,2026-06-21,Rohan Sharma,Clothing,Hoodie,4,1308.35,West,Net Banking,2026-06,Sunday,5233.4,False
+101434,2026-04-19,Arjun Iyer,Sports,Dumbbell Set,3,1786.08,South,Debit Card,2026-04,Sunday,5358.24,False
+100184,2026-07-02,Ananya Reddy,Home & Kitchen,Bed Sheets,4,1444.56,West,Credit Card,2026-07,Thursday,5778.24,False
+100406,2026-07-19,Rohan Kumar,Beauty,Sunscreen SPF50,4,546.23,South,Credit Card,2026-07,Sunday,2184.92,False
+100865,2026-02-09,Aarav Reddy,Home & Kitchen,Coffee Maker,1,3840.76,Unknown,Credit Card,2026-02,Monday,3840.76,False
+100520,2026-02-08,Priya Kumar,Sports,Cricket Bat,1,1453.77,South,Credit Card,2026-02,Sunday,1453.77,False
+101003,2025-12-20,Rahul Rao,Beauty,Hair Dryer,1,2177.41,West,Net Banking,2025-12,Saturday,2177.41,False
+100380,2026-07-24,Rohan Rao,Beauty,Hair Dryer,1,1297.87,South,Credit Card,2026-07,Friday,1297.87,False
+100427,2026-07-26,Ananya Mehta,Sports,Dumbbell Set,1,1276.81,West,Net Banking,2026-07,Sunday,1276.81,False
+100078,2026-02-22,Isha Rao,Sports,Yoga Mat,4,981.79,North,Credit Card,2026-02,Sunday,3927.16,False
+101009,2026-04-26,Rahul Nair,Beauty,Hair Dryer,1,1850.97,West,Cash on Delivery,2026-04,Sunday,1850.97,False
+101498,2025-11-03,Aarav Iyer,Clothing,Winter Jacket,1,3280.26,South,Credit Card,2025-11,Monday,3280.26,False
+100607,2025-11-08,Rohan Kumar,Beauty,Sunscreen SPF50,4,795.64,East,Debit Card,2025-11,Saturday,3182.56,False
+101352,2025-10-08,Aditya Iyer,Home & Kitchen,Storage Boxes,2,392.17,Unknown,UPI,2025-10,Wednesday,784.34,False
+101385,2025-10-10,Kavya Kumar,Clothing,Winter Jacket,1,3311.22,South,Debit Card,2025-10,Friday,3311.22,False
+101057,2025-09-10,Karan Patel,Home & Kitchen,Non-stick Pan,1,595.16,South,Net Banking,2025-09,Wednesday,595.16,False
+101091,2026-04-13,Rahul Mehta,Sports,Football,1,1238.51,South,Net Banking,2026-04,Monday,1238.51,False
+101101,2025-09-27,Aarav Joshi,Electronics,Wireless Earbuds,1,3296.48,North,Unknown,2025-09,Saturday,3296.48,False
+101129,2026-05-29,Sneha Mehta,Sports,Dumbbell Set,-1,2830.34,North,Cash on Delivery,2026-05,Friday,-2830.34,True
+101235,2026-02-23,Aarav Nair,Sports,Water Bottle,4,532.82,North,Cash on Delivery,2026-02,Monday,2131.28,False
+101338,2026-02-03,Rohan Verma,Electronics,Bluetooth Speaker,2,1274.81,North,Cash on Delivery,2026-02,Tuesday,2549.62,False
+100958,2025-08-06,Isha Nair,Electronics,Phone Charger,3,740.05,West,Unknown,2025-08,Wednesday,2220.1499999999996,False
+100559,2025-08-07,Meera Singh,Sports,Water Bottle,1,203.41,West,Net Banking,2025-08,Thursday,203.41,False
+100846,2026-05-25,Priya Nair,Clothing,Cotton T-Shirt,1,853.07,South,UPI,2026-05,Monday,853.07,False
+100690,2026-06-20,Sneha Gupta,Beauty,Lipstick Set,2,906.84,North,UPI,2026-06,Saturday,1813.68,False
+101471,2026-05-09,Rohan Singh,Home & Kitchen,Coffee Maker,1,1617.13,West,Debit Card,2026-05,Saturday,1617.13,False
+101418,2025-10-27,Sneha Sharma,Clothing,Winter Jacket,1,2383.15,East,Credit Card,2025-10,Monday,2383.15,False
+100436,2025-12-21,Karan Sharma,Beauty,Hair Dryer,2,1977.23,South,Net Banking,2025-12,Sunday,3954.46,False
+100490,2025-08-29,Vikram Nair,Home & Kitchen,Non-stick Pan,2,1156.17,North,Debit Card,2025-08,Friday,2312.34,False
+101396,2026-07-17,Pooja Nair,Electronics,Wireless Earbuds,2,1310.92,North,Net Banking,2026-07,Friday,2621.84,False
+100069,2025-11-24,Sanjay Sharma,Clothing,Cotton T-Shirt,3,851.7,East,UPI,2025-11,Monday,2555.1000000000004,False
+101184,2025-11-26,Sanjay Patel,Electronics,Laptop Stand,2,701.32,South,Credit Card,2025-11,Wednesday,1402.64,False
+100011,2026-06-29,Arjun Verma,Home & Kitchen,Storage Boxes,2,823.46,East,Cash on Delivery,2026-06,Monday,1646.92,False
+100144,2026-05-03,Vikram Mehta,Beauty,Sunscreen SPF50,2,741.33,East,Credit Card,2026-05,Sunday,1482.66,False
+100917,2026-02-10,Rahul Singh,Beauty,Hair Dryer,3,1794.24,North,Cash on Delivery,2026-02,Tuesday,5382.72,False
+100639,2026-04-15,Ananya Singh,Home & Kitchen,Storage Boxes,1,885.08,North,Cash on Delivery,2026-04,Wednesday,885.08,False
+100176,2026-05-02,Arjun Nair,Clothing,Running Shoes,-2,2980.51,East,Credit Card,2026-05,Saturday,-5961.02,True
+100994,2026-06-17,Rohan Rao,Electronics,Bluetooth Speaker,4,2167.46,North,Net Banking,2026-06,Wednesday,8669.84,False
+100440,2026-03-26,Isha Joshi,Clothing,Running Shoes,2,2223.66,East,Cash on Delivery,2026-03,Thursday,4447.32,False
+100521,2025-10-28,Arjun Reddy,Sports,Cricket Bat,1,1311.9,Unknown,Credit Card,2025-10,Tuesday,1311.9,False
+101349,2025-08-10,Isha Gupta,Clothing,Cotton T-Shirt,4,746.18,East,Cash on Delivery,2025-08,Sunday,2984.72,False
+101004,2025-08-28,Ananya Reddy,Beauty,Hair Dryer,2,951.31,Unknown,Credit Card,2025-08,Thursday,1902.62,False
+101255,2025-10-15,Isha Singh,Clothing,Running Shoes,4,3802.84,South,Net Banking,2025-10,Wednesday,15211.36,False
+101234,2026-05-09,Rohan Joshi,Clothing,Winter Jacket,1,2868.09,North,Cash on Delivery,2026-05,Saturday,2868.09,False
+100143,2025-10-09,Pooja Sharma,Electronics,USB-C Cable,1,497.94,East,Cash on Delivery,2025-10,Thursday,497.94,False
+100753,2025-12-20,Arjun Singh,Beauty,Face Moisturizer,1,579.86,North,Net Banking,2025-12,Saturday,579.86,False
+100519,2025-08-17,Sanjay Reddy,Beauty,Shampoo,1,272.17,North,UPI,2025-08,Sunday,272.17,False
+101322,2025-10-10,Sanjay Patel,Home & Kitchen,Storage Boxes,1,555.97,North,Net Banking,2025-10,Friday,555.97,False
+100822,2025-10-15,Sanjay Sharma,Sports,Dumbbell Set,4,2837.55,North,Debit Card,2025-10,Wednesday,11350.2,False
+100428,2025-10-02,Meera Iyer,Home & Kitchen,Storage Boxes,1,708.14,West,Cash on Delivery,2025-10,Thursday,708.14,False
+100612,2025-10-04,Sneha Singh,Sports,Cricket Bat,3,1829.57,West,Cash on Delivery,2025-10,Saturday,5488.71,False
+101032,2025-09-12,Sneha Joshi,Clothing,Hoodie,4,1167.56,East,Net Banking,2025-09,Friday,4670.24,False
+100156,2026-03-22,Kavya Patel,Electronics,Wireless Earbuds,2,2957.98,South,Credit Card,2026-03,Sunday,5915.96,False
+100539,2025-11-23,Sanjay Rao,Electronics,Phone Charger,2,559.53,Unknown,Net Banking,2025-11,Sunday,1119.06,False
+101290,2026-04-28,Kavya Patel,Clothing,Hoodie,4,1944.16,North,Debit Card,2026-04,Tuesday,7776.64,False
+100461,2026-05-03,Rohan Gupta,Clothing,Denim Jeans,2,1777.7,North,Debit Card,2026-05,Sunday,3555.4,False
+100576,2025-09-03,Karan Sharma,Clothing,Cotton T-Shirt,-1,578.29,West,UPI,2025-09,Wednesday,-578.29,True
+100255,2026-05-19,Sneha Patel,Clothing,Cotton T-Shirt,3,466.26,West,Net Banking,2026-05,Tuesday,1398.78,False
+100979,2025-12-08,Priya Kumar,Clothing,Running Shoes,2,1704.36,North,Net Banking,2025-12,Monday,3408.72,False
+101185,2025-10-12,Sneha Patel,Sports,Water Bottle,1,396.81,South,Credit Card,2025-10,Sunday,396.81,False
+101006,2025-11-21,Kavya Reddy,Sports,Football,2,1251.73,North,Net Banking,2025-11,Friday,2503.46,False
+100560,2025-09-13,Kavya Kumar,Beauty,Shampoo,3,313.46,West,Cash on Delivery,2025-09,Saturday,940.3799999999999,False
+100208,2025-10-11,Aditya Rao,Electronics,Phone Charger,1,456.1,South,Credit Card,2025-10,Saturday,456.1,False
+100910,2025-11-05,Aditya Rao,Clothing,Winter Jacket,2,4760.0,North,Net Banking,2025-11,Wednesday,9520.0,False
+101311,2025-10-25,Isha Patel,Clothing,Cotton T-Shirt,1,642.78,East,UPI,2025-10,Saturday,642.78,False
+100001,2025-11-19,Aarav Reddy,Sports,Cricket Bat,2,1707.01,West,Debit Card,2025-11,Wednesday,3414.02,False
+100269,2025-11-12,Karan Kumar,Beauty,Sunscreen SPF50,4,537.45,North,Credit Card,2025-11,Wednesday,2149.8,False
+100265,2026-07-31,Vikram Singh,Beauty,Lipstick Set,2,1176.39,East,Net Banking,2026-07,Friday,2352.78,False
+100914,2025-12-17,Aditya Nair,Home & Kitchen,Non-stick Pan,1,1034.29,East,Net Banking,2025-12,Wednesday,1034.29,False
+100230,2026-07-02,Ananya Gupta,Sports,Football,1,1082.68,East,Cash on Delivery,2026-07,Thursday,1082.68,False
+101119,2025-10-24,Rahul Mehta,Clothing,Winter Jacket,1,4388.85,North,Credit Card,2025-10,Friday,4388.85,False
+101496,2025-11-24,Karan Iyer,Clothing,Hoodie,1,973.96,North,Credit Card,2025-11,Monday,973.96,False
+100864,2026-01-09,Priya Reddy,Clothing,Denim Jeans,1,1247.37,East,Credit Card,2026-01,Friday,1247.37,False
+101066,2026-04-26,Sanjay Reddy,Beauty,Lipstick Set,-1,749.96,North,Credit Card,2026-04,Sunday,-749.96,True
+100873,2026-06-05,Pooja Rao,Clothing,Cotton T-Shirt,1,609.94,West,Net Banking,2026-06,Friday,609.94,False
+101362,2025-10-22,Aarav Sharma,Beauty,Sunscreen SPF50,3,359.42,North,Debit Card,2025-10,Wednesday,1078.26,False
+100398,2026-03-18,Rahul Reddy,Sports,Dumbbell Set,3,1759.6,West,Credit Card,2026-03,Wednesday,5278.799999999999,False
+101388,2025-10-11,Karan Rao,Clothing,Hoodie,1,1011.54,East,Net Banking,2025-10,Saturday,1011.54,False
+100045,2026-05-09,Meera Rao,Electronics,Phone Charger,3,432.96,East,Cash on Delivery,2026-05,Saturday,1298.8799999999999,False
+100161,2025-10-10,Karan Sharma,Home & Kitchen,Storage Boxes,1,638.11,South,Net Banking,2025-10,Friday,638.11,False
+100991,2025-09-04,Arjun Rao,Clothing,Cotton T-Shirt,1,412.05,East,Net Banking,2025-09,Thursday,412.05,False
+100727,2026-06-10,Pooja Reddy,Sports,Cricket Bat,1,2098.64,South,Net Banking,2026-06,Wednesday,2098.64,False
+100629,2025-10-12,Ananya Rao,Home & Kitchen,Table Lamp,2,1113.75,West,UPI,2025-10,Sunday,2227.5,False
+100288,2025-12-26,Rohan Gupta,Beauty,Lipstick Set,4,432.34,East,UPI,2025-12,Friday,1729.36,False
+101059,2025-09-24,Pooja Sharma,Electronics,Bluetooth Speaker,-2,1030.62,West,Debit Card,2025-09,Wednesday,-2061.24,True
+101484,2025-11-01,Aditya Verma,Home & Kitchen,Coffee Maker,2,3612.7,South,Cash on Delivery,2025-11,Saturday,7225.4,False
+100575,2026-06-16,Ananya Iyer,Electronics,Bluetooth Speaker,1,2275.62,East,Net Banking,2026-06,Tuesday,2275.62,False
+100850,2025-11-08,Ananya Rao,Clothing,Denim Jeans,2,1078.67,East,Net Banking,2025-11,Saturday,2157.34,False
+101339,2026-02-06,Karan Nair,Clothing,Running Shoes,1,3024.18,North,UPI,2026-02,Friday,3024.18,False
+100911,2026-05-16,Ananya Kumar,Home & Kitchen,Non-stick Pan,2,1416.61,North,Debit Card,2026-05,Saturday,2833.22,False
+101254,2026-05-05,Arjun Joshi,Home & Kitchen,Storage Boxes,3,561.25,South,Debit Card,2026-05,Tuesday,1683.75,False
+101381,2026-07-19,Priya Sharma,Electronics,USB-C Cable,2,315.24,North,UPI,2026-07,Sunday,630.48,False
+100932,2025-10-17,Karan Patel,Electronics,Wireless Earbuds,4,1249.37,East,Debit Card,2025-10,Friday,4997.48,False
+101100,2026-04-14,Pooja Iyer,Electronics,Wireless Earbuds,4,3399.28,West,Credit Card,2026-04,Tuesday,13597.12,False
+101207,2026-05-10,Priya Kumar,Electronics,USB-C Cable,1,194.37,North,Cash on Delivery,2026-05,Sunday,194.37,False
+100247,2026-04-08,Divya Mehta,Home & Kitchen,Table Lamp,2,982.27,South,Debit Card,2026-04,Wednesday,1964.54,False
+100476,2026-01-08,Vikram Sharma,Electronics,Wireless Earbuds,1,2675.16,West,UPI,2026-01,Thursday,2675.16,False
+100085,2026-03-06,Priya Mehta,Sports,Yoga Mat,1,1106.67,North,Debit Card,2026-03,Friday,1106.67,False
+100469,2026-02-25,Rohan Iyer,Electronics,Laptop Stand,1,1538.68,East,Credit Card,2026-02,Wednesday,1538.68,False
+100225,2026-03-17,Aditya Reddy,Beauty,Sunscreen SPF50,3,570.09,Unknown,Cash on Delivery,2026-03,Tuesday,1710.27,False
+100331,2026-03-19,Rahul Joshi,Sports,Dumbbell Set,1,2087.24,South,Unknown,2026-03,Thursday,2087.24,False
+100233,2025-10-21,Pooja Kumar,Electronics,Bluetooth Speaker,4,1739.26,East,Credit Card,2025-10,Tuesday,6957.04,False
+100588,2025-12-03,Priya Mehta,Home & Kitchen,Storage Boxes,3,725.48,West,Cash on Delivery,2025-12,Wednesday,2176.44,False
+100475,2026-01-28,Divya Patel,Beauty,Sunscreen SPF50,4,681.62,South,Debit Card,2026-01,Wednesday,2726.48,False
+101284,2025-08-21,Meera Singh,Electronics,USB-C Cable,2,169.56,West,Cash on Delivery,2025-08,Thursday,339.12,False
+100599,2026-07-11,Priya Reddy,Electronics,Laptop Stand,1,952.64,West,Credit Card,2026-07,Saturday,952.64,False
+100421,2025-11-19,Kavya Patel,Clothing,Winter Jacket,2,4716.73,West,Net Banking,2025-11,Wednesday,9433.46,False
+100182,2025-09-14,Kavya Gupta,Electronics,Laptop Stand,2,1255.62,North,Cash on Delivery,2025-09,Sunday,2511.24,False
+100988,2026-01-22,Sneha Singh,Beauty,Sunscreen SPF50,2,462.07,North,Debit Card,2026-01,Thursday,924.14,False
+101000,2026-03-06,Arjun Iyer,Home & Kitchen,Coffee Maker,1,2915.04,West,Debit Card,2026-03,Friday,2915.04,False
+101356,2025-09-27,Sneha Patel,Electronics,Bluetooth Speaker,1,2515.96,East,Debit Card,2025-09,Saturday,2515.96,False
+100049,2026-03-15,Divya Joshi,Sports,Water Bottle,1,234.07,South,Net Banking,2026-03,Sunday,234.07,False
+101425,2025-09-17,Rohan Nair,Electronics,Wireless Earbuds,1,3036.62,North,Cash on Delivery,2025-09,Wednesday,3036.62,False
+101029,2025-11-21,Rahul Patel,Beauty,Face Moisturizer,1,871.26,South,Net Banking,2025-11,Friday,871.26,False
+100529,2026-03-17,Kavya Kumar,Clothing,Cotton T-Shirt,2,534.58,South,Debit Card,2026-03,Tuesday,1069.16,False
+101258,2025-10-30,Sanjay Mehta,Electronics,Bluetooth Speaker,1,1524.21,West,Credit Card,2025-10,Thursday,1524.21,False
+100486,2026-03-12,Priya Rao,Beauty,Face Moisturizer,1,413.35,East,UPI,2026-03,Thursday,413.35,False
+101482,2025-08-05,Rohan Iyer,Sports,Dumbbell Set,2,1948.53,West,Cash on Delivery,2025-08,Tuesday,3897.06,False
+100497,2025-08-03,Rahul Mehta,Clothing,Denim Jeans,3,1222.1,North,Cash on Delivery,2025-08,Sunday,3666.2999999999997,False
+100106,2026-07-17,Meera Kumar,Electronics,USB-C Cable,1,407.32,East,UPI,2026-07,Friday,407.32,False
+100443,2026-06-03,Rohan Kumar,Home & Kitchen,Non-stick Pan,2,789.86,South,UPI,2026-06,Wednesday,1579.72,False
+100646,2025-10-30,Sneha Mehta,Clothing,Denim Jeans,2,1226.63,East,Credit Card,2025-10,Thursday,2453.26,False
+101036,2026-07-01,Pooja Rao,Home & Kitchen,Non-stick Pan,1,893.39,East,Net Banking,2026-07,Wednesday,893.39,False
+100726,2025-12-04,Aarav Rao,Clothing,Hoodie,3,1591.06,South,Unknown,2025-12,Thursday,4773.18,False
+100190,2026-01-01,Aditya Patel,Electronics,Laptop Stand,2,1432.84,North,Credit Card,2026-01,Thursday,2865.68,False
+100282,2026-07-10,Ananya Nair,Beauty,Hair Dryer,3,902.4,West,Debit Card,2026-07,Friday,2707.2,False
+100029,2026-04-19,Karan Rao,Sports,Yoga Mat,1,643.1,West,Cash on Delivery,2026-04,Sunday,643.1,False
+101001,2025-09-30,Karan Nair,Home & Kitchen,Coffee Maker,1,3217.76,West,Net Banking,2025-09,Tuesday,3217.76,False
+101204,2026-04-01,Sneha Nair,Clothing,Hoodie,2,1627.3,West,Credit Card,2026-04,Wednesday,3254.6,False
+100100,2026-04-20,Isha Patel,Sports,Yoga Mat,2,969.12,South,Debit Card,2026-04,Monday,1938.24,False
+100197,2025-12-11,Sneha Rao,Clothing,Cotton T-Shirt,1,406.33,East,Net Banking,2025-12,Thursday,406.33,False
+100495,2025-09-11,Ananya Rao,Electronics,Wireless Earbuds,2,2380.85,East,Debit Card,2025-09,Thursday,4761.7,False
+100647,2026-02-10,Ananya Verma,Beauty,Shampoo,3,427.51,South,Credit Card,2026-02,Tuesday,1282.53,False
+100987,2026-01-17,Sanjay Gupta,Sports,Yoga Mat,2,958.57,South,Credit Card,2026-01,Saturday,1917.14,False
+100044,2025-12-02,Rohan Nair,Sports,Water Bottle,2,422.32,West,Cash on Delivery,2025-12,Tuesday,844.64,False
+100710,2025-11-13,Ananya Nair,Clothing,Winter Jacket,2,4098.54,East,Cash on Delivery,2025-11,Thursday,8197.08,False
+100373,2025-11-04,Karan Singh,Home & Kitchen,Non-stick Pan,1,1469.61,South,Net Banking,2025-11,Tuesday,1469.61,False
+100678,2026-01-26,Divya Verma,Sports,Yoga Mat,3,429.19,South,Net Banking,2026-01,Monday,1287.57,False
+100566,2026-07-17,Sneha Joshi,Clothing,Hoodie,3,1375.42,East,Net Banking,2026-07,Friday,4126.26,False
+100847,2026-05-19,Arjun Patel,Electronics,Bluetooth Speaker,2,1808.77,Unknown,Net Banking,2026-05,Tuesday,3617.54,False
+100460,2026-03-08,Meera Iyer,Home & Kitchen,Non-stick Pan,1,528.15,North,Debit Card,2026-03,Sunday,528.15,False
+101155,2026-04-09,Isha Gupta,Beauty,Hair Dryer,3,1833.42,West,Cash on Delivery,2026-04,Thursday,5500.26,False
+100039,2026-02-05,Ananya Joshi,Electronics,USB-C Cable,1,203.33,South,Cash on Delivery,2026-02,Thursday,203.33,False
+100434,2026-01-11,Aarav Singh,Beauty,Hair Dryer,2,2165.65,West,UPI,2026-01,Sunday,4331.3,False
+100973,2026-07-21,Rahul Gupta,Electronics,Wireless Earbuds,2,2867.06,North,Net Banking,2026-07,Tuesday,5734.12,False
+101239,2026-06-22,Kavya Kumar,Clothing,Running Shoes,-4,3017.33,West,Net Banking,2026-06,Monday,-12069.32,True
+101007,2026-02-25,Rahul Rao,Electronics,Bluetooth Speaker,3,1073.24,North,Credit Card,2026-02,Wednesday,3219.7200000000003,False
+100456,2025-10-18,Aarav Reddy,Electronics,Wireless Earbuds,4,2896.94,West,Net Banking,2025-10,Saturday,11587.76,False
+100260,2026-02-03,Isha Kumar,Electronics,USB-C Cable,4,342.18,South,Cash on Delivery,2026-02,Tuesday,1368.72,False
+100035,2026-03-03,Pooja Sharma,Sports,Yoga Mat,4,1085.39,East,Debit Card,2026-03,Tuesday,4341.56,False
+100827,2026-07-24,Sanjay Reddy,Sports,Yoga Mat,1,674.36,West,Cash on Delivery,2026-07,Friday,674.36,False
+100309,2025-11-18,Rahul Singh,Sports,Water Bottle,4,396.32,Unknown,Net Banking,2025-11,Tuesday,1585.28,False
+100276,2026-03-11,Divya Patel,Electronics,Bluetooth Speaker,4,2173.64,South,Net Banking,2026-03,Wednesday,8694.56,False
+100636,2026-02-03,Ananya Singh,Electronics,Phone Charger,2,427.19,South,Debit Card,2026-02,Tuesday,854.38,False
+100654,2026-05-01,Kavya Singh,Beauty,Hair Dryer,1,1910.9,West,Net Banking,2026-05,Friday,1910.9,False
+100622,2025-12-20,Sneha Rao,Home & Kitchen,Coffee Maker,2,3195.54,East,Cash on Delivery,2025-12,Saturday,6391.08,False
+100844,2025-12-17,Priya Singh,Electronics,USB-C Cable,3,464.35,North,Debit Card,2025-12,Wednesday,1393.0500000000002,False
+100393,2026-05-21,Aarav Rao,Sports,Football,1,812.5,West,Net Banking,2026-05,Thursday,812.5,False
+100107,2026-05-06,Arjun Sharma,Electronics,Laptop Stand,1,644.38,East,Debit Card,2026-05,Wednesday,644.38,False
+100349,2025-08-10,Rohan Singh,Sports,Water Bottle,3,221.23,East,Debit Card,2025-08,Sunday,663.6899999999999,False
+100524,2025-08-10,Priya Joshi,Sports,Yoga Mat,1,915.13,South,Unknown,2025-08,Sunday,915.13,False
+100784,2026-03-17,Kavya Joshi,Beauty,Lipstick Set,3,1010.16,North,Cash on Delivery,2026-03,Tuesday,3030.48,False
+100047,2026-07-24,Vikram Gupta,Clothing,Hoodie,1,1150.23,North,Credit Card,2026-07,Friday,1150.23,False
+100203,2026-03-03,Isha Patel,Home & Kitchen,Non-stick Pan,2,1258.93,South,Net Banking,2026-03,Tuesday,2517.86,False
+100021,2025-08-27,Rahul Kumar,Home & Kitchen,Storage Boxes,1,426.38,West,Unknown,2025-08,Wednesday,426.38,False
+100402,2025-12-20,Isha Rao,Sports,Dumbbell Set,3,2792.0,North,Cash on Delivery,2025-12,Saturday,8376.0,False
+101107,2026-01-22,Arjun Patel,Electronics,Laptop Stand,2,784.79,South,UPI,2026-01,Thursday,1569.58,False
+101154,2026-01-13,Ananya Iyer,Clothing,Cotton T-Shirt,1,879.23,East,Credit Card,2026-01,Tuesday,879.23,False
+101439,2026-05-29,Priya Sharma,Sports,Cricket Bat,1,2304.07,North,Net Banking,2026-05,Friday,2304.07,False
+100989,2026-03-09,Aarav Rao,Electronics,Wireless Earbuds,1,1578.2,Unknown,Debit Card,2026-03,Monday,1578.2,False
+100741,2025-12-08,Pooja Reddy,Electronics,Laptop Stand,2,1317.78,East,Credit Card,2025-12,Monday,2635.56,False
+101310,2025-12-02,Kavya Mehta,Home & Kitchen,Coffee Maker,1,2428.98,West,UPI,2025-12,Tuesday,2428.98,False
+101147,2025-11-16,Kavya Gupta,Electronics,Bluetooth Speaker,3,1890.93,North,Credit Card,2025-11,Sunday,5672.79,False
+100033,2025-09-09,Rahul Kumar,Beauty,Sunscreen SPF50,1,466.64,West,UPI,2025-09,Tuesday,466.64,False
+100787,2025-08-07,Rohan Patel,Clothing,Hoodie,2,1407.51,West,Credit Card,2025-08,Thursday,2815.02,False
+100923,2026-05-01,Karan Sharma,Clothing,Winter Jacket,2,3585.67,Unknown,Credit Card,2026-05,Friday,7171.34,False
+101043,2026-03-22,Sanjay Verma,Sports,Dumbbell Set,3,1869.88,Unknown,Net Banking,2026-03,Sunday,5609.64,False
+101466,2025-12-10,Meera Rao,Sports,Yoga Mat,3,938.99,North,Credit Card,2025-12,Wednesday,2816.9700000000003,False
+100579,2026-06-14,Ananya Gupta,Sports,Football,1,1204.63,South,Cash on Delivery,2026-06,Sunday,1204.63,False
+100481,2026-03-23,Sanjay Nair,Beauty,Shampoo,1,214.39,East,Net Banking,2026-03,Monday,214.39,False
+100931,2026-06-10,Vikram Rao,Clothing,Denim Jeans,2,1493.55,East,Net Banking,2026-06,Wednesday,2987.1,False
+100356,2026-04-09,Pooja Verma,Electronics,Phone Charger,4,347.69,East,UPI,2026-04,Thursday,1390.76,False
+101248,2025-10-20,Meera Kumar,Sports,Water Bottle,1,202.5,North,Credit Card,2025-10,Monday,202.5,False
+100759,2026-05-22,Pooja Mehta,Sports,Yoga Mat,2,1078.08,West,Debit Card,2026-05,Friday,2156.16,False
+100092,2026-04-17,Meera Gupta,Sports,Yoga Mat,2,648.33,North,Credit Card,2026-04,Friday,1296.66,False
+101175,2025-09-03,Arjun Verma,Clothing,Denim Jeans,2,1715.59,East,Debit Card,2025-09,Wednesday,3431.18,False
+101415,2025-12-17,Divya Kumar,Beauty,Lipstick Set,1,1110.61,North,Credit Card,2025-12,Wednesday,1110.61,False
+101341,2025-10-15,Sneha Mehta,Sports,Yoga Mat,3,472.69,South,Debit Card,2025-10,Wednesday,1418.07,False
+101472,2025-11-16,Rohan Patel,Clothing,Winter Jacket,1,4587.51,North,Debit Card,2025-11,Sunday,4587.51,False
+100803,2025-11-20,Sneha Iyer,Electronics,Wireless Earbuds,1,3311.43,North,UPI,2025-11,Thursday,3311.43,False
+100745,2026-07-28,Rohan Patel,Clothing,Winter Jacket,3,3193.46,East,Net Banking,2026-07,Tuesday,9580.380000000001,False
+100279,2026-05-07,Sneha Kumar,Beauty,Sunscreen SPF50,3,527.8,South,UPI,2026-05,Thursday,1583.3999999999999,False
+100764,2026-05-29,Divya Gupta,Home & Kitchen,Table Lamp,3,1128.54,West,UPI,2026-05,Friday,3385.62,False
+100604,2026-04-13,Sanjay Iyer,Sports,Football,1,1090.78,South,Debit Card,2026-04,Monday,1090.78,False
+101373,2025-12-26,Sanjay Joshi,Beauty,Sunscreen SPF50,1,615.62,West,Cash on Delivery,2025-12,Friday,615.62,False
+101398,2026-04-24,Meera Rao,Beauty,Hair Dryer,1,1319.0,East,Net Banking,2026-04,Friday,1319.0,False
+100400,2025-08-07,Sneha Iyer,Sports,Dumbbell Set,3,2039.9,North,Credit Card,2025-08,Thursday,6119.700000000001,False
+100257,2026-07-13,Ananya Singh,Sports,Dumbbell Set,3,2955.79,South,Cash on Delivery,2026-07,Monday,8867.369999999999,False
+100944,2025-10-09,Priya Rao,Clothing,Running Shoes,3,2220.16,South,Net Banking,2025-10,Thursday,6660.48,False
+101096,2026-04-23,Ananya Iyer,Sports,Football,1,1416.27,South,Net Banking,2026-04,Thursday,1416.27,False
+101219,2025-10-24,Rahul Rao,Home & Kitchen,Table Lamp,1,1144.58,South,Cash on Delivery,2025-10,Friday,1144.58,False
+101161,2026-07-02,Arjun Nair,Beauty,Face Moisturizer,1,687.25,West,Unknown,2026-07,Thursday,687.25,False
+100494,2026-01-01,Pooja Gupta,Sports,Football,2,583.97,South,UPI,2026-01,Thursday,1167.94,False
+100772,2026-04-06,Kavya Mehta,Electronics,Bluetooth Speaker,2,1160.06,South,Debit Card,2026-04,Monday,2320.12,False
+100550,2025-11-10,Arjun Mehta,Home & Kitchen,Non-stick Pan,1,1054.69,East,Credit Card,2025-11,Monday,1054.69,False
+101486,2025-09-23,Aditya Joshi,Sports,Water Bottle,1,245.61,South,Credit Card,2025-09,Tuesday,245.61,False
+100201,2025-08-05,Isha Gupta,Sports,Yoga Mat,1,1163.26,East,Credit Card,2025-08,Tuesday,1163.26,False
+100312,2025-10-16,Kavya Kumar,Sports,Dumbbell Set,3,2628.38,West,Cash on Delivery,2025-10,Thursday,7885.14,False
+100290,2025-08-04,Meera Iyer,Electronics,USB-C Cable,1,238.06,West,Cash on Delivery,2025-08,Monday,238.06,False
+101213,2026-01-07,Priya Iyer,Home & Kitchen,Storage Boxes,2,668.03,West,Debit Card,2026-01,Wednesday,1336.06,False
+100763,2026-01-20,Kavya Verma,Beauty,Sunscreen SPF50,2,509.47,East,Credit Card,2026-01,Tuesday,1018.94,False
+101136,2025-12-07,Kavya Mehta,Electronics,Phone Charger,2,779.03,West,Net Banking,2025-12,Sunday,1558.06,False
+100949,2026-06-20,Divya Sharma,Beauty,Sunscreen SPF50,3,418.71,South,Debit Card,2026-06,Saturday,1256.1299999999999,False
+100183,2025-08-31,Sneha Joshi,Sports,Water Bottle,2,544.42,South,UPI,2025-08,Sunday,1088.84,False
+101176,2025-09-30,Pooja Sharma,Sports,Football,4,845.24,North,UPI,2025-09,Tuesday,3380.96,False
+101068,2026-05-10,Vikram Sharma,Beauty,Lipstick Set,1,528.37,South,Cash on Delivery,2026-05,Sunday,528.37,False
+101468,2025-09-29,Meera Verma,Home & Kitchen,Non-stick Pan,3,936.93,South,Credit Card,2025-09,Monday,2810.79,False
+101030,2026-04-04,Karan Gupta,Sports,Football,3,862.99,North,UPI,2026-04,Saturday,2588.9700000000003,False
+100250,2025-09-23,Rahul Joshi,Clothing,Cotton T-Shirt,3,550.56,South,Cash on Delivery,2025-09,Tuesday,1651.6799999999998,False
+100823,2025-12-10,Divya Singh,Sports,Yoga Mat,3,670.22,North,UPI,2025-12,Wednesday,2010.66,False
+101099,2026-02-24,Rohan Mehta,Electronics,USB-C Cable,1,166.92,South,Cash on Delivery,2026-02,Tuesday,166.92,False
+100940,2025-12-03,Arjun Rao,Beauty,Lipstick Set,1,505.87,East,Debit Card,2025-12,Wednesday,505.87,False
+100391,2026-05-18,Rahul Singh,Electronics,USB-C Cable,3,324.35,East,Credit Card,2026-05,Monday,973.0500000000001,False
+101456,2025-10-28,Arjun Kumar,Electronics,Wireless Earbuds,2,2742.34,North,Net Banking,2025-10,Tuesday,5484.68,False
+101092,2026-06-13,Vikram Mehta,Clothing,Winter Jacket,2,3943.23,North,UPI,2026-06,Saturday,7886.46,False
+101191,2025-08-26,Aditya Patel,Sports,Football,1,1249.91,South,UPI,2025-08,Tuesday,1249.91,False
+100904,2025-09-18,Aarav Mehta,Clothing,Winter Jacket,1,4321.2,West,Credit Card,2025-09,Thursday,4321.2,False
+100730,2025-11-17,Sanjay Verma,Sports,Cricket Bat,1,1298.05,West,Debit Card,2025-11,Monday,1298.05,False
+100554,2026-02-08,Meera Rao,Beauty,Hair Dryer,2,890.82,West,UPI,2026-02,Sunday,1781.64,False
+100366,2026-02-01,Isha Joshi,Electronics,Wireless Earbuds,1,1450.44,South,Cash on Delivery,2026-02,Sunday,1450.44,False
+100345,2026-05-22,Kavya Patel,Sports,Dumbbell Set,3,2122.34,East,Cash on Delivery,2026-05,Friday,6367.02,False
+100535,2026-03-16,Aarav Patel,Sports,Water Bottle,4,354.7,Unknown,Debit Card,2026-03,Monday,1418.8,False
+101422,2025-10-07,Arjun Reddy,Home & Kitchen,Non-stick Pan,3,765.01,West,Credit Card,2025-10,Tuesday,2295.0299999999997,False
+101209,2026-05-29,Aditya Joshi,Sports,Cricket Bat,2,2801.9,East,Credit Card,2026-05,Friday,5603.8,False
+101372,2026-06-08,Aarav Rao,Home & Kitchen,Bed Sheets,1,990.57,Unknown,UPI,2026-06,Monday,990.57,False
+100919,2025-12-12,Aditya Gupta,Clothing,Hoodie,3,1950.85,East,Debit Card,2025-12,Friday,5852.549999999999,False
+100211,2025-10-14,Pooja Singh,Electronics,USB-C Cable,1,366.71,West,Credit Card,2025-10,Tuesday,366.71,False
+100502,2026-03-02,Karan Kumar,Beauty,Shampoo,-2,557.15,North,Debit Card,2026-03,Monday,-1114.3,True
+100537,2026-06-05,Sneha Kumar,Beauty,Face Moisturizer,2,821.95,South,Net Banking,2026-06,Friday,1643.9,False
+100175,2025-11-04,Divya Rao,Clothing,Winter Jacket,1,2523.36,South,Cash on Delivery,2025-11,Tuesday,2523.36,False
